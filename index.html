@@ -90,6 +90,12 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:24px 16px;bord
 footer a{color:inherit}
 .aw{position:sticky;top:0;z-index:9;background:#fff4c2;color:#3a2a00;padding:12px max(5vw,16px);font-size:15px;border-bottom:2px solid #e0b400}.aw button{min-height:36px;margin-left:8px;padding:4px 12px}
 .upl{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:12px;background:var(--red);color:#fff;font-weight:600;cursor:pointer}.upl.sec{background:transparent;color:var(--ink);border:1.5px solid var(--line);font-weight:400}.upl input{position:absolute;width:1px;height:1px;opacity:0}.upl:focus-within{outline:3px solid var(--t4);outline-offset:2px}
+.verdict{font-size:20px;font-weight:800;padding:14px 16px;border-radius:14px;margin:14px 0 6px;color:#fff}.verdict.good{background:var(--jade)}.verdict.bad{background:var(--red)}
+.cmp{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px 0}.cmp audio{max-width:220px;height:40px}
+.syls{display:grid;gap:10px;text-align:left}.syl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:start;padding:10px;border-radius:12px;border:1.5px solid var(--line);font-size:15px}
+.syl.no{border-color:var(--red);background:var(--redsoft)}.syl .mark{font-weight:800}.syl.no .mark{color:var(--red)}.syl.ok .mark{color:var(--jade)}
+.mini{width:110px;height:55px;background:var(--paper);border-radius:8px;border:1px solid var(--line)}.fixes{text-align:left;font-size:15px}
+@media(max-width:420px){.syl{grid-template-columns:minmax(0,1fr)}}
 .pulse{animation:p 1s infinite}@keyframes p{50%{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}.bar i{transition:none}}
 @media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
@@ -105,6 +111,7 @@ footer a{color:inherit}
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
 <footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL).</footer>
 <script src="lib/hanzi-writer.min.js"></script>
+<script src="lib/pinyin-pro.min.js" defer></script>
 <script>
 {
 const $=s=>document.querySelector(s), app=$('#app');
@@ -324,30 +331,69 @@ function expectedTones(p){
   for(let i=0;i<ss.length-1;i++)if(ss[i]===3&&ss[i+1]===3)ss[i]=2; // biến điệu thanh 3
   return ss;
 }
-async function analyzeRecording(file,item,box){
+const TONE_HOW={1:'Giữ giọng CAO và BẰNG từ đầu đến cuối, như kéo dài "a…" ở giọng cao. Gần thanh ngang tiếng Việt nhưng cao hơn, không được hạ giọng ở cuối.',
+ 2:'Bắt đầu ở độ cao trung bình rồi nâng giọng LÊN rõ, như khi hỏi lại "Hả?". Gần thanh sắc tiếng Việt.',
+ 3:'Hạ giọng xuống THẤP (thấp hơn giọng nói thường) rồi hơi nâng lên ở cuối, như tiếng "ừ…" ngập ngừng. Gần thanh hỏi. Nếu chữ ở giữa câu, chỉ cần hạ thấp, không cần nâng lên.',
+ 4:'Nói dứt khoát từ CAO rơi nhanh xuống THẤP, như ra lệnh "Đi!". Gần thanh huyền nhưng bắt đầu cao và mạnh hơn.'};
+const TONE_GOT={1:'giọng bạn đi ngang',2:'giọng bạn đi lên',3:'giọng bạn chùng xuống thấp',4:'giọng bạn rơi xuống'};
+const INIT_TIP={zh:'uốn đầu lưỡi lên chạm vòm miệng trên, không bật hơi (gần "tr" uốn lưỡi)',ch:'uốn lưỡi như zh nhưng bật mạnh hơi ra',sh:'uốn lưỡi lên gần vòm miệng, đẩy hơi ra (như "s" uốn lưỡi)',r:'uốn lưỡi như sh nhưng rung dây thanh, gần "r" nhẹ, không rung lưỡi',
+ z:'đầu lưỡi thẳng, chạm sau răng trên, không bật hơi (như "ch" nhẹ lẫn "x")',c:'đầu lưỡi thẳng như z nhưng bật mạnh hơi (như "tx")',s:'đầu lưỡi thẳng, gần "x" tiếng Việt',
+ j:'mặt lưỡi áp vòm miệng, môi dẹt, không bật hơi (gần "ch" tiếng Việt)',q:'như j nhưng bật mạnh hơi ra',x:'mặt lưỡi gần vòm miệng, môi dẹt (gần "x" tiếng Việt)',
+ b:'không bật hơi, gần "p" nhẹ',p:'bật mạnh hơi ra (để tay trước miệng sẽ thấy hơi)',d:'không bật hơi, gần "t" tiếng Việt',t:'bật mạnh hơi, gần "th" tiếng Việt',g:'không bật hơi, gần "c/k" tiếng Việt',k:'bật mạnh hơi, gần "kh"',h:'hơi ma sát ở cuống họng, gần "kh/h"',
+ f:'răng trên chạm môi dưới, như "ph"',l:'như "l" tiếng Việt',n:'như "n" tiếng Việt',m:'như "m" tiếng Việt',y:'như "d" nhẹ / "i"',w:'như "u" nhẹ đầu âm'};
+const splitPy=s=>{const m=plain(s).replace(/[^a-zv]/g,'').match(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(.*)$/);return{i:m[1]||'',f:m[2]||''}};
+function finTip(want,got){
+  if(/ng$/.test(want)&&/n$/.test(got)&&!/ng$/.test(got))return '"-ng" cuối: mở họng, lưỡi lùi ra sau, âm vang ở mũi (như "-ng" tiếng Việt), đừng đọc thành "-n".';
+  if(/n$/.test(want)&&!/ng$/.test(want)&&/ng$/.test(got))return '"-n" cuối: đầu lưỡi chạm lợi trên khi kết thúc, đừng đọc thành "-ng".';
+  if(/v/.test(want)||/u$/.test(want)&&/^[jqxy]/.test(want))return '"ü": môi chụm tròn như đọc "u" nhưng lưỡi đặt như đọc "i" (gần "uy" chụm môi).';
+  if(want==='e')return '"e": gần "ưa/ơ" tiếng Việt, miệng hơi mở, môi không tròn.';
+  if(want==='i'&&/^(zh|ch|sh|r|z|c|s)$/.test(splitPy(item_last).i))return '"i" sau zh/ch/sh/r/z/c/s không đọc là "i" mà kéo dài phụ âm, gần "ư".';
+  return 'Vần cần đọc là "'+want+'", bạn đọc gần như "'+got+'". Nghe chậm mẫu rồi bắt chước khẩu hình.';
+}
+let item_last='';
+async function analyzeRecording(file,item,box,heard){
   box.innerHTML='<p class="note">Đang phân tích giọng của bạn…</p>';
-  let a;try{a=await decodeAudio(await file.arrayBuffer())}catch(e){box.innerHTML='<p class="fb bad-t">Máy không đọc được định dạng file này. Hãy thử ghi âm lại hoặc lưu dưới dạng .m4a, .mp3, .wav.</p>';return null}
-  const exp=expectedTones(item.p),fr=pitchTrack(a.ch,a.sr),runs=syllSegments(fr,exp.length);
-  const url=URL.createObjectURL(file);
-  const player=`<div class="row"><audio controls src="${url}" style="max-width:100%"></audio></div>`;
-  if(!runs){box.innerHTML=player+`<p class="fb bad-t">Chưa nghe rõ đủ ${exp.length} âm tiết. Hãy đọc to, chậm, rõ từng chữ, ở nơi yên tĩnh rồi thử lại.</p>`;return null}
-  const voicedF=fr.filter(o=>o.v).map(o=>st(o.f)),ref=med(voicedF);
-  const res=runs.map((r,i)=>{const seg=fr.slice(r[0],r[1]+1).filter(o=>o.v).map(o=>st(o.f));return classify(seg,ref,i===runs.length-1)});
-  const cs=[...item.h].filter(isHan),sy=sylls(item.p);let ok=0,n=0;
-  const rows=exp.map((t,i)=>{const got=res[i].t,lab=(cs.length===exp.length?cs[i]+' ':'')+(sy[i]||'');
-    if(t===5)return `<div>• <span class="zh">${esc(lab)}</span>: thanh nhẹ, không chấm.</div>`;
-    n++;const good=got===t||(t===2&&toneOf(sy[i]||'')===3&&got===3);if(good)ok++;
-    const sandhi=toneOf(sy[i]||'')!==t&&t!==5?' (biến điệu: hai thanh 3 liền nhau thì chữ đầu đọc thành thanh 2)':'';
-    return `<div>• <span class="zh">${esc(lab)}</span>: ${good?'<span class="ok-t">đúng '+TONE_NAME[t]+'</span>':got?'<span class="bad-t">nghe như '+TONE_NAME[got]+'</span>, cần '+TONE_NAME[t]:'<span class="bad-t">chưa nghe rõ</span>'}${sandhi}</div>`});
-  const pct=n?Math.round(ok/n*100):100;
-  // vẽ đường cao độ của bạn
-  const all=res.flatMap(r=>r.curve||[]),lo=Math.min(-6,...all),hi=Math.max(6,...all),W=Math.max(1,all.length);
-  let x=0;const paths=res.map((r,i)=>{const c=r.curve||[];const pts=c.map(v=>((x++)/W*100).toFixed(1)+','+(90-(v-lo)/(hi-lo)*80).toFixed(1)).join(' ');x+=1;return `<polyline points="${pts}" fill="none" class="t${exp[i]}" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`}).join('');
-  box.innerHTML=player+`<p class="fb">Thanh điệu: <span class="${pct>=75?'ok-t':'bad-t'}">${pct}%</span> ${pct===100?'Chuẩn!':pct>=75?'Rất tốt!':'Thử lại nhé.'}</p>
-   <svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:110px;border:1px solid var(--line);border-radius:10px">${paths}</svg>
-   <p class="note" style="margin:4px 0">Đường cao độ giọng bạn (mỗi màu là một âm tiết).</p><div class="note" style="text-align:left">${rows.join('')}</div>
-   <p class="note">Máy chấm dựa trên độ cao giọng nên chỉ mang tính tham khảo, chưa chấm phụ âm và nguyên âm.</p>`;
-  return pct;
+  let a;try{a=await decodeAudio(await file.arrayBuffer())}catch(e){box.innerHTML='<div class="verdict bad">✗ Không đọc được bản ghi</div><p class="note">Máy không đọc được định dạng file này. Hãy ghi âm lại.</p>';return null}
+  const url=URL.createObjectURL(file),cs=[...item.h].filter(isHan),sy=sylls(item.p),exp=expectedTones(item.p);
+  const player=`<div class="cmp"><button class="spk" data-say="${esc(item.h)}" aria-label="Nghe mẫu">${SPK}</button><span>Mẫu</span><audio controls src="${url}"></audio><span>Bạn</span></div>`;
+  let peak=0;for(let i=0;i<a.ch.length;i+=4)peak=Math.max(peak,Math.abs(a.ch[i]));
+  const fail=(t,tips)=>{box.innerHTML=`<div class="verdict bad">✗ KHÔNG ĐẠT · ${t}</div>${player}<div class="fixes">${tips.map(x=>'<div>• '+x+'</div>').join('')}</div>`;return 0};
+  if(peak<0.03)return fail('Giọng quá nhỏ',['Máy gần như không thu được tiếng. Kiểm tra micro không bị che, đưa điện thoại gần miệng (10–20 cm) và đọc to hơn.']);
+  const fr=pitchTrack(a.ch,a.sr),runs=syllSegments(fr,exp.length);
+  if(!runs){const v=fr.filter(o=>o.v).length;
+    return fail('Chưa nghe rõ đủ '+exp.length+' âm tiết',[v<10?'Gần như không có tiếng nói rõ trong bản ghi. Bấm ghi âm rồi đọc ngay, đọc to và rõ.':'Máy chưa tách được từng chữ. Đọc chậm hơn, tách rõ từng âm tiết: '+esc(sy.join(' · '))+'.','Nên đọc ở nơi yên tĩnh, tránh tiếng ồn xung quanh.'])}
+  const ref=med(fr.filter(o=>o.v).map(o=>st(o.f)));
+  const res=runs.map((r,i)=>classify(fr.slice(r[0],r[1]+1).filter(o=>o.v).map(o=>st(o.f)),ref,i===runs.length-1));
+  // so khớp âm chữ (nếu máy nhận dạng được chữ)
+  const H=heard!=null?[...heard].filter(isHan):null;
+  let HP=[];try{if(H&&window.pinyinPro)HP=pinyinPro.pinyin(H.join(''),{type:'array'})}catch(e){}
+  let okT=0,nT=0,okS=0,nS=0;const rows=[],sum=[];
+  exp.forEach((t,i)=>{
+    const ch=cs.length===exp.length?cs[i]:'',py=sy[i]||'',got=res[i].t,written=toneOf(py);
+    let toneOk=true,toneMsg='',sndOk=true,sndMsg='';
+    if(t!==5){nT++;toneOk=got===t||(t===2&&written===3&&got===3);if(toneOk)okT++;
+      else{toneMsg=got?`<b>Sai thanh:</b> ${TONE_GOT[got]} (như ${TONE_NAME[got]}), cần ${TONE_NAME[t]}${written!==t?' do biến điệu (hai thanh 3 liền nhau thì chữ đầu đọc thành thanh 2)':''}.<br><b>Cách sửa:</b> ${TONE_HOW[t]}`:`<b>Chưa nghe rõ thanh.</b> Đọc to và kéo dài chữ này hơn một chút.<br><b>Cách đọc:</b> ${TONE_HOW[t]}`;sum.push('thanh của '+(ch||py))}}
+    if(H&&ch){nS++;const h=H[i];
+      if(h===ch)okS++;
+      else{const hp=h&&(HP[i]||PYMAP[h]);sndOk=false;
+        if(hp&&plain(hp)===plain(py)){okS++;sndOk=true}
+        else if(hp){const w=splitPy(py),g=splitPy(hp);item_last=py;const tips=[];
+          if(w.i!==g.i)tips.push(`Phụ âm đầu cần "<b>${esc(w.i||'(không có)')}</b>", bạn đọc gần "${esc(g.i||'(không có)')}": ${esc(INIT_TIP[w.i]||'nghe chậm mẫu và bắt chước')}.`);
+          if(w.f!==g.f)tips.push(finTip(w.f,g.f));
+          sndMsg=`<b>Sai âm:</b> máy nghe thành <span class="zh">${esc(h)}</span> (${pyHtml(hp)}).<br><b>Cách sửa:</b> ${tips.join(' ')}`;sum.push('âm của '+ch)}
+        else{sndMsg=`<b>Âm chưa rõ:</b> máy nghe thành <span class="zh">${esc(h||'(không có)')}</span>. Đọc rõ "${pyHtml(py)}"${INIT_TIP[splitPy(py).i]?': phụ âm đầu '+esc(INIT_TIP[splitPy(py).i]):''}.`;sum.push('âm của '+ch)}}}
+    const c=res[i].curve||[],lo=-7,hi=7,X=k=>(4+k/Math.max(1,c.length-1)*92).toFixed(1),Y=v=>(46-(Math.max(lo,Math.min(hi,v))-lo)/(hi-lo)*40).toFixed(1);
+    const E=t===5?'':CONT[t].map(([x,y])=>(4+x*.92).toFixed(1)+','+(6+y*.4).toFixed(1)).join(' ');
+    const svg=`<svg viewBox="0 0 100 50" class="mini">${E?`<polyline points="${E}" fill="none" stroke="currentColor" class="t${t}" stroke-width="3" stroke-dasharray="5 4" opacity=".55"/>`:''}${c.length>1?`<polyline points="${c.map((v,k)=>X(k)+','+Y(v)).join(' ')}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`:''}</svg>`;
+    const good=toneOk&&sndOk;
+    rows.push(`<div class="syl ${good?'ok':'no'}">${svg}<div><div><span class="mark">${good?'✓':'✗'}</span> <span class="zh" style="font-size:22px">${esc(ch)}</span> <span class="py">${pyHtml(py)}</span> · ${t===5?'thanh nhẹ':TONE_NAME[t]}</div>${good?'<div class="ok-t">Đúng</div>':''}${toneMsg?'<div>'+toneMsg+'</div>':''}${sndMsg?'<div>'+sndMsg+'</div>':''}</div></div>`);
+  });
+  const pctT=nT?Math.round(okT/nT*100):100,pctS=nS?Math.round(okS/nS*100):null,pass=pctT>=75&&(pctS==null||pctS>=80);
+  box.innerHTML=`<div class="verdict ${pass?'good':'bad'}">${pass?'✓ ĐẠT':'✗ KHÔNG ĐẠT'} · Thanh điệu ${pctT}%${pctS!=null?' · Âm chữ '+pctS+'%':''}</div>
+   ${pass?'':`<p class="fb bad-t" style="margin:6px 0">Cần sửa: ${esc(sum.join(', '))}. Xem hướng dẫn bên dưới, nghe mẫu rồi ghi âm lại.</p>`}
+   ${player}<p class="note" style="margin:4px 0">Mỗi ô: nét đứt là thanh chuẩn, nét liền là giọng của bạn.</p><div class="syls">${rows.join('')}</div>
+   ${H==null?'<p class="note">Trình duyệt này chưa nhận dạng được chữ nên chỉ chấm thanh điệu. Dùng Chrome để chấm cả phụ âm và vần.</p>':''}`;
+  return pass?100:0;
 }
 function speak(l,p){
   getDict();
@@ -361,8 +407,8 @@ function speak(l,p){
      <div class="contour">${ss.map(contour).join('')}</div>
      <div class="row"><button id="play">▶ Nghe mẫu</button><button id="slow">Nghe chậm</button>${canRec?'<button id="rec">🗣 Máy nghe chữ</button>':''}</div>
      <div class="fb" id="fb">${done?'<span class="ok-t">Bạn đã đạt mục này.</span>':''}</div><div id="notes" class="note" style="text-align:left"></div>
-     ${canMic?'<div class="row"><button class="pri" id="mic" style="min-height:56px;font-size:18px">🎤 Bấm để ghi âm và chấm thanh điệu</button></div>':''}
-     <div class="row"><label class="${canMic?'upl sec':'upl'}">${canMic?'Hoặc chọn file ghi âm':'🎤 Ghi âm để chấm thanh điệu'}<input type="file" id="up" accept="audio/*" capture></label></div>
+     ${canMic?'<div class="row"><button class="pri" id="mic" style="min-height:56px;font-size:18px">🎤 Bấm để ghi âm và chấm điểm</button></div>':''}
+     <div class="row"><label class="${canMic?'upl sec':'upl'}">${canMic?'Hoặc chọn file ghi âm':'🎤 Ghi âm để chấm điểm'}<input type="file" id="up" accept="audio/*" capture></label></div>
      ${canMic?'':'<p class="note" style="margin-top:0">Điện thoại sẽ mở máy ghi âm: đọc to, rõ từng chữ, rồi lưu lại. Nếu máy không tự mở, hãy ghi âm bằng app Ghi âm rồi chọn file đó.</p>'}<div id="ana"></div>
      ${canRec?'':`<p class="note">Hoặc nghe mẫu, đọc theo thật to rồi tự đánh giá:</p><div class="row"><button id="selfOk" class="pri">Tôi đọc giống mẫu</button><button id="selfNo">Chưa giống, nghe lại</button></div>`}
      <div class="row"><button id="prev" ${i?'':'disabled'}>← Trước</button><button id="nextI" ${i<items.length-1?'':'disabled'}>Tiếp →</button></div></div>`;
@@ -370,10 +416,15 @@ function speak(l,p){
     const done2=pct=>{if(pct!=null&&pct>=75){pass();$('#fb').innerHTML='<span class="ok-t">Đạt! Bạn có thể chuyển sang mục tiếp theo.</span>'}};
     if($('#mic'))$('#mic').onclick=async()=>{const m=$('#mic');
       if(mrec&&mrec.state==='recording'){mrec.stop();return}
-      let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){micBlocked=true;draw();$('#fb').textContent=e&&e.name==='NotAllowedError'&&!window.claude?'Bạn chưa cho phép dùng micro. Hãy bật quyền micro cho trang này.':'Không mở được micro ở đây, hãy dùng nút chọn file ghi âm.';return}
+      let heard=null,sr=null,srEnd=Promise.resolve();
+      if(NativeSR){try{sr=new NativeSR();sr.lang='zh-CN';sr.continuous=true;sr.interimResults=false;sr.maxAlternatives=1;
+        srEnd=new Promise(ok=>{sr.onend=ok;sr.onerror=e=>{if(e.error!=='no-speech')heard=null;sr._bad=e.error!=='no-speech';ok()}});
+        sr.onresult=e=>{let t='';for(let k=0;k<e.results.length;k++)t+=e.results[k][0].transcript;heard=t};sr.start();heard='';}catch(e){sr=null;heard=null}}
+      let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){if(sr)try{sr.abort()}catch(_){}micBlocked=true;draw();$('#fb').textContent=e&&e.name==='NotAllowedError'&&!window.claude?'Bạn chưa cho phép dùng micro. Hãy bật quyền micro cho trang này.':'Không mở được micro ở đây, hãy dùng nút chọn file ghi âm.';return}
       const chunks=[];mrec=new MediaRecorder(stream);mrec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
-      mrec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());clearTimeout(m._t);m.textContent='🎤 Bấm để ghi âm và chấm thanh điệu';m.classList.remove('pulse');
-        const blob=new Blob(chunks,{type:mrec.mimeType||'audio/webm'});done2(await analyzeRecording(blob,it,$('#ana')))};
+      mrec.onstop=async()=>{stream.getTracks().forEach(t=>t.stop());clearTimeout(m._t);m.textContent='🎤 Bấm để ghi âm và chấm điểm';m.classList.remove('pulse');
+        if(sr){try{sr.stop()}catch(e){}await Promise.race([srEnd,new Promise(r=>setTimeout(r,1800))]);if(sr._bad)heard=null}
+        const blob=new Blob(chunks,{type:mrec.mimeType||'audio/webm'});done2(await analyzeRecording(blob,it,$('#ana'),heard))};
       mrec.start();m.textContent='⏹ Đang ghi… đọc ngay, bấm để dừng';m.classList.add('pulse');
       m._t=setTimeout(()=>{if(mrec.state==='recording')mrec.stop()},(sylls(it.p).length*900)+2500)};
     $('#up').onchange=async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const pct=await analyzeRecording(f,it,$('#ana'));e.target.value='';done2(pct)};
