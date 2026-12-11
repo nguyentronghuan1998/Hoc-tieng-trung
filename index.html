@@ -496,10 +496,14 @@ const loadDict=()=>DICT||(DICT=fetch('data/dict-vi.txt').then(r=>{if(!r.ok)throw
 // thu nhỏ + chuyển xám ảnh để nhận chữ nhanh và rõ hơn
 const prepImg=file=>new Promise((ok,bad)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,2200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d');x.filter='grayscale(1) contrast(1.25)';x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c)};im.onerror=()=>{URL.revokeObjectURL(u);bad(new Error('img'))};im.src=u});
 async function ocr(files,onp){
-  await loadScript('lib/tesseract/tesseract.min.js');
-  if(!OCRW)OCRW=Tesseract.createWorker('chi_sim',1,{workerPath:'lib/tesseract/worker.min.js',corePath:'lib/tesseract/',langPath:'lib/tesseract/lang',logger:m=>onp&&onp(m)}).catch(e=>{OCRW=null;throw e});
+  const step=(n,pr)=>pr.catch(e=>{throw new Error(n+': '+((e&&(e.message||e.type))||e))});
+  await step('tải thư viện',loadScript(new URL('lib/tesseract/tesseract.min.js',location.href).href));
+  const base=new URL('lib/tesseract/',location.href).href;
+  const mkW=(opt)=>Tesseract.createWorker('chi_sim',1,Object.assign({workerPath:base+'worker.min.js',corePath:base,langPath:base+'lang',logger:m=>onp&&onp(m),errorHandler:e=>console.warn(e)},opt));
+  // nếu cách mặc định lỗi (máy cũ, trình duyệt trong app), thử lại với bản lõi đơn giản nhất
+  if(!OCRW)OCRW=mkW({}).catch(e=>{console.warn('ocr fallback',e);return mkW({workerBlobURL:false,corePath:base+'tesseract-core-lstm.wasm.js'})}).catch(e=>{OCRW=null;throw new Error('khởi động bộ đọc: '+((e&&(e.message||e.type))||e))});
   const w=await OCRW;let out=[];
-  for(let i=0;i<files.length;i++){onp&&onp({status:'ảnh '+(i+1)+'/'+files.length,progress:0});const c=await prepImg(files[i]);const r=await w.recognize(c);out.push(r.data.text)}
+  for(let i=0;i<files.length;i++){onp&&onp({status:'ảnh '+(i+1)+'/'+files.length,progress:0});const c=await step('mở ảnh',prepImg(files[i]));const r=await step('đọc ảnh',w.recognize(c));out.push(r.data.text)}
   return out.join('\n').replace(/([㐀-鿿，。！？、；：“”‘’（）])[ \t]+(?=[㐀-鿿，。！？、；：“”‘’（）])/g,'$1').replace(/[ \t]+/g,' ').replace(/\n{2,}/g,'\n').trim();
 }
 // tách từ theo từ điển (khớp dài nhất), lấy pinyin theo ngữ cảnh để chọn nghĩa đúng
@@ -541,7 +545,7 @@ function maker(){
       const n=[...t].filter(isHan).length;
       if(!n){ofb.innerHTML='<span class="bad-t">Không tìm thấy chữ Hán trong ảnh. Hãy chụp gần hơn, đủ sáng, chữ thẳng hàng rồi thử lại.</span>'}
       else{MK.text=(txt.value.trim()?txt.value.trim()+'\n':'')+t;txt.value=MK.text;ofb.innerHTML='<span class="ok-t">Đã đọc được '+n+' chữ Hán. Kiểm tra ở Bước 2 rồi bấm "Tạo bài".</span>';txt.scrollIntoView({behavior:'smooth',block:'center'})}}
-    catch(e){ofb.innerHTML='<span class="bad-t">Không đọc được ảnh. Hãy kiểm tra mạng rồi thử lại.</span>'}
+    catch(e){console.error(e);ofb.innerHTML='<span class="bad-t">Không đọc được ảnh. Hãy kiểm tra mạng rồi thử lại. Nếu vẫn lỗi, hãy mở trang bằng Chrome hoặc gõ/dán chữ ở Bước 2.</span><br><small class="sub">Chi tiết lỗi: '+esc(e&&e.message||e)+' · '+esc(navigator.userAgent.slice(0,120))+'</small>'}
     run.disabled=false};
   $('#mk').onclick=async()=>{const t=txt.value.trim(),mfb=$('#mfb');if(![...t].some(isHan)){mfb.innerHTML='<span class="bad-t">Chưa có chữ Hán nào để tạo bài.</span>';return}
     mfb.innerHTML='<span class="pulse">Đang tra từ điển (lần đầu cần tải khoảng 2,5 MB)…</span>';
