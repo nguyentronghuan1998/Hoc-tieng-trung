@@ -86,6 +86,18 @@ h2{font-size:22px;margin:32px 0 12px}
 .contour svg{width:54px;height:54px;border:1px solid var(--line);border-radius:8px}
 .note{font-size:14px;color:var(--mute);max-width:640px;margin:12px auto}
 .empty{text-align:center;color:var(--mute);padding:40px 10px}
+.mk{max-width:820px;margin:auto}
+.mk textarea{width:100%;min-height:140px;font:20px/1.6 "Noto Serif SC",serif;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.mk input[type=text]{font:inherit;width:100%;min-height:44px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0}.thumbs img{height:110px;border-radius:10px;border:1.5px solid var(--line)}
+.step{font-weight:800;color:var(--red);font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin:26px 0 6px}
+.wr{display:grid;grid-template-columns:auto 64px minmax(0,1fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.wr input[type=checkbox]{width:24px;height:24px;accent-color:var(--jade)}
+.wr .zh{font-size:26px;text-align:center}.wr .f{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:8px}
+.wr.off{opacity:.5}.wr .hv{font-size:13px;color:var(--mute);grid-column:1/-1}
+.sr{display:grid;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.sr .zh{font-size:20px}
+@media(max-width:520px){.wr .f{grid-template-columns:minmax(0,1fr)}}
+.newbtn{border-style:dashed;place-content:center;text-align:center;color:var(--red);font-weight:700}
 footer{color:var(--mute);font-size:13px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
 footer a{color:inherit}
 .aw{position:sticky;top:0;z-index:9;background:#fff4c2;color:#3a2a00;padding:12px max(5vw,16px);font-size:15px;border-bottom:2px solid #e0b400}.aw button{min-height:36px;margin-left:8px;padding:4px 12px}
@@ -109,7 +121,7 @@ footer a{color:inherit}
   <div class="stats" id="stats"></div>
 </div></header>
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
-<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL).</footer>
+<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL). Từ điển cho bài từ ảnh: <a href="https://github.com/ph0ngp/CVDICT">CVDICT</a> (CC BY-SA 4.0), Hán Việt: <a href="https://github.com/ph0ngp/hanviet-pinyin-words">hanviet-pinyin-words</a>, nhận chữ: <a href="https://github.com/naptha/tesseract.js">Tesseract.js</a>.</footer>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="lib/pinyin-pro.min.js" defer></script>
 <script>
@@ -159,7 +171,7 @@ const voiceNote=()=>('speechSynthesis' in window)?(zhVoice?'':'<p class="note">N
 /* ---------- dữ liệu ---------- */
 let D=null, ALL=[], PYMAP={}, STROKES=null;
 const loadStrokes=()=>STROKES||(STROKES=fetch('data/strokes.json').then(r=>r.json()));
-const charLoader=(c,ok,bad)=>{loadStrokes().then(m=>m[c]?ok(m[c]):bad(new Error('no data'))).catch(bad)};
+const charLoader=(c,ok,bad)=>{loadStrokes().then(m=>m[c]?ok(m[c]):fetch('https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0/'+encodeURIComponent(c)+'.json').then(r=>{if(!r.ok)throw new Error('no data');return r.json()}).then(ok)).catch(bad)};
 const mkWriter=(el,ch,opt)=>HanziWriter.create(el,ch,Object.assign({width:el.clientWidth||260,height:el.clientWidth||260,padding:14,strokeColor:getComputedStyle(document.body).color,radicalColor:getComputedStyle(document.querySelector('header')).backgroundColor,outlineColor:'rgba(150,130,120,.25)',drawingColor:'#2950c4',drawingWidth:22,strokeAnimationSpeed:1,delayBetweenStrokes:250,charDataLoader:charLoader},opt||{}));
 
 /* ---------- thẻ ghi nhớ (lặp lại ngắt quãng) ---------- */
@@ -194,6 +206,8 @@ function home(){
     <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với Bài 1, phần Thẻ ghi nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
   </div>
+  <h2>Bài của tôi</h2><p class="sub">Chụp trang sách hoặc danh sách từ, app sẽ đọc chữ Hán và tạo bài học mới (lưu trên máy này).</p>
+  <div class="grid"><button class="card les newbtn" id="goMk">＋ Tạo bài từ ảnh</button>${D.mine.map(l=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${esc(l.date||'')}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,4).map(w=>w.h).join(' '))}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>
   <h2>Lộ trình học</h2>
   <div class="levels">${D.levels.map(x=>`<button data-lv="${esc(x.id)}" class="${x.id===lv.id?'on':''}">${esc(x.name)}${x.lessons.length?'':' · sắp có'}</button>`).join('')}</div>
   <p class="sub">${esc(lv.desc)}</p>
@@ -204,13 +218,14 @@ function home(){
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{level=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
   $('#goRev').onclick=()=>{location.hash='on-tap'};
+  $('#goMk').onclick=()=>{location.hash='tao-bai'};
   if($('#goL1'))$('#goL1').onclick=()=>{tab='vocab';location.hash='bai-'+D.levels[0].lessons[0].id};
 }
 
 /* ---------- trang bài học ---------- */
 let tab='vocab';
 const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ ghi nhớ']];
-function findLesson(id){for(const lv of D.levels)for(const l of lv.lessons)if(l.id===id)return{l,n:lv.lessons.indexOf(l)+1,lv};const t=(D.topics||[]).find(x=>x.id===id);return t?{l:t,n:0,lv:{name:'Chủ đề'}}:null}
+function findLesson(id){for(const lv of D.levels)for(const l of lv.lessons)if(l.id===id)return{l,n:lv.lessons.indexOf(l)+1,lv};const t=(D.topics||[]).find(x=>x.id===id);if(t)return{l:t,n:0,lv:{name:'Chủ đề'}};const m=D.mine.find(x=>x.id===id);return m?{l:m,n:0,lv:{name:'Bài của tôi'},mine:1}:null}
 function lesson(id){
   const f=findLesson(id);if(!f){location.hash='';return}
   const {l,n,lv}=f;
@@ -220,6 +235,8 @@ function lesson(id){
   $('#back').onclick=()=>{location.hash=''};
   app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;lesson(id)});
   ({vocab,listen,write,speak,flash})[tab](l,$('#pane'));
+  if(f.mine){const b=document.createElement('div');b.className='row';b.innerHTML='<button id="delMy">Xóa bài này</button>';app.append(b);
+    $('#delMy').onclick=()=>{if(!confirm('Xóa bài "'+l.title+'" khỏi máy này?'))return;saveMine(D.mine.filter(x=>x.id!==l.id));rebuild();location.hash=''}}
 }
 function vocab(l,p){
   p.innerHTML=`<div class="words">${l.words.map(w=>`<div class="card w"><span class="zh">${esc(w.h)}</span><div><span class="py">${pyHtml(w.p)}</span><span>${esc(w.v)}</span><small>Hán Việt: ${esc(w.hv||'')}</small></div><button class="spk" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button></div>`).join('')}</div>
@@ -229,7 +246,7 @@ function vocab(l,p){
 function listen(l,p){
   const pool=l.words.concat(ALL.filter(w=>!l.words.includes(w)));
   const qs=shuffle(l.words).slice(0,6).map(w=>Math.random()<.5?{a:w.h,ask:'Bạn nghe thấy từ nào?',ans:w.h,opts:shuffle([w,...shuffle(pool.filter(x=>x.h!==w.h)).slice(0,3)]).map(x=>({k:x.h,t:x.h,zh:1,p:x.p}))}:{a:w.h,ask:'Từ bạn vừa nghe có nghĩa là gì?',ans:w.v,opts:shuffle([w,...shuffle(pool.filter(x=>x.h!==w.h)).slice(0,3)]).map(x=>({k:x.v,t:x.v}))})
-   .concat(shuffle(l.sentences).slice(0,3).map(s=>({a:s.h,ask:'Câu bạn vừa nghe có nghĩa là gì?',ans:s.v,opts:shuffle([s,...shuffle(ALL_SENT.filter(x=>x.h!==s.h)).slice(0,3)]).map(x=>({k:x.v,t:x.v}))})));
+   .concat(shuffle(l.sentences.filter(s=>s.v)).slice(0,3).map(s=>({a:s.h,ask:'Câu bạn vừa nghe có nghĩa là gì?',ans:s.v,opts:shuffle([s,...shuffle(ALL_SENT.filter(x=>x.v&&x.h!==s.h&&x.v!==s.v)).slice(0,3)]).map(x=>({k:x.v,t:x.v}))})));
   let i=0,score=0;
   const show=()=>{
     if(i>=qs.length){const pct=Math.round(score/qs.length*100),s=LS(l.id);s.listen=Math.max(s.listen,pct);studied();save();renderStats();
@@ -469,14 +486,98 @@ function cards(list,p,title){
 const flash=(l,p)=>cards(shuffle(l.words),p,'les');
 function review(){app.innerHTML='<button class="ghost" id="back">← Trang chính</button><h1>Ôn tập hôm nay</h1><p class="sub">Những từ đến lúc cần nhắc lại.</p><div id="pane"></div>';$('#back').onclick=()=>{location.hash=''};cards(shuffle(dueList()),$('#pane'),'rev')}
 
+/* ---------- tạo bài từ ảnh ---------- */
+const MYKEY='hanngu.my';
+const loadMine=()=>{try{return JSON.parse(localStorage.getItem(MYKEY)||'[]')}catch(e){return[]}};
+const saveMine=a=>{try{localStorage.setItem(MYKEY,JSON.stringify(a));return true}catch(e){alert('Bộ nhớ trình duyệt đã đầy, không lưu được bài.');return false}};
+let DICT=null,OCRW=null,MK={text:'',imgs:[]};
+const loadScript=src=>new Promise((ok,bad)=>{if(document.querySelector('script[src="'+src+'"]'))return ok();const e=document.createElement('script');e.src=src;e.onload=ok;e.onerror=bad;document.head.append(e)});
+const loadDict=()=>DICT||(DICT=fetch('data/dict-vi.txt').then(r=>{if(!r.ok)throw new Error('dict');return r.text()}).then(t=>{const m=new Map();let mx=1;for(const ln of t.split('\n')){if(!ln)continue;const [h,p,v,hv]=ln.split('\t');if(!m.has(h))m.set(h,[]);m.get(h).push({h,p,v,hv});if(h.length>mx)mx=h.length}return{m,mx}}).catch(e=>{DICT=null;throw e}));
+// thu nhỏ + chuyển xám ảnh để nhận chữ nhanh và rõ hơn
+const prepImg=file=>new Promise((ok,bad)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,2200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d');x.filter='grayscale(1) contrast(1.25)';x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c)};im.onerror=()=>{URL.revokeObjectURL(u);bad(new Error('img'))};im.src=u});
+async function ocr(files,onp){
+  await loadScript('lib/tesseract/tesseract.min.js');
+  if(!OCRW)OCRW=Tesseract.createWorker('chi_sim',1,{workerPath:'lib/tesseract/worker.min.js',corePath:'lib/tesseract/',langPath:'lib/tesseract/lang',logger:m=>onp&&onp(m)}).catch(e=>{OCRW=null;throw e});
+  const w=await OCRW;let out=[];
+  for(let i=0;i<files.length;i++){onp&&onp({status:'ảnh '+(i+1)+'/'+files.length,progress:0});const c=await prepImg(files[i]);const r=await w.recognize(c);out.push(r.data.text)}
+  return out.join('\n').replace(/([㐀-鿿，。！？、；：“”‘’（）])[ \t]+(?=[㐀-鿿，。！？、；：“”‘’（）])/g,'$1').replace(/[ \t]+/g,' ').replace(/\n{2,}/g,'\n').trim();
+}
+// tách từ theo từ điển (khớp dài nhất), lấy pinyin theo ngữ cảnh để chọn nghĩa đúng
+function buildLesson(text,dict){
+  const ctxPy=(t)=>{try{return window.pinyinPro?pinyinPro.pinyin(t,{type:'array'}):[]}catch(e){return[]}};
+  const words=new Map(),order=[];
+  for(const run of text.match(/[\u3400-\u9fff]+/g)||[]){
+    const chars=[...run],py=ctxPy(run);let i=0;
+    while(i<chars.length){
+      let L=Math.min(dict.mx,chars.length-i),hit=null;
+      for(;L>=1;L--){const h=chars.slice(i,i+L).join('');if(dict.m.has(h)){hit=h;break}}
+      if(!hit){hit=chars[i];L=1}
+      if(!words.has(hit)){const ctx=py.slice(i,i+L).join(' '),c=dict.m.get(hit)||[];const e=c.find(x=>x.p===ctx)||c[0];
+        words.set(hit,{h:hit,p:e?e.p:ctx,v:e?e.v:'',hv:e?e.hv:'',keep:!!(e&&e.v)});order.push(hit)}
+      i+=L}
+  }
+  const sents=[];
+  for(const part of text.replace(/\n/g,'。').split(/(?<=[。！？!?；;])/)){const h=part.replace(/^[\s，。、；;：:]+/,'').trim();const n=[...h].filter(isHan).length;
+    if(n>=3&&n<=30&&!sents.some(x=>x.h===h)){let p='';try{p=window.pinyinPro?pinyinPro.pinyin(h.replace(/[^㐀-鿿]/g,'')):''}catch(e){}sents.push({h,p,v:'',keep:n>=4})}}
+  return{words:order.map(h=>words.get(h)),sents:sents.slice(0,12)};
+}
+function maker(){
+  app.innerHTML=`<button class="ghost" id="back">← Trang chính</button><div class="mk"><h1>Tạo bài từ ảnh</h1>
+   <p class="sub">Chụp trang giáo trình, bảng từ vựng hoặc đoạn văn tiếng Trung (chữ giản thể, chữ in rõ). App đọc chữ Hán, tra pinyin, nghĩa tiếng Việt và Hán Việt, rồi tạo bài có đủ Từ vựng, Nghe, Viết, Nói, Thẻ ghi nhớ.</p>
+   <div class="step">Bước 1 · Chọn ảnh</div>
+   <div class="row" style="justify-content:flex-start"><label class="upl"><input type="file" id="pic" accept="image/*" multiple hidden>📷 Chụp hoặc chọn ảnh</label><button id="run" disabled>Đọc chữ trong ảnh</button></div>
+   <div class="thumbs" id="thumbs"></div><div class="fb" id="ofb"></div>
+   <div class="step">Bước 2 · Kiểm tra chữ đọc được</div>
+   <p class="sub" style="margin:0 0 8px">Bạn có thể sửa chữ sai, xóa phần không cần, hoặc gõ/dán chữ Hán trực tiếp vào đây mà không cần ảnh.</p>
+   <textarea id="txt" class="zh" placeholder="Ví dụ: 我喜欢学习汉语。">${esc(MK.text)}</textarea>
+   <div class="row" style="justify-content:flex-start"><button class="pri" id="mk">Tạo bài từ chữ này</button></div><div class="fb" id="mfb"></div>
+   <div id="rev"></div></div>`;
+  $('#back').onclick=()=>{location.hash=''};
+  const pic=$('#pic'),run=$('#run'),ofb=$('#ofb'),txt=$('#txt');
+  txt.oninput=()=>{MK.text=txt.value};
+  pic.onchange=()=>{MK.imgs=[...pic.files];run.disabled=!MK.imgs.length;$('#thumbs').innerHTML='';MK.imgs.forEach(f=>{const i=new Image();i.src=URL.createObjectURL(f);i.alt='Ảnh đã chọn';$('#thumbs').append(i)});if(MK.imgs.length)run.click()};
+  run.onclick=async()=>{run.disabled=true;ofb.innerHTML='<span class="pulse">Đang chuẩn bị bộ đọc chữ (lần đầu cần tải khoảng 5 MB)…</span>';
+    try{const t=await ocr(MK.imgs,m=>{if(m.status==='recognizing text')ofb.innerHTML='<span class="pulse">Đang đọc chữ… '+Math.round(m.progress*100)+'%</span>';else if(/^ảnh/.test(m.status))ofb.innerHTML='<span class="pulse">Đang đọc '+esc(m.status)+'…</span>'});
+      const n=[...t].filter(isHan).length;
+      if(!n){ofb.innerHTML='<span class="bad-t">Không tìm thấy chữ Hán trong ảnh. Hãy chụp gần hơn, đủ sáng, chữ thẳng hàng rồi thử lại.</span>'}
+      else{MK.text=(txt.value.trim()?txt.value.trim()+'\n':'')+t;txt.value=MK.text;ofb.innerHTML='<span class="ok-t">Đã đọc được '+n+' chữ Hán. Kiểm tra ở Bước 2 rồi bấm "Tạo bài".</span>';txt.scrollIntoView({behavior:'smooth',block:'center'})}}
+    catch(e){ofb.innerHTML='<span class="bad-t">Không đọc được ảnh. Hãy kiểm tra mạng rồi thử lại.</span>'}
+    run.disabled=false};
+  $('#mk').onclick=async()=>{const t=txt.value.trim(),mfb=$('#mfb');if(![...t].some(isHan)){mfb.innerHTML='<span class="bad-t">Chưa có chữ Hán nào để tạo bài.</span>';return}
+    mfb.innerHTML='<span class="pulse">Đang tra từ điển (lần đầu cần tải khoảng 2,5 MB)…</span>';
+    try{const d=await loadDict();await loadScript('lib/pinyin-pro.min.js');const r=buildLesson(t,d);mfb.textContent='';review2(r)}catch(e){mfb.innerHTML='<span class="bad-t">Không tải được từ điển. Hãy kiểm tra mạng rồi thử lại.</span>'}};
+}
+function review2(r){
+  const box=$('#rev'),d=new Date(),dd=String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
+  const nk=()=>r.words.filter(w=>w.keep).length;
+  box.innerHTML=`<div class="step">Bước 3 · Chọn từ và đặt tên bài</div>
+   <p class="sub" style="margin:0 0 8px">Tìm thấy ${r.words.length} từ. Bỏ chọn từ không muốn học, sửa pinyin hoặc nghĩa nếu cần. Từ chưa có nghĩa sẽ không được thêm trừ khi bạn tự gõ nghĩa.</p>
+   <label class="sub">Tên bài<input type="text" id="tt" value="Bài từ ảnh ${dd}"></label>
+   <div id="wl">${r.words.map((w,i)=>`<div class="wr ${w.keep?'':'off'}" data-i="${i}"><input type="checkbox" ${w.keep?'checked':''} aria-label="Chọn ${esc(w.h)}"><span class="zh">${esc(w.h)}</span><div class="f"><input type="text" data-k="p" value="${esc(w.p)}" aria-label="Pinyin"><input type="text" data-k="v" value="${esc(w.v)}" placeholder="Gõ nghĩa tiếng Việt" aria-label="Nghĩa"><span class="hv">${w.hv?'Hán Việt: '+esc(w.hv):''}</span></div></div>`).join('')}</div>
+   ${r.sents.length?`<div class="step">Câu mẫu (dùng cho phần Nghe và Nói)</div><p class="sub" style="margin:0 0 8px">Gõ nghĩa tiếng Việt nếu bạn muốn câu xuất hiện trong bài nghe. Không bắt buộc.</p>
+   <div id="sl">${r.sents.map((s,i)=>`<div class="sr" data-i="${i}"><label style="display:flex;gap:10px;align-items:center"><input type="checkbox" ${s.keep?'checked':''} style="width:22px;height:22px;accent-color:var(--jade)"><span class="zh">${esc(s.h)}</span></label><span class="py">${pyHtml(s.p)}</span><input type="text" data-k="v" placeholder="Nghĩa tiếng Việt (không bắt buộc)" aria-label="Nghĩa câu"></div>`).join('')}</div>`:''}
+   <div class="row"><button class="pri" id="sv">Lưu bài (<span id="nk">${nk()}</span> từ)</button></div><div class="fb" id="sfb" style="text-align:center"></div>`;
+  box.querySelectorAll('.wr').forEach(row=>{const w=r.words[row.dataset.i],cb=row.querySelector('input[type=checkbox]');
+    cb.onchange=()=>{w.keep=cb.checked;row.classList.toggle('off',!w.keep);$('#nk').textContent=nk()};
+    row.querySelectorAll('input[type=text]').forEach(inp=>inp.oninput=()=>{w[inp.dataset.k]=inp.value.trim();if(inp.dataset.k==='v'&&w.v&&!w.keep){w.keep=true;cb.checked=true;row.classList.remove('off');$('#nk').textContent=nk()}})});
+  box.querySelectorAll('.sr').forEach(row=>{const s=r.sents[row.dataset.i];row.querySelector('input[type=checkbox]').onchange=e=>{s.keep=e.target.checked};row.querySelector('input[type=text]').oninput=e=>{s.v=e.target.value.trim()}});
+  box.scrollIntoView({behavior:'smooth'});
+  $('#sv').onclick=()=>{const ws=r.words.filter(w=>w.keep&&w.v&&w.p).map(w=>({h:w.h,p:w.p,v:w.v,hv:w.hv}));const sfb=$('#sfb');
+    if(ws.length<2){sfb.innerHTML='<span class="bad-t">Cần ít nhất 2 từ có nghĩa để tạo bài.</span>';return}
+    const ss=r.sents.filter(s=>s.keep).map(s=>({h:s.h,p:s.p,v:s.v}));
+    const l={id:'my'+Date.now().toString(36),title:$('#tt').value.trim()||'Bài từ ảnh '+dd,desc:'Tạo từ ảnh ngày '+dd,date:dd+'/'+d.getFullYear(),words:ws,sentences:ss};
+    if(!saveMine(loadMine().concat(l)))return;rebuild();MK={text:'',imgs:[]};tab='vocab';location.hash='bai-'+l.id};
+}
+
 /* ---------- điều hướng ---------- */
 let ALL_SENT=[];
-function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h==='on-tap')review();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
+function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h==='on-tap')review();else if(h==='tao-bai')maker();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 addEventListener('hashchange',route);
-fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;
-  const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]);ALL=ls.flatMap(l=>l.words);ALL_SENT=ls.flatMap(l=>l.sentences);
-  for(const w of ALL){const cs=[...w.h].filter(isHan),sy=sylls(w.p);if(cs.length===sy.length)cs.forEach((c,i)=>{if(!PYMAP[c]||cs.length===1)PYMAP[c]=sy[i]})}
+function rebuild(){const d=D;d.mine=loadMine();
+  const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]),all=ls.concat(d.mine);ALL=[];const seen=new Set();for(const w of all.flatMap(l=>l.words))if(!seen.has(w.h)){seen.add(w.h);ALL.push(w)}ALL_SENT=all.flatMap(l=>l.sentences);
+  PYMAP={};for(const w of ls.flatMap(l=>l.words).concat(d.mine.flatMap(l=>l.words))){const cs=[...w.h].filter(isHan),sy=sylls(w.p);if(cs.length===sy.length)cs.forEach((c,i)=>{if(!PYMAP[c]||cs.length===1)PYMAP[c]=sy[i]})}}
+fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();
   route();loadStrokes();
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
