@@ -111,6 +111,7 @@ footer a{color:inherit}
 .pulse{animation:p 1s infinite}@keyframes p{50%{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}.bar i{transition:none}}
 @media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
+.sq.pad{max-width:min(440px,100%);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}.sq.pad *{touch-action:none}.sq.pad svg{display:block}
 @media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px}.chips button{flex:none}}
 @media(max-width:460px){.today{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:minmax(0,1fr)}.stats{margin-left:0;gap:14px}}
 </style>
@@ -267,22 +268,24 @@ function listen(l,p){
   };
   show();
 }
+const lockTouch=el=>{const stop=e=>{if(e.cancelable)e.preventDefault()};['touchstart','touchmove','gesturestart','dblclick'].forEach(t=>el.addEventListener(t,stop,{passive:false}))};
 function write(l,p){
   const chars=lessonChars(l),s=LS(l.id);let cur=chars.find(c=>!s.write.includes(c))||chars[0],w=null;
   const draw=()=>{
     const wd=ALL.find(x=>x.h===cur)||l.words.find(x=>x.h.includes(cur));
     p.innerHTML=`<div class="quiz"><div class="chips">${chars.map(c=>`<button class="zh ${c===cur?'on':''} ${s.write.includes(c)?'done':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
      <p style="margin:0"><span class="py">${wd?pyHtml(wd.h===cur?wd.p:wd.p):''}</span> · ${esc(wd?(wd.h===cur?wd.v:'trong từ '+wd.h+' ('+wd.v+')'):'')}</p>
-     <div class="sq" id="ws" style="margin-top:12px"></div><div class="fb" id="fb">Viết từng nét theo đúng thứ tự vào ô vuông.</div>
-     <div class="row"><button id="anim">Xem cách viết</button><button class="pri" id="prac">Tập viết</button><button id="out">Ẩn nét mờ</button><button class="spk" data-say="${esc(cur)}" aria-label="Nghe">${SPK}</button></div>
-     <p class="note">Mẹo: viết bằng ngón tay trên điện thoại hoặc dùng chuột trên máy tính. Viết sai 3 lần, nét đúng sẽ hiện ra để gợi ý.</p></div>`;
+     <div class="sq pad" id="ws" style="margin-top:12px"></div><div class="fb" id="fb">Viết từng nét theo đúng thứ tự vào ô vuông.</div>
+     <div class="row"><button id="anim">Xem cách viết</button><button class="pri" id="prac">Tập viết</button><button id="hint">Gợi ý nét</button><button id="out">Ẩn nét mờ</button><button class="spk" data-say="${esc(cur)}" aria-label="Nghe">${SPK}</button></div>
+     <p class="note">Mẹo: viết bằng ngón tay trên điện thoại hoặc dùng chuột trên máy tính. Khung viết được giữ cố định khi bạn kéo nét. Bí nét nào thì bấm "Gợi ý nét", viết sai 3 lần nét đúng cũng tự hiện ra.</p></div>`;
     p.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cur=b.dataset.c;draw()});
     const el=$('#ws');if(!window.HanziWriter){el.innerHTML='<p class="empty">Không tải được công cụ tập viết. Hãy tải lại trang.</p>';return}
-    w=mkWriter(el,cur,{showOutline:true});let outline=true;
-    const quiz=()=>{w.quiz({showHintAfterMisses:3,onMistake:()=>{$('#fb').innerHTML='<span class="bad-t">Nét chưa đúng, thử lại nhé.</span>'},onCorrectStroke:d=>{$('#fb').textContent='Đúng! Còn '+d.strokesRemaining+' nét.'},onComplete:d=>{if(!s.write.includes(cur))s.write.push(cur);studied();save();renderStats();
+    lockTouch(el);w=mkWriter(el,cur,{showOutline:true});let outline=true,next=0;
+    const quiz=()=>{next=0;w.quiz({showHintAfterMisses:3,onMistake:()=>{$('#fb').innerHTML='<span class="bad-t">Nét chưa đúng, thử lại nhé.</span>'},onCorrectStroke:d=>{next=d.strokeNum+1;$('#fb').textContent='Đúng! Còn '+d.strokesRemaining+' nét.'},onComplete:d=>{if(!s.write.includes(cur))s.write.push(cur);studied();save();renderStats();
       $('#fb').innerHTML='<span class="ok-t">Hoàn thành chữ '+esc(cur)+(d.totalMistakes?' với '+d.totalMistakes+' lỗi.':' không sai nét nào!')+'</span>';const nx=chars.find(c=>!s.write.includes(c));
       if(nx){const b=document.createElement('button');b.className='pri';b.textContent='Chữ tiếp theo: '+nx;b.onclick=()=>{cur=nx;draw()};$('#fb').append(document.createElement('br'),b)}}})};
     $('#anim').onclick=()=>{w.cancelQuiz();w.animateCharacter()};$('#prac').onclick=quiz;
+    $('#hint').onclick=()=>{w.highlightStroke(next)};
     $('#out').onclick=()=>{outline=!outline;outline?w.showOutline():w.hideOutline();$('#out').textContent=outline?'Ẩn nét mờ':'Hiện nét mờ'};
     w.animateCharacter({onComplete:()=>quiz()});
   };
