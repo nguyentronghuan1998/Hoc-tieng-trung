@@ -16,7 +16,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--paper:light-dark(#fff,#1e1916);--ink:light-dark(#1b1614,#f3ece6);--mute:light-dark(#6b605a,#b3a69d);--red:light-dark(#c8231b,#e3483f);--redsoft:light-dark(#fbe3e0,#3a1c19);--jade:light-dark(#0e7a58,#3cc497);--line:light-dark(#ecd9d5,#3a2f2a);--grid:light-dark(#e9a39d,#7a3a35);--t1:light-dark(#c8231b,#ff6b61);--t2:light-dark(#c77800,#f2a93b);--t3:light-dark(#0e7a58,#3cc497);--t4:light-dark(#2950c4,#7d9cff);--t5:light-dark(#857a74,#a99d96)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(15px,calc(14px + .3vw),18px)/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 .zh{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
 button{font:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 16px}
 button:focus-visible,a:focus-visible{outline:3px solid var(--t4);outline-offset:2px}
@@ -111,7 +111,10 @@ footer a{color:inherit}
 .pulse{animation:p 1s infinite}@keyframes p{50%{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}.bar i{transition:none}}
 @media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
-.sq.pad{max-width:min(440px,100%);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}.sq.pad *{touch-action:none}.sq.pad svg{display:block}
+.sq.pad{max-width:none;width:clamp(220px,calc(100svh - 240px),min(480px,100%));touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}.sq.pad *{touch-action:none}.sq.pad svg{display:block}
+.sq:not(.pad){max-width:min(320px,55svh)}
+@media(max-width:480px){.tabs{gap:0}.tabs button{flex:1 1 0;padding:8px 2px;font-size:14px;line-height:1.2}main{padding-top:16px}h2{font-size:20px}.card{padding:16px}}
+@media(min-width:1024px){main,header .in{max-width:1180px}h2{font-size:24px}}
 @media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px}.chips button{flex:none}}
 @media(max-width:460px){.today{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:minmax(0,1fr)}.stats{margin-left:0;gap:14px}}
 </style>
@@ -269,6 +272,7 @@ function listen(l,p){
   show();
 }
 const lockTouch=el=>{const stop=e=>{if(e.cancelable)e.preventDefault()};['touchstart','touchmove','gesturestart','dblclick'].forEach(t=>el.addEventListener(t,stop,{passive:false}))};
+let wsResize=null;addEventListener('resize',()=>{clearTimeout(wsResize&&wsResize.t);if(wsResize)wsResize.t=setTimeout(wsResize,250)});
 function write(l,p){
   const chars=lessonChars(l),s=LS(l.id);let cur=chars.find(c=>!s.write.includes(c))||chars[0],w=null;
   const draw=()=>{
@@ -280,7 +284,8 @@ function write(l,p){
      <p class="note">Mẹo: viết bằng ngón tay trên điện thoại hoặc dùng chuột trên máy tính. Khung viết được giữ cố định khi bạn kéo nét. Bí nét nào thì bấm "Gợi ý nét", viết sai 3 lần nét đúng cũng tự hiện ra.</p></div>`;
     p.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cur=b.dataset.c;draw()});
     const el=$('#ws');if(!window.HanziWriter){el.innerHTML='<p class="empty">Không tải được công cụ tập viết. Hãy tải lại trang.</p>';return}
-    lockTouch(el);w=mkWriter(el,cur,{showOutline:true});let outline=true,next=0;
+    lockTouch(el);const sz=el.clientWidth;wsResize=()=>{const e=$('#ws');if(e===el&&Math.abs(e.clientWidth-sz)>16)draw()};w=mkWriter(el,cur,{showOutline:true});let outline=true,next=0;
+    requestAnimationFrame(()=>{const r=el.getBoundingClientRect(),rows=p.querySelectorAll('.row'),end=rows.length?rows[rows.length-1].getBoundingClientRect().bottom:r.bottom;if(r.top<0||end>innerHeight){const top=Math.max(8,innerHeight-(end-r.top)-8);scrollBy({top:r.top-top,behavior:'smooth'})}});
     const quiz=()=>{next=0;w.quiz({showHintAfterMisses:3,onMistake:()=>{$('#fb').innerHTML='<span class="bad-t">Nét chưa đúng, thử lại nhé.</span>'},onCorrectStroke:d=>{next=d.strokeNum+1;$('#fb').textContent='Đúng! Còn '+d.strokesRemaining+' nét.'},onComplete:d=>{if(!s.write.includes(cur))s.write.push(cur);studied();save();renderStats();
       $('#fb').innerHTML='<span class="ok-t">Hoàn thành chữ '+esc(cur)+(d.totalMistakes?' với '+d.totalMistakes+' lỗi.':' không sai nét nào!')+'</span>';const nx=chars.find(c=>!s.write.includes(c));
       if(nx){const b=document.createElement('button');b.className='pri';b.textContent='Chữ tiếp theo: '+nx;b.onclick=()=>{cur=nx;draw()};$('#fb').append(document.createElement('br'),b)}}})};
