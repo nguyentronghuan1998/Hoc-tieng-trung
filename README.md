@@ -20,3 +20,15 @@ Bài từ ảnh dùng:
 - Nét chữ cho chữ ngoài bài HSK: tải từ `hanzi-writer-data` qua jsDelivr.
 
 Tạo lại dữ liệu: `tools/build-dict.py` (từ điển), `tools/build-strokes.py` (nét chữ của các bài trong `lessons.json`).
+
+## Học tiếng Anh (`en.html`)
+
+Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
+
+- **Từ vựng**: từ, phiên âm IPA (giọng Mỹ), nghĩa tiếng Việt, câu mẫu, nghe phát âm
+- **Nghe**: nghe chọn từ / nghĩa, nghe câu, nghe và gõ lại
+- **Viết**: gõ từ tiếng Anh theo nghĩa tiếng Việt (có gợi ý từng chữ cái), xếp từ thành câu
+- **Nói**: máy nghe bằng SpeechRecognition (en-US) và chấm điểm 0-100 theo từng từ; đạt từ 80. Trình duyệt không hỗ trợ thì ghi âm, nghe lại và tự đánh giá
+- **Thẻ ghi nhớ** và **Ôn tập** như phần tiếng Trung
+
+Bài học ở `data/english.json`, tạo bằng `tools/build-english.py`. Tiến độ lưu riêng trong localStorage key `eng.v1`.

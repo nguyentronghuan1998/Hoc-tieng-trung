@@ -1,0 +1,1222 @@
+{
+"schema": 1,
+"lang": "en",
+"levels": [
+{
+"id": "co-ban",
+"name": "Đời sống hằng ngày",
+"desc": "Những chủ đề gặp mỗi ngày: chào hỏi, số đếm, gia đình, đồ ăn, thời gian, nhà cửa, thời tiết.",
+"lessons": [
+{
+"id": "t-01",
+"title": "Chào hỏi",
+"desc": "Chào, tạm biệt, cảm ơn, giới thiệu tên",
+"words": [
+{
+"w": "hello",
+"ipa": "/həˈloʊ/",
+"v": "xin chào"
+},
+{
+"w": "hi",
+"ipa": "/haɪ/",
+"v": "chào (thân mật)"
+},
+{
+"w": "goodbye",
+"ipa": "/ˌɡʊdˈbaɪ/",
+"v": "tạm biệt"
+},
+{
+"w": "bye",
+"ipa": "/baɪ/",
+"v": "tạm biệt (thân mật)"
+},
+{
+"w": "good morning",
+"ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+"v": "chào buổi sáng"
+},
+{
+"w": "good night",
+"ipa": "/ɡʊd ˈnaɪt/",
+"v": "chúc ngủ ngon"
+},
+{
+"w": "thank you",
+"ipa": "/ˈθæŋk juː/",
+"v": "cảm ơn"
+},
+{
+"w": "please",
+"ipa": "/pliːz/",
+"v": "làm ơn, xin vui lòng"
+},
+{
+"w": "sorry",
+"ipa": "/ˈsɑːri/",
+"v": "xin lỗi"
+},
+{
+"w": "yes",
+"ipa": "/jes/",
+"v": "vâng, có"
+},
+{
+"w": "no",
+"ipa": "/noʊ/",
+"v": "không"
+},
+{
+"w": "name",
+"ipa": "/neɪm/",
+"v": "tên"
+}
+],
+"sentences": [
+{
+"e": "Hello, my name is Lan.",
+"v": "Xin chào, tôi tên là Lan."
+},
+{
+"e": "What is your name?",
+"v": "Bạn tên là gì?"
+},
+{
+"e": "Nice to meet you.",
+"v": "Rất vui được gặp bạn."
+},
+{
+"e": "Thank you very much.",
+"v": "Cảm ơn bạn rất nhiều."
+},
+{
+"e": "How are you? I am fine.",
+"v": "Bạn khỏe không? Tôi khỏe."
+}
+]
+},
+{
+"id": "t-02",
+"title": "Số đếm",
+"desc": "Số từ 1 đến 20 và hỏi tuổi",
+"words": [
+{
+"w": "one",
+"ipa": "/wʌn/",
+"v": "một"
+},
+{
+"w": "two",
+"ipa": "/tuː/",
+"v": "hai"
+},
+{
+"w": "three",
+"ipa": "/θriː/",
+"v": "ba"
+},
+{
+"w": "four",
+"ipa": "/fɔːr/",
+"v": "bốn"
+},
+{
+"w": "five",
+"ipa": "/faɪv/",
+"v": "năm"
+},
+{
+"w": "six",
+"ipa": "/sɪks/",
+"v": "sáu"
+},
+{
+"w": "seven",
+"ipa": "/ˈsevən/",
+"v": "bảy"
+},
+{
+"w": "eight",
+"ipa": "/eɪt/",
+"v": "tám"
+},
+{
+"w": "nine",
+"ipa": "/naɪn/",
+"v": "chín"
+},
+{
+"w": "ten",
+"ipa": "/ten/",
+"v": "mười"
+},
+{
+"w": "twelve",
+"ipa": "/twelv/",
+"v": "mười hai"
+},
+{
+"w": "twenty",
+"ipa": "/ˈtwenti/",
+"v": "hai mươi"
+}
+],
+"sentences": [
+{
+"e": "How old are you?",
+"v": "Bạn bao nhiêu tuổi?"
+},
+{
+"e": "I am twenty years old.",
+"v": "Tôi hai mươi tuổi."
+},
+{
+"e": "I have two brothers.",
+"v": "Tôi có hai anh em trai."
+},
+{
+"e": "My phone number is nine five three.",
+"v": "Số điện thoại của tôi là chín năm ba."
+}
+]
+},
+{
+"id": "t-03",
+"title": "Gia đình",
+"desc": "Bố mẹ, anh chị em, nói về gia đình",
+"words": [
+{
+"w": "family",
+"ipa": "/ˈfæməli/",
+"v": "gia đình"
+},
+{
+"w": "father",
+"ipa": "/ˈfɑːðər/",
+"v": "bố"
+},
+{
+"w": "mother",
+"ipa": "/ˈmʌðər/",
+"v": "mẹ"
+},
+{
+"w": "brother",
+"ipa": "/ˈbrʌðər/",
+"v": "anh/em trai"
+},
+{
+"w": "sister",
+"ipa": "/ˈsɪstər/",
+"v": "chị/em gái"
+},
+{
+"w": "son",
+"ipa": "/sʌn/",
+"v": "con trai"
+},
+{
+"w": "daughter",
+"ipa": "/ˈdɔːtər/",
+"v": "con gái"
+},
+{
+"w": "husband",
+"ipa": "/ˈhʌzbənd/",
+"v": "chồng"
+},
+{
+"w": "wife",
+"ipa": "/waɪf/",
+"v": "vợ"
+},
+{
+"w": "baby",
+"ipa": "/ˈbeɪbi/",
+"v": "em bé"
+},
+{
+"w": "grandfather",
+"ipa": "/ˈɡrænfɑːðər/",
+"v": "ông"
+},
+{
+"w": "grandmother",
+"ipa": "/ˈɡrænmʌðər/",
+"v": "bà"
+}
+],
+"sentences": [
+{
+"e": "This is my family.",
+"v": "Đây là gia đình tôi."
+},
+{
+"e": "My mother is a teacher.",
+"v": "Mẹ tôi là giáo viên."
+},
+{
+"e": "I have one sister.",
+"v": "Tôi có một chị/em gái."
+},
+{
+"e": "Do you have any brothers?",
+"v": "Bạn có anh em trai không?"
+}
+]
+},
+{
+"id": "t-04",
+"title": "Màu sắc và đồ vật",
+"desc": "Màu sắc, đồ dùng quanh mình",
+"words": [
+{
+"w": "red",
+"ipa": "/red/",
+"v": "màu đỏ"
+},
+{
+"w": "blue",
+"ipa": "/bluː/",
+"v": "màu xanh dương"
+},
+{
+"w": "green",
+"ipa": "/ɡriːn/",
+"v": "màu xanh lá"
+},
+{
+"w": "yellow",
+"ipa": "/ˈjeloʊ/",
+"v": "màu vàng"
+},
+{
+"w": "black",
+"ipa": "/blæk/",
+"v": "màu đen"
+},
+{
+"w": "white",
+"ipa": "/waɪt/",
+"v": "màu trắng"
+},
+{
+"w": "book",
+"ipa": "/bʊk/",
+"v": "quyển sách"
+},
+{
+"w": "pen",
+"ipa": "/pen/",
+"v": "cái bút"
+},
+{
+"w": "bag",
+"ipa": "/bæɡ/",
+"v": "cái túi, cặp"
+},
+{
+"w": "phone",
+"ipa": "/foʊn/",
+"v": "điện thoại"
+},
+{
+"w": "table",
+"ipa": "/ˈteɪbəl/",
+"v": "cái bàn"
+},
+{
+"w": "chair",
+"ipa": "/tʃer/",
+"v": "cái ghế"
+}
+],
+"sentences": [
+{
+"e": "What color is it?",
+"v": "Nó màu gì?"
+},
+{
+"e": "My bag is black.",
+"v": "Cặp của tôi màu đen."
+},
+{
+"e": "This is a red pen.",
+"v": "Đây là một cái bút đỏ."
+},
+{
+"e": "The book is on the table.",
+"v": "Quyển sách ở trên bàn."
+}
+]
+},
+{
+"id": "t-05",
+"title": "Đồ ăn và đồ uống",
+"desc": "Gọi món, nói món mình thích",
+"words": [
+{
+"w": "water",
+"ipa": "/ˈwɔːtər/",
+"v": "nước"
+},
+{
+"w": "rice",
+"ipa": "/raɪs/",
+"v": "cơm, gạo"
+},
+{
+"w": "bread",
+"ipa": "/bred/",
+"v": "bánh mì"
+},
+{
+"w": "egg",
+"ipa": "/eɡ/",
+"v": "quả trứng"
+},
+{
+"w": "chicken",
+"ipa": "/ˈtʃɪkɪn/",
+"v": "thịt gà, con gà"
+},
+{
+"w": "fish",
+"ipa": "/fɪʃ/",
+"v": "cá"
+},
+{
+"w": "apple",
+"ipa": "/ˈæpəl/",
+"v": "quả táo"
+},
+{
+"w": "milk",
+"ipa": "/mɪlk/",
+"v": "sữa"
+},
+{
+"w": "coffee",
+"ipa": "/ˈkɔːfi/",
+"v": "cà phê"
+},
+{
+"w": "tea",
+"ipa": "/tiː/",
+"v": "trà"
+},
+{
+"w": "eat",
+"ipa": "/iːt/",
+"v": "ăn"
+},
+{
+"w": "drink",
+"ipa": "/drɪŋk/",
+"v": "uống"
+}
+],
+"sentences": [
+{
+"e": "I am hungry.",
+"v": "Tôi đói."
+},
+{
+"e": "I would like a cup of coffee.",
+"v": "Tôi muốn một cốc cà phê."
+},
+{
+"e": "Do you like fish?",
+"v": "Bạn có thích cá không?"
+},
+{
+"e": "I eat rice every day.",
+"v": "Tôi ăn cơm mỗi ngày."
+}
+]
+},
+{
+"id": "t-06",
+"title": "Thời gian",
+"desc": "Giờ, ngày trong tuần, hôm nay, ngày mai",
+"words": [
+{
+"w": "time",
+"ipa": "/taɪm/",
+"v": "thời gian, giờ"
+},
+{
+"w": "day",
+"ipa": "/deɪ/",
+"v": "ngày"
+},
+{
+"w": "week",
+"ipa": "/wiːk/",
+"v": "tuần"
+},
+{
+"w": "today",
+"ipa": "/təˈdeɪ/",
+"v": "hôm nay"
+},
+{
+"w": "tomorrow",
+"ipa": "/təˈmɑːroʊ/",
+"v": "ngày mai"
+},
+{
+"w": "yesterday",
+"ipa": "/ˈjestərdeɪ/",
+"v": "hôm qua"
+},
+{
+"w": "Monday",
+"ipa": "/ˈmʌndeɪ/",
+"v": "thứ Hai"
+},
+{
+"w": "Friday",
+"ipa": "/ˈfraɪdeɪ/",
+"v": "thứ Sáu"
+},
+{
+"w": "Sunday",
+"ipa": "/ˈsʌndeɪ/",
+"v": "Chủ nhật"
+},
+{
+"w": "morning",
+"ipa": "/ˈmɔːrnɪŋ/",
+"v": "buổi sáng"
+},
+{
+"w": "evening",
+"ipa": "/ˈiːvnɪŋ/",
+"v": "buổi tối"
+},
+{
+"w": "o'clock",
+"ipa": "/əˈklɑːk/",
+"v": "giờ (đúng)"
+}
+],
+"sentences": [
+{
+"e": "What time is it?",
+"v": "Mấy giờ rồi?"
+},
+{
+"e": "It is seven o'clock.",
+"v": "Bây giờ là bảy giờ."
+},
+{
+"e": "Today is Monday.",
+"v": "Hôm nay là thứ Hai."
+},
+{
+"e": "See you tomorrow.",
+"v": "Hẹn gặp lại ngày mai."
+}
+]
+},
+{
+"id": "t-07",
+"title": "Nhà cửa",
+"desc": "Phòng trong nhà, nơi bạn sống",
+"words": [
+{
+"w": "house",
+"ipa": "/haʊs/",
+"v": "ngôi nhà"
+},
+{
+"w": "home",
+"ipa": "/hoʊm/",
+"v": "nhà (tổ ấm)"
+},
+{
+"w": "room",
+"ipa": "/ruːm/",
+"v": "căn phòng"
+},
+{
+"w": "kitchen",
+"ipa": "/ˈkɪtʃɪn/",
+"v": "nhà bếp"
+},
+{
+"w": "bedroom",
+"ipa": "/ˈbedruːm/",
+"v": "phòng ngủ"
+},
+{
+"w": "bathroom",
+"ipa": "/ˈbæθruːm/",
+"v": "phòng tắm"
+},
+{
+"w": "door",
+"ipa": "/dɔːr/",
+"v": "cửa ra vào"
+},
+{
+"w": "window",
+"ipa": "/ˈwɪndoʊ/",
+"v": "cửa sổ"
+},
+{
+"w": "bed",
+"ipa": "/bed/",
+"v": "cái giường"
+},
+{
+"w": "live",
+"ipa": "/lɪv/",
+"v": "sống, ở"
+},
+{
+"w": "city",
+"ipa": "/ˈsɪti/",
+"v": "thành phố"
+},
+{
+"w": "street",
+"ipa": "/striːt/",
+"v": "đường phố"
+}
+],
+"sentences": [
+{
+"e": "Where do you live?",
+"v": "Bạn sống ở đâu?"
+},
+{
+"e": "I live in Hanoi.",
+"v": "Tôi sống ở Hà Nội."
+},
+{
+"e": "My house has three rooms.",
+"v": "Nhà tôi có ba phòng."
+},
+{
+"e": "Please close the door.",
+"v": "Làm ơn đóng cửa lại."
+}
+]
+},
+{
+"id": "t-08",
+"title": "Hoạt động hằng ngày",
+"desc": "Động từ thường dùng mỗi ngày",
+"words": [
+{
+"w": "go",
+"ipa": "/ɡoʊ/",
+"v": "đi"
+},
+{
+"w": "come",
+"ipa": "/kʌm/",
+"v": "đến"
+},
+{
+"w": "work",
+"ipa": "/wɜːrk/",
+"v": "làm việc"
+},
+{
+"w": "study",
+"ipa": "/ˈstʌdi/",
+"v": "học"
+},
+{
+"w": "read",
+"ipa": "/riːd/",
+"v": "đọc"
+},
+{
+"w": "write",
+"ipa": "/raɪt/",
+"v": "viết"
+},
+{
+"w": "speak",
+"ipa": "/spiːk/",
+"v": "nói"
+},
+{
+"w": "listen",
+"ipa": "/ˈlɪsən/",
+"v": "nghe"
+},
+{
+"w": "sleep",
+"ipa": "/sliːp/",
+"v": "ngủ"
+},
+{
+"w": "wake up",
+"ipa": "/weɪk ʌp/",
+"v": "thức dậy"
+},
+{
+"w": "school",
+"ipa": "/skuːl/",
+"v": "trường học"
+},
+{
+"w": "every day",
+"ipa": "/ˈevri deɪ/",
+"v": "mỗi ngày"
+}
+],
+"sentences": [
+{
+"e": "I wake up at six o'clock.",
+"v": "Tôi thức dậy lúc sáu giờ."
+},
+{
+"e": "She goes to school every day.",
+"v": "Cô ấy đi học mỗi ngày."
+},
+{
+"e": "I study English in the evening.",
+"v": "Tôi học tiếng Anh vào buổi tối."
+},
+{
+"e": "Can you speak English?",
+"v": "Bạn có nói được tiếng Anh không?"
+}
+]
+},
+{
+"id": "t-10",
+"title": "Thời tiết và cảm xúc",
+"desc": "Nói về trời và cảm giác của bạn",
+"words": [
+{
+"w": "weather",
+"ipa": "/ˈweðər/",
+"v": "thời tiết"
+},
+{
+"w": "hot",
+"ipa": "/hɑːt/",
+"v": "nóng"
+},
+{
+"w": "cold",
+"ipa": "/koʊld/",
+"v": "lạnh"
+},
+{
+"w": "rain",
+"ipa": "/reɪn/",
+"v": "mưa"
+},
+{
+"w": "sunny",
+"ipa": "/ˈsʌni/",
+"v": "nắng"
+},
+{
+"w": "happy",
+"ipa": "/ˈhæpi/",
+"v": "vui"
+},
+{
+"w": "sad",
+"ipa": "/sæd/",
+"v": "buồn"
+},
+{
+"w": "tired",
+"ipa": "/ˈtaɪərd/",
+"v": "mệt"
+},
+{
+"w": "hungry",
+"ipa": "/ˈhʌŋɡri/",
+"v": "đói"
+},
+{
+"w": "good",
+"ipa": "/ɡʊd/",
+"v": "tốt"
+},
+{
+"w": "bad",
+"ipa": "/bæd/",
+"v": "tệ, xấu"
+},
+{
+"w": "very",
+"ipa": "/ˈveri/",
+"v": "rất"
+}
+],
+"sentences": [
+{
+"e": "How is the weather today?",
+"v": "Hôm nay thời tiết thế nào?"
+},
+{
+"e": "It is very hot today.",
+"v": "Hôm nay trời rất nóng."
+},
+{
+"e": "I am tired.",
+"v": "Tôi mệt."
+},
+{
+"e": "I am very happy to see you.",
+"v": "Tôi rất vui được gặp bạn."
+}
+]
+}
+]
+},
+{
+"id": "ra-ngoai",
+"name": "Ra ngoài và đi lại",
+"desc": "Mua sắm, hỏi đường, đi nhà hàng, du lịch.",
+"lessons": [
+{
+"id": "t-09",
+"title": "Mua sắm",
+"desc": "Hỏi giá, mua hàng",
+"words": [
+{
+"w": "buy",
+"ipa": "/baɪ/",
+"v": "mua"
+},
+{
+"w": "sell",
+"ipa": "/sel/",
+"v": "bán"
+},
+{
+"w": "shop",
+"ipa": "/ʃɑːp/",
+"v": "cửa hàng"
+},
+{
+"w": "market",
+"ipa": "/ˈmɑːrkɪt/",
+"v": "chợ"
+},
+{
+"w": "money",
+"ipa": "/ˈmʌni/",
+"v": "tiền"
+},
+{
+"w": "price",
+"ipa": "/praɪs/",
+"v": "giá"
+},
+{
+"w": "cheap",
+"ipa": "/tʃiːp/",
+"v": "rẻ"
+},
+{
+"w": "expensive",
+"ipa": "/ɪkˈspensɪv/",
+"v": "đắt"
+},
+{
+"w": "big",
+"ipa": "/bɪɡ/",
+"v": "to, lớn"
+},
+{
+"w": "small",
+"ipa": "/smɔːl/",
+"v": "nhỏ"
+},
+{
+"w": "shirt",
+"ipa": "/ʃɜːrt/",
+"v": "áo sơ mi"
+},
+{
+"w": "shoes",
+"ipa": "/ʃuːz/",
+"v": "đôi giày"
+}
+],
+"sentences": [
+{
+"e": "How much is this?",
+"v": "Cái này bao nhiêu tiền?"
+},
+{
+"e": "It is too expensive.",
+"v": "Nó đắt quá."
+},
+{
+"e": "I want to buy a new shirt.",
+"v": "Tôi muốn mua một cái áo mới."
+},
+{
+"e": "Do you have a smaller size?",
+"v": "Bạn có cỡ nhỏ hơn không?"
+}
+]
+},
+{
+"id": "t-11",
+"title": "Hỏi đường",
+"desc": "Hỏi và chỉ đường, phương tiện đi lại",
+"words": [
+{
+"w": "where",
+"ipa": "/wer/",
+"v": "ở đâu"
+},
+{
+"w": "left",
+"ipa": "/left/",
+"v": "bên trái"
+},
+{
+"w": "right",
+"ipa": "/raɪt/",
+"v": "bên phải"
+},
+{
+"w": "straight",
+"ipa": "/streɪt/",
+"v": "thẳng"
+},
+{
+"w": "near",
+"ipa": "/nɪr/",
+"v": "gần"
+},
+{
+"w": "far",
+"ipa": "/fɑːr/",
+"v": "xa"
+},
+{
+"w": "turn",
+"ipa": "/tɜːrn/",
+"v": "rẽ"
+},
+{
+"w": "bus",
+"ipa": "/bʌs/",
+"v": "xe buýt"
+},
+{
+"w": "taxi",
+"ipa": "/ˈtæksi/",
+"v": "taxi"
+},
+{
+"w": "station",
+"ipa": "/ˈsteɪʃən/",
+"v": "nhà ga, trạm"
+},
+{
+"w": "hospital",
+"ipa": "/ˈhɑːspɪtəl/",
+"v": "bệnh viện"
+},
+{
+"w": "map",
+"ipa": "/mæp/",
+"v": "bản đồ"
+}
+],
+"sentences": [
+{
+"e": "Excuse me, where is the station?",
+"v": "Xin lỗi, nhà ga ở đâu?"
+},
+{
+"e": "Go straight and turn left.",
+"v": "Đi thẳng rồi rẽ trái."
+},
+{
+"e": "Is it far from here?",
+"v": "Chỗ đó có xa đây không?"
+},
+{
+"e": "It is near the market.",
+"v": "Nó ở gần chợ."
+}
+]
+},
+{
+"id": "t-12",
+"title": "Ở nhà hàng",
+"desc": "Gọi món, thanh toán",
+"words": [
+{
+"w": "restaurant",
+"ipa": "/ˈrestərɑːnt/",
+"v": "nhà hàng"
+},
+{
+"w": "menu",
+"ipa": "/ˈmenjuː/",
+"v": "thực đơn"
+},
+{
+"w": "order",
+"ipa": "/ˈɔːrdər/",
+"v": "gọi món"
+},
+{
+"w": "waiter",
+"ipa": "/ˈweɪtər/",
+"v": "người phục vụ"
+},
+{
+"w": "bill",
+"ipa": "/bɪl/",
+"v": "hóa đơn"
+},
+{
+"w": "delicious",
+"ipa": "/dɪˈlɪʃəs/",
+"v": "ngon"
+},
+{
+"w": "spicy",
+"ipa": "/ˈspaɪsi/",
+"v": "cay"
+},
+{
+"w": "sweet",
+"ipa": "/swiːt/",
+"v": "ngọt"
+},
+{
+"w": "salt",
+"ipa": "/sɔːlt/",
+"v": "muối"
+},
+{
+"w": "beef",
+"ipa": "/biːf/",
+"v": "thịt bò"
+},
+{
+"w": "noodles",
+"ipa": "/ˈnuːdəlz/",
+"v": "mì, phở, bún"
+},
+{
+"w": "table for two",
+"ipa": "/ˈteɪbəl fər tuː/",
+"v": "bàn cho hai người"
+}
+],
+"sentences": [
+{
+"e": "Can I see the menu, please?",
+"v": "Cho tôi xem thực đơn được không?"
+},
+{
+"e": "I would like to order now.",
+"v": "Tôi muốn gọi món bây giờ."
+},
+{
+"e": "Not too spicy, please.",
+"v": "Làm ơn đừng cay quá."
+},
+{
+"e": "Can I have the bill, please?",
+"v": "Cho tôi xin hóa đơn."
+}
+]
+},
+{
+"id": "t-13",
+"title": "Du lịch và khách sạn",
+"desc": "Đặt phòng, sân bay, hộ chiếu",
+"words": [
+{
+"w": "travel",
+"ipa": "/ˈtrævəl/",
+"v": "du lịch, đi lại"
+},
+{
+"w": "hotel",
+"ipa": "/hoʊˈtel/",
+"v": "khách sạn"
+},
+{
+"w": "airport",
+"ipa": "/ˈerpɔːrt/",
+"v": "sân bay"
+},
+{
+"w": "ticket",
+"ipa": "/ˈtɪkɪt/",
+"v": "vé"
+},
+{
+"w": "passport",
+"ipa": "/ˈpæspɔːrt/",
+"v": "hộ chiếu"
+},
+{
+"w": "plane",
+"ipa": "/pleɪn/",
+"v": "máy bay"
+},
+{
+"w": "booking",
+"ipa": "/ˈbʊkɪŋ/",
+"v": "đặt chỗ"
+},
+{
+"w": "key",
+"ipa": "/kiː/",
+"v": "chìa khóa"
+},
+{
+"w": "check in",
+"ipa": "/tʃek ɪn/",
+"v": "nhận phòng, làm thủ tục"
+},
+{
+"w": "beach",
+"ipa": "/biːtʃ/",
+"v": "bãi biển"
+},
+{
+"w": "photo",
+"ipa": "/ˈfoʊtoʊ/",
+"v": "bức ảnh"
+},
+{
+"w": "luggage",
+"ipa": "/ˈlʌɡɪdʒ/",
+"v": "hành lý"
+}
+],
+"sentences": [
+{
+"e": "I have a booking for two nights.",
+"v": "Tôi đã đặt phòng hai đêm."
+},
+{
+"e": "Where can I buy a ticket?",
+"v": "Tôi có thể mua vé ở đâu?"
+},
+{
+"e": "Can you take a photo of us?",
+"v": "Bạn chụp giúp chúng tôi một tấm ảnh được không?"
+},
+{
+"e": "My flight is at nine o'clock.",
+"v": "Chuyến bay của tôi lúc chín giờ."
+}
+]
+}
+]
+},
+{
+"id": "cong-viec",
+"name": "Công việc",
+"desc": "Nghề nghiệp, văn phòng, họp, email.",
+"lessons": [
+{
+"id": "t-14",
+"title": "Công việc",
+"desc": "Nghề nghiệp, văn phòng, cuộc họp",
+"words": [
+{
+"w": "job",
+"ipa": "/dʒɑːb/",
+"v": "công việc, nghề"
+},
+{
+"w": "office",
+"ipa": "/ˈɔːfɪs/",
+"v": "văn phòng"
+},
+{
+"w": "company",
+"ipa": "/ˈkʌmpəni/",
+"v": "công ty"
+},
+{
+"w": "boss",
+"ipa": "/bɔːs/",
+"v": "sếp"
+},
+{
+"w": "meeting",
+"ipa": "/ˈmiːtɪŋ/",
+"v": "cuộc họp"
+},
+{
+"w": "email",
+"ipa": "/ˈiːmeɪl/",
+"v": "thư điện tử"
+},
+{
+"w": "busy",
+"ipa": "/ˈbɪzi/",
+"v": "bận"
+},
+{
+"w": "teacher",
+"ipa": "/ˈtiːtʃər/",
+"v": "giáo viên"
+},
+{
+"w": "doctor",
+"ipa": "/ˈdɑːktər/",
+"v": "bác sĩ"
+},
+{
+"w": "engineer",
+"ipa": "/ˌendʒɪˈnɪr/",
+"v": "kỹ sư"
+},
+{
+"w": "student",
+"ipa": "/ˈstuːdənt/",
+"v": "học sinh, sinh viên"
+},
+{
+"w": "colleague",
+"ipa": "/ˈkɑːliːɡ/",
+"v": "đồng nghiệp"
+}
+],
+"sentences": [
+{
+"e": "What do you do?",
+"v": "Bạn làm nghề gì?"
+},
+{
+"e": "I am an engineer.",
+"v": "Tôi là kỹ sư."
+},
+{
+"e": "I have a meeting at ten.",
+"v": "Tôi có cuộc họp lúc mười giờ."
+},
+{
+"e": "I will send you an email.",
+"v": "Tôi sẽ gửi email cho bạn."
+}
+]
+}
+]
+}
+],
+"topics": []
+}
