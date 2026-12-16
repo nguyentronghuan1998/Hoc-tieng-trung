@@ -128,7 +128,7 @@ footer a{color:inherit}
   <div class="stats" id="stats"></div>
 </div></header>
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
-<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL). Từ điển cho bài từ ảnh: <a href="https://github.com/ph0ngp/CVDICT">CVDICT</a> (CC BY-SA 4.0), Hán Việt: <a href="https://github.com/ph0ngp/hanviet-pinyin-words">hanviet-pinyin-words</a>, nhận chữ: <a href="https://github.com/naptha/tesseract.js">Tesseract.js</a>.</footer>
+<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL). Từ điển cho bài từ ảnh: <a href="https://github.com/ph0ngp/CVDICT">CVDICT</a> (CC BY-SA 4.0), Hán Việt: <a href="https://github.com/ph0ngp/hanviet-pinyin-words">hanviet-pinyin-words</a>, nhận chữ: <a href="https://github.com/naptha/tesseract.js">Tesseract.js</a>.</footer>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="lib/pinyin-pro.min.js" defer></script>
 <script>
@@ -604,5 +604,6 @@ fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
 </script>
+<script src="lib/visit.js" defer></script>
 </body>
 </html>

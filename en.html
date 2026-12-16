@@ -159,7 +159,7 @@ body{background:var(--bg)}
   <div class="stats" id="stats"></div>
 </div></header>
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
-<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Phát âm dùng giọng đọc tiếng Anh có sẵn trong máy, phiên âm theo giọng Mỹ.</footer>
+<footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Phát âm dùng giọng đọc tiếng Anh có sẵn trong máy, phiên âm theo giọng Mỹ.</footer>
 <script>
 {
 const $=s=>document.querySelector(s), app=$('#app');
@@ -434,5 +434,6 @@ fetch('data/english.json').then(r=>r.json()).then(d=>{D=d;
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
 </script>
+<script src="lib/visit.js" defer></script>
 </body>
 </html>
