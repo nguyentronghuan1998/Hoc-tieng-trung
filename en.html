@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Học tiếng Anh giao tiếp</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--paper:light-dark(#fff,#1e1916);--ink:light-dark(#1b1614,#f3ece6);--mute:light-dark(#6b605a,#b3a69d);--red:light-dark(#c8231b,#e3483f);--redsoft:light-dark(#fbe3e0,#3a1c19);--jade:light-dark(#0e7a58,#3cc497);--line:light-dark(#ecd9d5,#3a2f2a);--grid:light-dark(#e9a39d,#7a3a35);--t1:light-dark(#c8231b,#ff6b61);--t2:light-dark(#c77800,#f2a93b);--t3:light-dark(#0e7a58,#3cc497);--t4:light-dark(#2950c4,#7d9cff);--t5:light-dark(#857a74,#a99d96)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -151,8 +151,9 @@ body{background:var(--bg)}
 @media(max-width:480px){.sw{order:3}.slots i{width:20px;height:30px;font-size:19px}}
 @media(prefers-reduced-motion:reduce){.tin input.wrong{animation:none}}
 </style>
+<link rel="stylesheet" href="lib/fun.css">
 </head>
-<body>
+<body class="app-en">
 <header><div class="in">
   <a class="logo" href="#"><b class="en">Aa</b>Học tiếng Anh</a>
   <a class="sw" href="./">汉 Học tiếng Trung</a>
@@ -228,7 +229,7 @@ function home(){
      ${ex?`<p class="ex"><span class="en">${esc(ex.e)}</span><br><small class="sub">${esc(ex.v)}</small></p>`:''}
      <div class="row" style="justify-content:flex-start"><button class="spk" data-say="${esc(cw.w)}" aria-label="Nghe">${SPK}</button>${ex?`<button data-say="${esc(ex.e)}">▶ Nghe câu</button>`:''}</div></section>
    <section class="card review"><div class="n">${due}</div><b>thẻ từ vựng cần ôn hôm nay</b>
-    <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với chủ đề Chào hỏi, phần Thẻ ghi nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
+    <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với chủ đề Chào hỏi, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Chào hỏi</button>'}</div></section>
   </div>
   <h2>Học theo chủ đề giao tiếp</h2>
@@ -244,7 +245,7 @@ function home(){
 
 /* ---------- trang bài học ---------- */
 let tab='vocab';
-const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ ghi nhớ']];
+const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ nhớ']];
 const findLesson=id=>{for(const lv of D.levels){const l=lv.lessons.find(x=>x.id===id);if(l)return{l,lv}}return null};
 function lesson(id){
   const f=findLesson(id);if(!f){location.hash='';return}
@@ -434,6 +435,7 @@ fetch('data/english.json').then(r=>r.json()).then(d=>{D=d;
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
 </script>
+<script src="lib/fun.js" defer></script>
 <script src="lib/visit.js" defer></script>
 </body>
 </html>

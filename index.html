@@ -6,7 +6,7 @@
 <title>Học tiếng Trung HSK</title>
 <meta name="claude:search" content="Ứng dụng học tiếng Trung theo lộ trình HSK, giao diện tiếng Việt. Người học nghe phát âm, tập viết chữ Hán theo thứ tự nét trên ô điền tự cách, luyện nói có chấm thanh điệu và ôn từ vựng bằng thẻ ghi nhớ lặp lại ngắt quãng. Trông như một cuốn vở tập viết ô vuông đỏ, giống các app như Duolingo hay HelloChinese.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Serif+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Serif+SC:wght@500;700&display=swap">
 <style>
 /* VOICE: a patient, encouraging teacher; clear and warm, never childish.
    IDEA: the red-ruled 田字格 exercise book every Chinese learner writes in.
@@ -120,8 +120,9 @@ footer a{color:inherit}
 @media(max-width:460px){.today{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:minmax(0,1fr)}.stats{margin-left:0;gap:14px}}
 .sw{color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.6);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}.sw:hover{background:rgba(255,255,255,.15)}@media(max-width:480px){.sw{order:3}}
 </style>
+<link rel="stylesheet" href="lib/fun.css">
 </head>
-<body>
+<body class="app-zh">
 <header><div class="in">
   <a class="logo" href="#"><b>汉</b>Học tiếng Trung</a>
   <a class="sw" href="en.html">Aa Học tiếng Anh</a>
@@ -210,7 +211,7 @@ function home(){
      <div class="py">${pyHtml(cw.h===ch?cw.p:cw.p)}</div><p style="margin:4px 0 12px">${esc(cw.h===ch?cw.v:cw.h+': '+cw.v)}<br><small class="sub">Hán Việt: ${esc(cw.hv||'')}</small></p>
      <div class="row" style="justify-content:flex-start"><button class="spk" data-say="${esc(cw.h)}" aria-label="Nghe">${SPK}</button><button id="replay">Xem lại nét</button></div></div></section>
    <section class="card review"><div class="n">${due}</div><b>thẻ từ vựng cần ôn hôm nay</b>
-    <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với Bài 1, phần Thẻ ghi nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
+    <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với Bài 1, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
   </div>
   <h2>Bài của tôi</h2><p class="sub">Chụp trang sách hoặc danh sách từ, app sẽ đọc chữ Hán và tạo bài học mới (lưu trên máy này).</p>
@@ -231,7 +232,7 @@ function home(){
 
 /* ---------- trang bài học ---------- */
 let tab='vocab';
-const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ ghi nhớ']];
+const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ nhớ']];
 function findLesson(id){for(const lv of D.levels)for(const l of lv.lessons)if(l.id===id)return{l,n:lv.lessons.indexOf(l)+1,lv};const t=(D.topics||[]).find(x=>x.id===id);if(t)return{l:t,n:0,lv:{name:'Chủ đề'}};const m=D.mine.find(x=>x.id===id);return m?{l:m,n:0,lv:{name:'Bài của tôi'},mine:1}:null}
 function lesson(id){
   const f=findLesson(id);if(!f){location.hash='';return}
@@ -604,6 +605,7 @@ fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
 </script>
+<script src="lib/fun.js" defer></script>
 <script src="lib/visit.js" defer></script>
 </body>
 </html>
