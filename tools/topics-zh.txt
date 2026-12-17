@@ -1,0 +1,302 @@
+# Kho chủ đề tiếng Trung. Mỗi chủ đề: dòng "## id | tiêu đề | mô tả", rồi các dòng "w chữ | pinyin | nghĩa" và "s câu | pinyin | nghĩa".
+# Thêm chủ đề mới vào CUỐI tệp rồi chạy: python3 tools/build-topics.py  (sau đó tools/build-strokes.py)
+## cd-01 | Hoa quả và đồ uống | Trái cây, cà phê, sữa, vị ngọt chua
+w 香蕉 | xiāngjiāo | quả chuối
+w 西瓜 | xīguā | dưa hấu
+w 葡萄 | pútao | quả nho
+w 橙子 | chéngzi | quả cam
+w 牛奶 | niúnǎi | sữa bò
+w 咖啡 | kāfēi | cà phê
+w 果汁 | guǒzhī | nước ép trái cây
+w 甜 | tián | ngọt
+w 酸 | suān | chua
+w 新鲜 | xīnxiān | tươi
+s 我想喝一杯咖啡。 | Wǒ xiǎng hē yì bēi kāfēi. | Tôi muốn uống một cốc cà phê.
+s 这个西瓜很甜。 | Zhège xīguā hěn tián. | Quả dưa hấu này rất ngọt.
+s 你喜欢吃香蕉吗？ | Nǐ xǐhuan chī xiāngjiāo ma? | Bạn có thích ăn chuối không?
+s 葡萄有一点酸。 | Pútao yǒu yìdiǎn suān. | Nho hơi chua một chút.
+## cd-02 | Cơ thể | Các bộ phận cơ thể, nói chỗ bị đau
+w 身体 | shēntǐ | cơ thể; sức khỏe
+w 头 | tóu | đầu
+w 眼睛 | yǎnjing | mắt
+w 耳朵 | ěrduo | tai
+w 鼻子 | bízi | mũi
+w 嘴 | zuǐ | miệng
+w 手 | shǒu | tay
+w 脚 | jiǎo | bàn chân
+w 头发 | tóufa | tóc
+w 疼 | téng | đau
+s 我头疼。 | Wǒ tóu téng. | Tôi đau đầu.
+s 她的眼睛很大。 | Tā de yǎnjing hěn dà. | Mắt cô ấy rất to.
+s 你身体好吗？ | Nǐ shēntǐ hǎo ma? | Bạn có khỏe không?
+s 请洗手。 | Qǐng xǐ shǒu. | Hãy rửa tay.
+## cd-03 | Màu sắc | Gọi tên màu, nói về quần áo và đồ mới
+w 颜色 | yánsè | màu sắc
+w 红色 | hóngsè | màu đỏ
+w 白色 | báisè | màu trắng
+w 黑色 | hēisè | màu đen
+w 蓝色 | lánsè | màu xanh dương
+w 绿色 | lǜsè | màu xanh lá
+w 黄色 | huángsè | màu vàng
+w 穿 | chuān | mặc (quần áo), đi (giày)
+w 新 | xīn | mới
+w 旧 | jiù | cũ
+s 你喜欢什么颜色？ | Nǐ xǐhuan shénme yánsè? | Bạn thích màu gì?
+s 我喜欢蓝色。 | Wǒ xǐhuan lánsè. | Tôi thích màu xanh dương.
+s 她穿红色的衣服。 | Tā chuān hóngsè de yīfu. | Cô ấy mặc áo màu đỏ.
+s 这是我的新手机。 | Zhè shì wǒ de xīn shǒujī. | Đây là điện thoại mới của tôi.
+## cd-04 | Động vật | Con vật nuôi và con vật trong vườn thú
+w 动物 | dòngwù | động vật
+w 鸟 | niǎo | con chim
+w 鱼 | yú | con cá
+w 马 | mǎ | con ngựa
+w 牛 | niú | con bò
+w 羊 | yáng | con dê, con cừu
+w 猪 | zhū | con lợn
+w 鸡 | jī | con gà
+w 熊猫 | xióngmāo | gấu trúc
+w 老虎 | lǎohǔ | con hổ
+s 我很喜欢熊猫。 | Wǒ hěn xǐhuan xióngmāo. | Tôi rất thích gấu trúc.
+s 河里有很多鱼。 | Hé li yǒu hěn duō yú. | Dưới sông có rất nhiều cá.
+s 你家有狗吗？ | Nǐ jiā yǒu gǒu ma? | Nhà bạn có chó không?
+s 马跑得很快。 | Mǎ pǎo de hěn kuài. | Ngựa chạy rất nhanh.
+## cd-05 | Phương tiện đi lại | Xe buýt, tàu điện, xe đạp, mua vé
+w 公共汽车 | gōnggòng qìchē | xe buýt
+w 地铁 | dìtiě | tàu điện ngầm
+w 火车 | huǒchē | tàu hỏa
+w 自行车 | zìxíngchē | xe đạp
+w 开车 | kāichē | lái xe
+w 骑 | qí | cưỡi, đạp (xe)
+w 站 | zhàn | trạm, bến, ga
+w 票 | piào | vé
+w 机场 | jīchǎng | sân bay
+w 走路 | zǒulù | đi bộ
+s 我每天坐地铁上班。 | Wǒ měitiān zuò dìtiě shàngbān. | Mỗi ngày tôi đi tàu điện ngầm đi làm.
+s 火车站在哪里？ | Huǒchēzhàn zài nǎlǐ? | Ga tàu hỏa ở đâu?
+s 他骑自行车去学校。 | Tā qí zìxíngchē qù xuéxiào. | Anh ấy đạp xe đạp đến trường.
+s 我想买两张票。 | Wǒ xiǎng mǎi liǎng zhāng piào. | Tôi muốn mua hai vé.
+## cd-06 | Thể thao | Chạy bộ, bơi, bóng đá, thắng thua
+w 运动 | yùndòng | thể thao, vận động
+w 跑步 | pǎobù | chạy bộ
+w 游泳 | yóuyǒng | bơi
+w 踢足球 | tī zúqiú | đá bóng
+w 打篮球 | dǎ lánqiú | chơi bóng rổ
+w 比赛 | bǐsài | trận đấu, cuộc thi
+w 赢 | yíng | thắng
+w 输 | shū | thua
+w 累 | lèi | mệt
+w 每天 | měitiān | mỗi ngày
+s 你喜欢什么运动？ | Nǐ xǐhuan shénme yùndòng? | Bạn thích môn thể thao nào?
+s 我每天早上跑步。 | Wǒ měitiān zǎoshang pǎobù. | Sáng nào tôi cũng chạy bộ.
+s 我们昨天赢了比赛。 | Wǒmen zuótiān yíng le bǐsài. | Hôm qua chúng tôi thắng trận.
+s 游泳以后我很累。 | Yóuyǒng yǐhòu wǒ hěn lèi. | Bơi xong tôi rất mệt.
+## cd-07 | Nghề nghiệp | Các nghề, đi làm, tan làm
+w 工人 | gōngrén | công nhân
+w 司机 | sījī | tài xế
+w 警察 | jǐngchá | cảnh sát
+w 护士 | hùshi | y tá
+w 厨师 | chúshī | đầu bếp
+w 律师 | lǜshī | luật sư
+w 公司 | gōngsī | công ty
+w 经理 | jīnglǐ | giám đốc, quản lý
+w 上班 | shàngbān | đi làm
+w 下班 | xiàbān | tan làm
+s 你做什么工作？ | Nǐ zuò shénme gōngzuò? | Bạn làm nghề gì?
+s 我哥哥是司机。 | Wǒ gēge shì sījī. | Anh trai tôi là tài xế.
+s 她在医院当护士。 | Tā zài yīyuàn dāng hùshi. | Cô ấy làm y tá ở bệnh viện.
+s 你几点下班？ | Nǐ jǐ diǎn xiàbān? | Mấy giờ bạn tan làm?
+## cd-08 | Sở thích | Ca hát, du lịch, chụp ảnh, cuối tuần
+w 爱好 | àihào | sở thích
+w 唱歌 | chànggē | hát
+w 跳舞 | tiàowǔ | nhảy múa
+w 画画 | huàhuà | vẽ tranh
+w 音乐 | yīnyuè | âm nhạc
+w 旅游 | lǚyóu | du lịch
+w 照相 | zhàoxiàng | chụp ảnh
+w 玩 | wán | chơi
+w 游戏 | yóuxì | trò chơi
+w 周末 | zhōumò | cuối tuần
+s 你的爱好是什么？ | Nǐ de àihào shì shénme? | Sở thích của bạn là gì?
+s 我喜欢听音乐。 | Wǒ xǐhuan tīng yīnyuè. | Tôi thích nghe nhạc.
+s 周末我们去旅游吧。 | Zhōumò wǒmen qù lǚyóu ba. | Cuối tuần chúng ta đi du lịch nhé.
+s 她唱歌唱得很好。 | Tā chànggē chàng de hěn hǎo. | Cô ấy hát rất hay.
+## cd-09 | Trong nhà | Phòng, đồ đạc, dọn dẹp
+w 房间 | fángjiān | căn phòng
+w 厨房 | chúfáng | nhà bếp
+w 洗手间 | xǐshǒujiān | nhà vệ sinh
+w 门 | mén | cửa ra vào
+w 窗户 | chuānghu | cửa sổ
+w 床 | chuáng | cái giường
+w 沙发 | shāfā | ghế sofa
+w 冰箱 | bīngxiāng | tủ lạnh
+w 干净 | gānjìng | sạch sẽ
+w 打扫 | dǎsǎo | quét dọn
+s 我的房间不大。 | Wǒ de fángjiān bú dà. | Phòng của tôi không to.
+s 请开一下窗户。 | Qǐng kāi yíxià chuānghu. | Làm ơn mở cửa sổ một chút.
+s 冰箱里有牛奶。 | Bīngxiāng li yǒu niúnǎi. | Trong tủ lạnh có sữa.
+s 周末我打扫房间。 | Zhōumò wǒ dǎsǎo fángjiān. | Cuối tuần tôi dọn phòng.
+## cd-10 | Ở lớp học | Lên lớp, câu hỏi, bài tập, thi cử
+w 教室 | jiàoshì | phòng học
+w 上课 | shàngkè | vào học, lên lớp
+w 下课 | xiàkè | tan học
+w 考试 | kǎoshì | thi, kỳ thi
+w 问题 | wèntí | câu hỏi; vấn đề
+w 回答 | huídá | trả lời
+w 作业 | zuòyè | bài tập
+w 懂 | dǒng | hiểu
+w 铅笔 | qiānbǐ | bút chì
+w 黑板 | hēibǎn | bảng đen
+s 我们八点上课。 | Wǒmen bā diǎn shàngkè. | Chúng tôi vào học lúc tám giờ.
+s 老师，我有一个问题。 | Lǎoshī, wǒ yǒu yí ge wèntí. | Thưa thầy, em có một câu hỏi.
+s 你懂了吗？ | Nǐ dǒng le ma? | Bạn hiểu chưa?
+s 明天有考试。 | Míngtiān yǒu kǎoshì. | Ngày mai có bài thi.
+## cd-11 | Sức khỏe | Ốm, cảm, sốt, uống thuốc, nghỉ ngơi
+w 生病 | shēngbìng | bị ốm
+w 感冒 | gǎnmào | cảm cúm
+w 发烧 | fāshāo | sốt
+w 咳嗽 | késou | ho
+w 药 | yào | thuốc
+w 休息 | xiūxi | nghỉ ngơi
+w 舒服 | shūfu | dễ chịu, khỏe
+w 检查 | jiǎnchá | kiểm tra, khám
+w 健康 | jiànkāng | khỏe mạnh
+w 注意 | zhùyì | chú ý
+s 我感冒了。 | Wǒ gǎnmào le. | Tôi bị cảm rồi.
+s 你哪里不舒服？ | Nǐ nǎlǐ bù shūfu? | Bạn khó chịu ở đâu?
+s 医生说我要多休息。 | Yīshēng shuō wǒ yào duō xiūxi. | Bác sĩ nói tôi cần nghỉ ngơi nhiều.
+s 这个药一天吃三次。 | Zhège yào yì tiān chī sān cì. | Thuốc này một ngày uống ba lần.
+## cd-12 | Quần áo | Váy, quần, giày, thử đồ
+w 裤子 | kùzi | cái quần
+w 裙子 | qúnzi | cái váy
+w 鞋 | xié | giày
+w 帽子 | màozi | cái mũ
+w 衬衫 | chènshān | áo sơ mi
+w 大衣 | dàyī | áo khoác dài
+w 试 | shì | thử
+w 合适 | héshì | vừa vặn, phù hợp
+w 长 | cháng | dài
+w 短 | duǎn | ngắn
+s 这条裙子很漂亮。 | Zhè tiáo qúnzi hěn piàoliang. | Chiếc váy này rất đẹp.
+s 我可以试一下吗？ | Wǒ kěyǐ shì yíxià ma? | Tôi thử một chút được không?
+s 这双鞋太小了。 | Zhè shuāng xié tài xiǎo le. | Đôi giày này nhỏ quá.
+s 冬天要穿大衣。 | Dōngtiān yào chuān dàyī. | Mùa đông phải mặc áo khoác.
+## cd-13 | Bốn mùa | Xuân hạ thu đông, gió, tuyết, trời nắng
+w 春天 | chūntiān | mùa xuân
+w 夏天 | xiàtiān | mùa hè
+w 秋天 | qiūtiān | mùa thu
+w 冬天 | dōngtiān | mùa đông
+w 季节 | jìjié | mùa
+w 雪 | xuě | tuyết
+w 风 | fēng | gió
+w 晴 | qíng | trời nắng, quang đãng
+w 阴 | yīn | trời âm u
+w 暖和 | nuǎnhuo | ấm áp
+s 你最喜欢哪个季节？ | Nǐ zuì xǐhuan nǎge jìjié? | Bạn thích mùa nào nhất?
+s 春天很暖和。 | Chūntiān hěn nuǎnhuo. | Mùa xuân rất ấm áp.
+s 北京冬天常常下雪。 | Běijīng dōngtiān chángcháng xià xuě. | Mùa đông ở Bắc Kinh thường có tuyết.
+s 今天是晴天。 | Jīntiān shì qíngtiān. | Hôm nay trời nắng.
+## cd-14 | Điện thoại và mạng | Số điện thoại, tin nhắn, ảnh, gọi video
+w 手机 | shǒujī | điện thoại di động
+w 号码 | hàomǎ | con số, số (điện thoại)
+w 短信 | duǎnxìn | tin nhắn
+w 上网 | shàngwǎng | lên mạng
+w 发 | fā | gửi
+w 照片 | zhàopiàn | bức ảnh
+w 密码 | mìmǎ | mật khẩu
+w 充电 | chōngdiàn | sạc điện
+w 视频 | shìpín | video
+w 电 | diàn | điện
+s 你的手机号码是多少？ | Nǐ de shǒujī hàomǎ shì duōshao? | Số điện thoại của bạn là bao nhiêu?
+s 我给你发短信。 | Wǒ gěi nǐ fā duǎnxìn. | Tôi nhắn tin cho bạn.
+s 我的手机没电了。 | Wǒ de shǒujī méi diàn le. | Điện thoại của tôi hết pin rồi.
+s 我们视频吧。 | Wǒmen shìpín ba. | Chúng ta gọi video nhé.
+## cd-15 | Cảm xúc | Vui, buồn, giận, lo lắng
+w 开心 | kāixīn | vui vẻ
+w 难过 | nánguò | buồn
+w 生气 | shēngqì | tức giận
+w 害怕 | hàipà | sợ
+w 担心 | dānxīn | lo lắng
+w 着急 | zháojí | sốt ruột
+w 紧张 | jǐnzhāng | căng thẳng, hồi hộp
+w 放心 | fàngxīn | yên tâm
+w 笑 | xiào | cười
+w 哭 | kū | khóc
+s 今天我很开心。 | Jīntiān wǒ hěn kāixīn. | Hôm nay tôi rất vui.
+s 别担心，我没事。 | Bié dānxīn, wǒ méi shì. | Đừng lo, tôi không sao.
+s 你为什么生气？ | Nǐ wèishénme shēngqì? | Sao bạn giận vậy?
+s 考试前我有一点紧张。 | Kǎoshì qián wǒ yǒu yìdiǎn jǐnzhāng. | Trước kỳ thi tôi hơi hồi hộp.
+## cd-16 | Quanh thành phố | Siêu thị, ngân hàng, công viên, chỉ vị trí
+w 超市 | chāoshì | siêu thị
+w 银行 | yínháng | ngân hàng
+w 公园 | gōngyuán | công viên
+w 图书馆 | túshūguǎn | thư viện
+w 邮局 | yóujú | bưu điện
+w 咖啡馆 | kāfēiguǎn | quán cà phê
+w 附近 | fùjìn | gần đây, lân cận
+w 旁边 | pángbiān | bên cạnh
+w 对面 | duìmiàn | đối diện
+w 就 | jiù | thì, ngay (nhấn mạnh)
+s 附近有超市吗？ | Fùjìn yǒu chāoshì ma? | Gần đây có siêu thị không?
+s 银行在公园旁边。 | Yínháng zài gōngyuán pángbiān. | Ngân hàng ở bên cạnh công viên.
+s 我去图书馆看书。 | Wǒ qù túshūguǎn kàn shū. | Tôi đến thư viện đọc sách.
+s 邮局就在对面。 | Yóujú jiù zài duìmiàn. | Bưu điện ở ngay đối diện.
+## cd-17 | Nấu ăn và mùi vị | Mì, sủi cảo, cay mặn, đói no
+w 做饭 | zuòfàn | nấu cơm
+w 面条 | miàntiáo | mì sợi
+w 饺子 | jiǎozi | sủi cảo
+w 鸡蛋 | jīdàn | trứng gà
+w 肉 | ròu | thịt
+w 辣 | là | cay
+w 咸 | xián | mặn
+w 好吃 | hǎochī | ngon
+w 饿 | è | đói
+w 饱 | bǎo | no
+s 我饿了。 | Wǒ è le. | Tôi đói rồi.
+s 妈妈做的饺子很好吃。 | Māma zuò de jiǎozi hěn hǎochī. | Sủi cảo mẹ làm rất ngon.
+s 这个菜太辣了。 | Zhège cài tài là le. | Món này cay quá.
+s 我吃饱了。 | Wǒ chī bǎo le. | Tôi ăn no rồi.
+## cd-18 | Ngày lễ | Tết, sinh nhật, quà, lời chúc
+w 节日 | jiérì | ngày lễ
+w 春节 | Chūnjié | Tết Nguyên đán
+w 生日 | shēngrì | sinh nhật
+w 礼物 | lǐwù | món quà
+w 快乐 | kuàilè | vui vẻ
+w 蛋糕 | dàngāo | bánh ngọt, bánh kem
+w 红包 | hóngbāo | bao lì xì
+w 祝 | zhù | chúc
+w 放假 | fàngjià | nghỉ lễ
+w 新年 | xīnnián | năm mới
+s 生日快乐！ | Shēngrì kuàilè! | Chúc mừng sinh nhật!
+s 祝你新年快乐！ | Zhù nǐ xīnnián kuàilè! | Chúc bạn năm mới vui vẻ!
+s 春节我们放假七天。 | Chūnjié wǒmen fàngjià qī tiān. | Tết chúng tôi được nghỉ bảy ngày.
+s 这是给你的礼物。 | Zhè shì gěi nǐ de lǐwù. | Đây là quà tặng bạn.
+## cd-19 | Ngoại hình và tính cách | Cao thấp, béo gầy, thông minh, đáng yêu
+w 高 | gāo | cao
+w 矮 | ǎi | thấp
+w 胖 | pàng | béo
+w 瘦 | shòu | gầy
+w 年轻 | niánqīng | trẻ
+w 聪明 | cōngming | thông minh
+w 认真 | rènzhēn | chăm chỉ, nghiêm túc
+w 热情 | rèqíng | nhiệt tình
+w 可爱 | kě'ài | đáng yêu
+w 像 | xiàng | giống
+s 我弟弟很高。 | Wǒ dìdi hěn gāo. | Em trai tôi rất cao.
+s 她又聪明又可爱。 | Tā yòu cōngming yòu kě'ài. | Cô ấy vừa thông minh vừa đáng yêu.
+s 他工作很认真。 | Tā gōngzuò hěn rènzhēn. | Anh ấy làm việc rất chăm chỉ.
+s 你长得像你妈妈。 | Nǐ zhǎng de xiàng nǐ māma. | Bạn trông giống mẹ bạn.
+## cd-20 | Đi du lịch | Hộ chiếu, hành lý, khách sạn, phong cảnh
+w 护照 | hùzhào | hộ chiếu
+w 行李 | xíngli | hành lý
+w 地图 | dìtú | bản đồ
+w 风景 | fēngjǐng | phong cảnh
+w 导游 | dǎoyóu | hướng dẫn viên du lịch
+w 酒店 | jiǔdiàn | khách sạn
+w 预订 | yùdìng | đặt trước
+w 出发 | chūfā | xuất phát
+w 海边 | hǎibiān | bờ biển
+w 爬山 | páshān | leo núi
+s 我们明天早上出发。 | Wǒmen míngtiān zǎoshang chūfā. | Sáng mai chúng tôi xuất phát.
+s 这里的风景很美。 | Zhèlǐ de fēngjǐng hěn měi. | Phong cảnh ở đây rất đẹp.
+s 我预订了一个房间。 | Wǒ yùdìng le yí ge fángjiān. | Tôi đã đặt trước một phòng.
+s 请给我看一下你的护照。 | Qǐng gěi wǒ kàn yíxià nǐ de hùzhào. | Cho tôi xem hộ chiếu của bạn.

@@ -1,1 +1,3024 @@
-{"schema":1,"updated":"2026-12-10","levels":[{"id":"hsk1","name":"HSK 1","desc":"Nhập môn: khoảng 150 từ cơ bản","lessons":[{"id":"hsk1-01","title":"Chào hỏi","desc":"Câu chào, cảm ơn, xin lỗi và đại từ nhân xưng","words":[{"h":"你","p":"nǐ","v":"bạn, anh, chị (ngôi thứ 2)","hv":"nhĩ"},{"h":"好","p":"hǎo","v":"tốt, khỏe, hay","hv":"hảo"},{"h":"我","p":"wǒ","v":"tôi, mình","hv":"ngã"},{"h":"他","p":"tā","v":"anh ấy, ông ấy","hv":"tha"},{"h":"她","p":"tā","v":"cô ấy, bà ấy","hv":"tha"},{"h":"我们","p":"wǒmen","v":"chúng tôi, chúng ta","hv":"ngã môn"},{"h":"是","p":"shì","v":"là","hv":"thị"},{"h":"不","p":"bù","v":"không","hv":"bất"},{"h":"请","p":"qǐng","v":"mời, xin (lịch sự)","hv":"thỉnh"},{"h":"谢谢","p":"xièxie","v":"cảm ơn","hv":"tạ tạ"},{"h":"不客气","p":"bú kèqi","v":"không có gì, đừng khách sáo","hv":"bất khách khí"},{"h":"对不起","p":"duìbuqǐ","v":"xin lỗi","hv":"đối bất khởi"},{"h":"没关系","p":"méi guānxi","v":"không sao","hv":"một quan hệ"},{"h":"再见","p":"zàijiàn","v":"tạm biệt","hv":"tái kiến"},{"h":"喂","p":"wèi","v":"alô (nghe điện thoại)","hv":"uy"}],"sentences":[{"h":"你好！","p":"Nǐ hǎo!","v":"Xin chào!"},{"h":"谢谢你！","p":"Xièxie nǐ!","v":"Cảm ơn bạn!"},{"h":"对不起。没关系。","p":"Duìbuqǐ. Méi guānxi.","v":"Xin lỗi. Không sao."},{"h":"他是我朋友。","p":"Tā shì wǒ péngyou.","v":"Anh ấy là bạn tôi."},{"h":"再见！","p":"Zàijiàn!","v":"Tạm biệt!"}]},{"id":"hsk1-02","title":"Làm quen","desc":"Hỏi tên, quốc tịch, nghề nghiệp","words":[{"h":"叫","p":"jiào","v":"gọi, tên là","hv":"khiếu"},{"h":"什么","p":"shénme","v":"cái gì","hv":"thập ma"},{"h":"名字","p":"míngzi","v":"tên","hv":"danh tự"},{"h":"人","p":"rén","v":"người","hv":"nhân"},{"h":"中国","p":"Zhōngguó","v":"Trung Quốc","hv":"Trung Quốc"},{"h":"北京","p":"Běijīng","v":"Bắc Kinh","hv":"Bắc Kinh"},{"h":"汉语","p":"Hànyǔ","v":"tiếng Hán, tiếng Trung","hv":"Hán ngữ"},{"h":"老师","p":"lǎoshī","v":"thầy giáo, cô giáo","hv":"lão sư"},{"h":"学生","p":"xuésheng","v":"học sinh, sinh viên","hv":"học sinh"},{"h":"同学","p":"tóngxué","v":"bạn học","hv":"đồng học"},{"h":"朋友","p":"péngyou","v":"bạn bè","hv":"bằng hữu"},{"h":"认识","p":"rènshi","v":"quen biết","hv":"nhận thức"},{"h":"高兴","p":"gāoxìng","v":"vui vẻ, vui mừng","hv":"cao hứng"},{"h":"吗","p":"ma","v":"không? (trợ từ nghi vấn)","hv":"ma"},{"h":"呢","p":"ne","v":"còn… thì sao? (trợ từ)","hv":"ni"}],"sentences":[{"h":"你叫什么名字？","p":"Nǐ jiào shénme míngzi?","v":"Bạn tên là gì?"},{"h":"我是中国人。","p":"Wǒ shì Zhōngguó rén.","v":"Tôi là người Trung Quốc."},{"h":"你是老师吗？","p":"Nǐ shì lǎoshī ma?","v":"Bạn là giáo viên phải không?"},{"h":"认识你很高兴。","p":"Rènshi nǐ hěn gāoxìng.","v":"Rất vui được làm quen với bạn."},{"h":"我是学生，你呢？","p":"Wǒ shì xuésheng, nǐ ne?","v":"Tôi là sinh viên, còn bạn?"}]},{"id":"hsk1-03","title":"Số đếm","desc":"Đếm từ 1 đến 10, hỏi số lượng và tuổi","words":[{"h":"一","p":"yī","v":"một","hv":"nhất"},{"h":"二","p":"èr","v":"hai","hv":"nhị"},{"h":"三","p":"sān","v":"ba","hv":"tam"},{"h":"四","p":"sì","v":"bốn","hv":"tứ"},{"h":"五","p":"wǔ","v":"năm","hv":"ngũ"},{"h":"六","p":"liù","v":"sáu","hv":"lục"},{"h":"七","p":"qī","v":"bảy","hv":"thất"},{"h":"八","p":"bā","v":"tám","hv":"bát"},{"h":"九","p":"jiǔ","v":"chín","hv":"cửu"},{"h":"十","p":"shí","v":"mười","hv":"thập"},{"h":"几","p":"jǐ","v":"mấy (số nhỏ)","hv":"kỷ"},{"h":"岁","p":"suì","v":"tuổi","hv":"tuế"},{"h":"多少","p":"duōshao","v":"bao nhiêu","hv":"đa thiểu"},{"h":"个","p":"gè","v":"cái, chiếc (lượng từ chung)","hv":"cá"},{"h":"了","p":"le","v":"rồi (trợ từ hoàn thành)","hv":"liễu"}],"sentences":[{"h":"你几岁了？","p":"Nǐ jǐ suì le?","v":"Em mấy tuổi rồi?"},{"h":"我二十岁。","p":"Wǒ èrshí suì.","v":"Tôi hai mươi tuổi."},{"h":"你有几个朋友？","p":"Nǐ yǒu jǐ ge péngyou?","v":"Bạn có mấy người bạn?"},{"h":"多少人？","p":"Duōshao rén?","v":"Bao nhiêu người?"}]},{"id":"hsk1-04","title":"Gia đình","desc":"Thành viên gia đình, vật nuôi, sở thích","words":[{"h":"爸爸","p":"bàba","v":"bố","hv":"bá bá"},{"h":"妈妈","p":"māma","v":"mẹ","hv":"ma ma"},{"h":"儿子","p":"érzi","v":"con trai","hv":"nhi tử"},{"h":"女儿","p":"nǚ'ér","v":"con gái","hv":"nữ nhi"},{"h":"家","p":"jiā","v":"nhà, gia đình","hv":"gia"},{"h":"有","p":"yǒu","v":"có","hv":"hữu"},{"h":"没有","p":"méiyǒu","v":"không có","hv":"một hữu"},{"h":"狗","p":"gǒu","v":"con chó","hv":"cẩu"},{"h":"猫","p":"māo","v":"con mèo","hv":"miêu"},{"h":"爱","p":"ài","v":"yêu","hv":"ái"},{"h":"喜欢","p":"xǐhuan","v":"thích","hv":"hỉ hoan"},{"h":"和","p":"hé","v":"và, với","hv":"hòa"},{"h":"都","p":"dōu","v":"đều","hv":"đô"},{"h":"的","p":"de","v":"của (trợ từ sở hữu)","hv":"đích"},{"h":"谁","p":"shéi","v":"ai","hv":"thùy"}],"sentences":[{"h":"我爱我的爸爸妈妈。","p":"Wǒ ài wǒ de bàba māma.","v":"Tôi yêu bố mẹ tôi."},{"h":"你家有几个人？","p":"Nǐ jiā yǒu jǐ ge rén?","v":"Nhà bạn có mấy người?"},{"h":"我喜欢猫和狗。","p":"Wǒ xǐhuan māo hé gǒu.","v":"Tôi thích mèo và chó."},{"h":"她是谁？","p":"Tā shì shéi?","v":"Cô ấy là ai?"},{"h":"我们都是学生。","p":"Wǒmen dōu shì xuésheng.","v":"Chúng tôi đều là học sinh."}]},{"id":"hsk1-05","title":"Thời gian","desc":"Ngày, tháng, năm, giờ giấc","words":[{"h":"今天","p":"jīntiān","v":"hôm nay","hv":"kim thiên"},{"h":"明天","p":"míngtiān","v":"ngày mai","hv":"minh thiên"},{"h":"昨天","p":"zuótiān","v":"hôm qua","hv":"tạc thiên"},{"h":"年","p":"nián","v":"năm","hv":"niên"},{"h":"月","p":"yuè","v":"tháng; mặt trăng","hv":"nguyệt"},{"h":"号","p":"hào","v":"ngày (trong tháng); số","hv":"hiệu"},{"h":"星期","p":"xīngqī","v":"tuần, thứ (trong tuần)","hv":"tinh kỳ"},{"h":"现在","p":"xiànzài","v":"bây giờ","hv":"hiện tại"},{"h":"点","p":"diǎn","v":"giờ (đồng hồ)","hv":"điểm"},{"h":"分钟","p":"fēnzhōng","v":"phút","hv":"phân chung"},{"h":"上午","p":"shàngwǔ","v":"buổi sáng","hv":"thượng ngọ"},{"h":"中午","p":"zhōngwǔ","v":"buổi trưa","hv":"trung ngọ"},{"h":"下午","p":"xiàwǔ","v":"buổi chiều","hv":"hạ ngọ"},{"h":"时候","p":"shíhou","v":"lúc, khi","hv":"thời hậu"}],"sentences":[{"h":"今天几月几号？","p":"Jīntiān jǐ yuè jǐ hào?","v":"Hôm nay là ngày mấy tháng mấy?"},{"h":"明天星期六。","p":"Míngtiān xīngqīliù.","v":"Ngày mai là thứ bảy."},{"h":"现在几点？","p":"Xiànzài jǐ diǎn?","v":"Bây giờ là mấy giờ?"},{"h":"现在下午三点。","p":"Xiànzài xiàwǔ sān diǎn.","v":"Bây giờ là ba giờ chiều."}]},{"id":"hsk1-06","title":"Ăn uống","desc":"Món ăn, đồ uống, gọi món","words":[{"h":"吃","p":"chī","v":"ăn","hv":"ngật"},{"h":"喝","p":"hē","v":"uống","hv":"hát"},{"h":"茶","p":"chá","v":"trà","hv":"trà"},{"h":"水","p":"shuǐ","v":"nước","hv":"thủy"},{"h":"米饭","p":"mǐfàn","v":"cơm","hv":"mễ phạn"},{"h":"菜","p":"cài","v":"món ăn; rau","hv":"thái"},{"h":"苹果","p":"píngguǒ","v":"quả táo","hv":"bình quả"},{"h":"水果","p":"shuǐguǒ","v":"hoa quả","hv":"thủy quả"},{"h":"杯子","p":"bēizi","v":"cái cốc","hv":"bôi tử"},{"h":"饭店","p":"fàndiàn","v":"nhà hàng; khách sạn","hv":"phạn điếm"},{"h":"想","p":"xiǎng","v":"muốn; nghĩ, nhớ","hv":"tưởng"},{"h":"会","p":"huì","v":"biết (làm gì); sẽ","hv":"hội"},{"h":"能","p":"néng","v":"có thể","hv":"năng"},{"h":"很","p":"hěn","v":"rất","hv":"ngận"},{"h":"太","p":"tài","v":"quá","hv":"thái"}],"sentences":[{"h":"你想吃什么？","p":"Nǐ xiǎng chī shénme?","v":"Bạn muốn ăn gì?"},{"h":"我想喝茶。","p":"Wǒ xiǎng hē chá.","v":"Tôi muốn uống trà."},{"h":"我喜欢吃苹果。","p":"Wǒ xǐhuan chī píngguǒ.","v":"Tôi thích ăn táo."},{"h":"这个菜太好吃了！","p":"Zhège cài tài hǎochī le!","v":"Món này ngon quá!"}]},{"id":"hsk1-07","title":"Mua sắm","desc":"Hỏi giá, mô tả đồ vật","words":[{"h":"买","p":"mǎi","v":"mua","hv":"mãi"},{"h":"钱","p":"qián","v":"tiền","hv":"tiền"},{"h":"块","p":"kuài","v":"đồng (đơn vị tiền, khẩu ngữ)","hv":"khối"},{"h":"东西","p":"dōngxi","v":"đồ vật, đồ đạc","hv":"đông tây"},{"h":"衣服","p":"yīfu","v":"quần áo","hv":"y phục"},{"h":"商店","p":"shāngdiàn","v":"cửa hàng","hv":"thương điếm"},{"h":"多","p":"duō","v":"nhiều","hv":"đa"},{"h":"少","p":"shǎo","v":"ít","hv":"thiểu"},{"h":"大","p":"dà","v":"to, lớn","hv":"đại"},{"h":"小","p":"xiǎo","v":"nhỏ, bé","hv":"tiểu"},{"h":"漂亮","p":"piàoliang","v":"đẹp","hv":"phiêu lượng"},{"h":"些","p":"xiē","v":"một vài, những","hv":"ta"},{"h":"这","p":"zhè","v":"này, đây","hv":"giá"},{"h":"那","p":"nà","v":"kia, đó","hv":"na"},{"h":"怎么样","p":"zěnmeyàng","v":"thế nào","hv":"chẩm ma dạng"}],"sentences":[{"h":"这个多少钱？","p":"Zhège duōshao qián?","v":"Cái này bao nhiêu tiền?"},{"h":"十块钱。","p":"Shí kuài qián.","v":"Mười đồng."},{"h":"这件衣服很漂亮。","p":"Zhè jiàn yīfu hěn piàoliang.","v":"Bộ quần áo này rất đẹp."},{"h":"我去商店买东西。","p":"Wǒ qù shāngdiàn mǎi dōngxi.","v":"Tôi đi cửa hàng mua đồ."}]},{"id":"hsk1-08","title":"Nơi chốn và đi lại","desc":"Hỏi đường, vị trí, phương tiện","words":[{"h":"去","p":"qù","v":"đi","hv":"khứ"},{"h":"来","p":"lái","v":"đến, tới","hv":"lai"},{"h":"回","p":"huí","v":"về, trở về","hv":"hồi"},{"h":"在","p":"zài","v":"ở, tại; đang","hv":"tại"},{"h":"住","p":"zhù","v":"sống, ở","hv":"trú"},{"h":"哪","p":"nǎ","v":"nào","hv":"na"},{"h":"哪儿","p":"nǎr","v":"ở đâu","hv":"na nhi"},{"h":"里","p":"lǐ","v":"trong","hv":"lý"},{"h":"上","p":"shàng","v":"trên","hv":"thượng"},{"h":"下","p":"xià","v":"dưới","hv":"hạ"},{"h":"前面","p":"qiánmiàn","v":"phía trước","hv":"tiền diện"},{"h":"后面","p":"hòumiàn","v":"phía sau","hv":"hậu diện"},{"h":"学校","p":"xuéxiào","v":"trường học","hv":"học hiệu"},{"h":"医院","p":"yīyuàn","v":"bệnh viện","hv":"y viện"},{"h":"出租车","p":"chūzūchē","v":"xe taxi","hv":"xuất tô xa"},{"h":"飞机","p":"fēijī","v":"máy bay","hv":"phi cơ"},{"h":"坐","p":"zuò","v":"ngồi; đi (xe)","hv":"tọa"}],"sentences":[{"h":"你去哪儿？","p":"Nǐ qù nǎr?","v":"Bạn đi đâu?"},{"h":"我住在北京。","p":"Wǒ zhù zài Běijīng.","v":"Tôi sống ở Bắc Kinh."},{"h":"医院在学校后面。","p":"Yīyuàn zài xuéxiào hòumiàn.","v":"Bệnh viện ở phía sau trường học."},{"h":"我们坐出租车去吧。","p":"Wǒmen zuò chūzūchē qù ba.","v":"Chúng ta đi taxi nhé."}]},{"id":"hsk1-09","title":"Học tập và sinh hoạt","desc":"Học, làm việc, giải trí hằng ngày","words":[{"h":"学习","p":"xuéxí","v":"học tập","hv":"học tập"},{"h":"工作","p":"gōngzuò","v":"làm việc; công việc","hv":"công tác"},{"h":"做","p":"zuò","v":"làm","hv":"tố"},{"h":"读","p":"dú","v":"đọc","hv":"độc"},{"h":"写","p":"xiě","v":"viết","hv":"tả"},{"h":"字","p":"zì","v":"chữ","hv":"tự"},{"h":"书","p":"shū","v":"sách","hv":"thư"},{"h":"看","p":"kàn","v":"xem, nhìn","hv":"khán"},{"h":"看见","p":"kànjiàn","v":"nhìn thấy","hv":"khán kiến"},{"h":"听","p":"tīng","v":"nghe","hv":"thính"},{"h":"说","p":"shuō","v":"nói","hv":"thuyết"},{"h":"打电话","p":"dǎ diànhuà","v":"gọi điện thoại","hv":"đả điện thoại"},{"h":"电脑","p":"diànnǎo","v":"máy tính","hv":"điện não"},{"h":"电视","p":"diànshì","v":"ti vi","hv":"điện thị"},{"h":"电影","p":"diànyǐng","v":"phim","hv":"điện ảnh"},{"h":"睡觉","p":"shuìjiào","v":"ngủ","hv":"thụy giác"},{"h":"开","p":"kāi","v":"mở; lái (xe)","hv":"khai"},{"h":"医生","p":"yīshēng","v":"bác sĩ","hv":"y sinh"}],"sentences":[{"h":"我在学习汉语。","p":"Wǒ zài xuéxí Hànyǔ.","v":"Tôi đang học tiếng Trung."},{"h":"你会写汉字吗？","p":"Nǐ huì xiě Hànzì ma?","v":"Bạn biết viết chữ Hán không?"},{"h":"我喜欢看电影。","p":"Wǒ xǐhuan kàn diànyǐng.","v":"Tôi thích xem phim."},{"h":"我妈妈是医生。","p":"Wǒ māma shì yīshēng.","v":"Mẹ tôi là bác sĩ."}]},{"id":"hsk1-10","title":"Thời tiết và đồ vật","desc":"Nói về thời tiết, đồ vật trong nhà, xưng hô","words":[{"h":"天气","p":"tiānqì","v":"thời tiết","hv":"thiên khí"},{"h":"冷","p":"lěng","v":"lạnh","hv":"lãnh"},{"h":"热","p":"rè","v":"nóng","hv":"nhiệt"},{"h":"下雨","p":"xià yǔ","v":"mưa","hv":"hạ vũ"},{"h":"桌子","p":"zhuōzi","v":"cái bàn","hv":"trác tử"},{"h":"椅子","p":"yǐzi","v":"cái ghế","hv":"ỷ tử"},{"h":"本","p":"běn","v":"quyển (lượng từ)","hv":"bản"},{"h":"先生","p":"xiānsheng","v":"ông, ngài; chồng","hv":"tiên sinh"},{"h":"小姐","p":"xiǎojiě","v":"cô, chị (xưng hô)","hv":"tiểu thư"},{"h":"怎么","p":"zěnme","v":"thế nào, sao","hv":"chẩm ma"}],"sentences":[{"h":"今天天气怎么样？","p":"Jīntiān tiānqì zěnmeyàng?","v":"Hôm nay thời tiết thế nào?"},{"h":"今天很热。","p":"Jīntiān hěn rè.","v":"Hôm nay rất nóng."},{"h":"明天会下雨。","p":"Míngtiān huì xià yǔ.","v":"Ngày mai sẽ mưa."},{"h":"桌子上有一本书。","p":"Zhuōzi shàng yǒu yì běn shū.","v":"Trên bàn có một quyển sách."}]}]},{"id":"hsk2","name":"HSK 2","desc":"Sắp ra mắt","lessons":[]},{"id":"hsk3","name":"HSK 3","desc":"Sắp ra mắt","lessons":[]},{"id":"hsk4","name":"HSK 4","desc":"Sắp ra mắt","lessons":[]},{"id":"hsk5","name":"HSK 5","desc":"Sắp ra mắt","lessons":[]},{"id":"hsk6","name":"HSK 6","desc":"Sắp ra mắt","lessons":[]}],"topics":[]}
+{
+"schema": 1,
+"updated": "2026-12-10",
+"levels": [
+{
+"id": "hsk1",
+"name": "HSK 1",
+"desc": "Nhập môn: khoảng 150 từ cơ bản",
+"lessons": [
+{
+"id": "hsk1-01",
+"title": "Chào hỏi",
+"desc": "Câu chào, cảm ơn, xin lỗi và đại từ nhân xưng",
+"words": [
+{
+"h": "你",
+"p": "nǐ",
+"v": "bạn, anh, chị (ngôi thứ 2)",
+"hv": "nhĩ"
+},
+{
+"h": "好",
+"p": "hǎo",
+"v": "tốt, khỏe, hay",
+"hv": "hảo"
+},
+{
+"h": "我",
+"p": "wǒ",
+"v": "tôi, mình",
+"hv": "ngã"
+},
+{
+"h": "他",
+"p": "tā",
+"v": "anh ấy, ông ấy",
+"hv": "tha"
+},
+{
+"h": "她",
+"p": "tā",
+"v": "cô ấy, bà ấy",
+"hv": "tha"
+},
+{
+"h": "我们",
+"p": "wǒmen",
+"v": "chúng tôi, chúng ta",
+"hv": "ngã môn"
+},
+{
+"h": "是",
+"p": "shì",
+"v": "là",
+"hv": "thị"
+},
+{
+"h": "不",
+"p": "bù",
+"v": "không",
+"hv": "bất"
+},
+{
+"h": "请",
+"p": "qǐng",
+"v": "mời, xin (lịch sự)",
+"hv": "thỉnh"
+},
+{
+"h": "谢谢",
+"p": "xièxie",
+"v": "cảm ơn",
+"hv": "tạ tạ"
+},
+{
+"h": "不客气",
+"p": "bú kèqi",
+"v": "không có gì, đừng khách sáo",
+"hv": "bất khách khí"
+},
+{
+"h": "对不起",
+"p": "duìbuqǐ",
+"v": "xin lỗi",
+"hv": "đối bất khởi"
+},
+{
+"h": "没关系",
+"p": "méi guānxi",
+"v": "không sao",
+"hv": "một quan hệ"
+},
+{
+"h": "再见",
+"p": "zàijiàn",
+"v": "tạm biệt",
+"hv": "tái kiến"
+},
+{
+"h": "喂",
+"p": "wèi",
+"v": "alô (nghe điện thoại)",
+"hv": "uy"
+}
+],
+"sentences": [
+{
+"h": "你好！",
+"p": "Nǐ hǎo!",
+"v": "Xin chào!"
+},
+{
+"h": "谢谢你！",
+"p": "Xièxie nǐ!",
+"v": "Cảm ơn bạn!"
+},
+{
+"h": "对不起。没关系。",
+"p": "Duìbuqǐ. Méi guānxi.",
+"v": "Xin lỗi. Không sao."
+},
+{
+"h": "他是我朋友。",
+"p": "Tā shì wǒ péngyou.",
+"v": "Anh ấy là bạn tôi."
+},
+{
+"h": "再见！",
+"p": "Zàijiàn!",
+"v": "Tạm biệt!"
+}
+]
+},
+{
+"id": "hsk1-02",
+"title": "Làm quen",
+"desc": "Hỏi tên, quốc tịch, nghề nghiệp",
+"words": [
+{
+"h": "叫",
+"p": "jiào",
+"v": "gọi, tên là",
+"hv": "khiếu"
+},
+{
+"h": "什么",
+"p": "shénme",
+"v": "cái gì",
+"hv": "thập ma"
+},
+{
+"h": "名字",
+"p": "míngzi",
+"v": "tên",
+"hv": "danh tự"
+},
+{
+"h": "人",
+"p": "rén",
+"v": "người",
+"hv": "nhân"
+},
+{
+"h": "中国",
+"p": "Zhōngguó",
+"v": "Trung Quốc",
+"hv": "Trung Quốc"
+},
+{
+"h": "北京",
+"p": "Běijīng",
+"v": "Bắc Kinh",
+"hv": "Bắc Kinh"
+},
+{
+"h": "汉语",
+"p": "Hànyǔ",
+"v": "tiếng Hán, tiếng Trung",
+"hv": "Hán ngữ"
+},
+{
+"h": "老师",
+"p": "lǎoshī",
+"v": "thầy giáo, cô giáo",
+"hv": "lão sư"
+},
+{
+"h": "学生",
+"p": "xuésheng",
+"v": "học sinh, sinh viên",
+"hv": "học sinh"
+},
+{
+"h": "同学",
+"p": "tóngxué",
+"v": "bạn học",
+"hv": "đồng học"
+},
+{
+"h": "朋友",
+"p": "péngyou",
+"v": "bạn bè",
+"hv": "bằng hữu"
+},
+{
+"h": "认识",
+"p": "rènshi",
+"v": "quen biết",
+"hv": "nhận thức"
+},
+{
+"h": "高兴",
+"p": "gāoxìng",
+"v": "vui vẻ, vui mừng",
+"hv": "cao hứng"
+},
+{
+"h": "吗",
+"p": "ma",
+"v": "không? (trợ từ nghi vấn)",
+"hv": "ma"
+},
+{
+"h": "呢",
+"p": "ne",
+"v": "còn… thì sao? (trợ từ)",
+"hv": "ni"
+}
+],
+"sentences": [
+{
+"h": "你叫什么名字？",
+"p": "Nǐ jiào shénme míngzi?",
+"v": "Bạn tên là gì?"
+},
+{
+"h": "我是中国人。",
+"p": "Wǒ shì Zhōngguó rén.",
+"v": "Tôi là người Trung Quốc."
+},
+{
+"h": "你是老师吗？",
+"p": "Nǐ shì lǎoshī ma?",
+"v": "Bạn là giáo viên phải không?"
+},
+{
+"h": "认识你很高兴。",
+"p": "Rènshi nǐ hěn gāoxìng.",
+"v": "Rất vui được làm quen với bạn."
+},
+{
+"h": "我是学生，你呢？",
+"p": "Wǒ shì xuésheng, nǐ ne?",
+"v": "Tôi là sinh viên, còn bạn?"
+}
+]
+},
+{
+"id": "hsk1-03",
+"title": "Số đếm",
+"desc": "Đếm từ 1 đến 10, hỏi số lượng và tuổi",
+"words": [
+{
+"h": "一",
+"p": "yī",
+"v": "một",
+"hv": "nhất"
+},
+{
+"h": "二",
+"p": "èr",
+"v": "hai",
+"hv": "nhị"
+},
+{
+"h": "三",
+"p": "sān",
+"v": "ba",
+"hv": "tam"
+},
+{
+"h": "四",
+"p": "sì",
+"v": "bốn",
+"hv": "tứ"
+},
+{
+"h": "五",
+"p": "wǔ",
+"v": "năm",
+"hv": "ngũ"
+},
+{
+"h": "六",
+"p": "liù",
+"v": "sáu",
+"hv": "lục"
+},
+{
+"h": "七",
+"p": "qī",
+"v": "bảy",
+"hv": "thất"
+},
+{
+"h": "八",
+"p": "bā",
+"v": "tám",
+"hv": "bát"
+},
+{
+"h": "九",
+"p": "jiǔ",
+"v": "chín",
+"hv": "cửu"
+},
+{
+"h": "十",
+"p": "shí",
+"v": "mười",
+"hv": "thập"
+},
+{
+"h": "几",
+"p": "jǐ",
+"v": "mấy (số nhỏ)",
+"hv": "kỷ"
+},
+{
+"h": "岁",
+"p": "suì",
+"v": "tuổi",
+"hv": "tuế"
+},
+{
+"h": "多少",
+"p": "duōshao",
+"v": "bao nhiêu",
+"hv": "đa thiểu"
+},
+{
+"h": "个",
+"p": "gè",
+"v": "cái, chiếc (lượng từ chung)",
+"hv": "cá"
+},
+{
+"h": "了",
+"p": "le",
+"v": "rồi (trợ từ hoàn thành)",
+"hv": "liễu"
+}
+],
+"sentences": [
+{
+"h": "你几岁了？",
+"p": "Nǐ jǐ suì le?",
+"v": "Em mấy tuổi rồi?"
+},
+{
+"h": "我二十岁。",
+"p": "Wǒ èrshí suì.",
+"v": "Tôi hai mươi tuổi."
+},
+{
+"h": "你有几个朋友？",
+"p": "Nǐ yǒu jǐ ge péngyou?",
+"v": "Bạn có mấy người bạn?"
+},
+{
+"h": "多少人？",
+"p": "Duōshao rén?",
+"v": "Bao nhiêu người?"
+}
+]
+},
+{
+"id": "hsk1-04",
+"title": "Gia đình",
+"desc": "Thành viên gia đình, vật nuôi, sở thích",
+"words": [
+{
+"h": "爸爸",
+"p": "bàba",
+"v": "bố",
+"hv": "bá bá"
+},
+{
+"h": "妈妈",
+"p": "māma",
+"v": "mẹ",
+"hv": "ma ma"
+},
+{
+"h": "儿子",
+"p": "érzi",
+"v": "con trai",
+"hv": "nhi tử"
+},
+{
+"h": "女儿",
+"p": "nǚ'ér",
+"v": "con gái",
+"hv": "nữ nhi"
+},
+{
+"h": "家",
+"p": "jiā",
+"v": "nhà, gia đình",
+"hv": "gia"
+},
+{
+"h": "有",
+"p": "yǒu",
+"v": "có",
+"hv": "hữu"
+},
+{
+"h": "没有",
+"p": "méiyǒu",
+"v": "không có",
+"hv": "một hữu"
+},
+{
+"h": "狗",
+"p": "gǒu",
+"v": "con chó",
+"hv": "cẩu"
+},
+{
+"h": "猫",
+"p": "māo",
+"v": "con mèo",
+"hv": "miêu"
+},
+{
+"h": "爱",
+"p": "ài",
+"v": "yêu",
+"hv": "ái"
+},
+{
+"h": "喜欢",
+"p": "xǐhuan",
+"v": "thích",
+"hv": "hỉ hoan"
+},
+{
+"h": "和",
+"p": "hé",
+"v": "và, với",
+"hv": "hòa"
+},
+{
+"h": "都",
+"p": "dōu",
+"v": "đều",
+"hv": "đô"
+},
+{
+"h": "的",
+"p": "de",
+"v": "của (trợ từ sở hữu)",
+"hv": "đích"
+},
+{
+"h": "谁",
+"p": "shéi",
+"v": "ai",
+"hv": "thùy"
+}
+],
+"sentences": [
+{
+"h": "我爱我的爸爸妈妈。",
+"p": "Wǒ ài wǒ de bàba māma.",
+"v": "Tôi yêu bố mẹ tôi."
+},
+{
+"h": "你家有几个人？",
+"p": "Nǐ jiā yǒu jǐ ge rén?",
+"v": "Nhà bạn có mấy người?"
+},
+{
+"h": "我喜欢猫和狗。",
+"p": "Wǒ xǐhuan māo hé gǒu.",
+"v": "Tôi thích mèo và chó."
+},
+{
+"h": "她是谁？",
+"p": "Tā shì shéi?",
+"v": "Cô ấy là ai?"
+},
+{
+"h": "我们都是学生。",
+"p": "Wǒmen dōu shì xuésheng.",
+"v": "Chúng tôi đều là học sinh."
+}
+]
+},
+{
+"id": "hsk1-05",
+"title": "Thời gian",
+"desc": "Ngày, tháng, năm, giờ giấc",
+"words": [
+{
+"h": "今天",
+"p": "jīntiān",
+"v": "hôm nay",
+"hv": "kim thiên"
+},
+{
+"h": "明天",
+"p": "míngtiān",
+"v": "ngày mai",
+"hv": "minh thiên"
+},
+{
+"h": "昨天",
+"p": "zuótiān",
+"v": "hôm qua",
+"hv": "tạc thiên"
+},
+{
+"h": "年",
+"p": "nián",
+"v": "năm",
+"hv": "niên"
+},
+{
+"h": "月",
+"p": "yuè",
+"v": "tháng; mặt trăng",
+"hv": "nguyệt"
+},
+{
+"h": "号",
+"p": "hào",
+"v": "ngày (trong tháng); số",
+"hv": "hiệu"
+},
+{
+"h": "星期",
+"p": "xīngqī",
+"v": "tuần, thứ (trong tuần)",
+"hv": "tinh kỳ"
+},
+{
+"h": "现在",
+"p": "xiànzài",
+"v": "bây giờ",
+"hv": "hiện tại"
+},
+{
+"h": "点",
+"p": "diǎn",
+"v": "giờ (đồng hồ)",
+"hv": "điểm"
+},
+{
+"h": "分钟",
+"p": "fēnzhōng",
+"v": "phút",
+"hv": "phân chung"
+},
+{
+"h": "上午",
+"p": "shàngwǔ",
+"v": "buổi sáng",
+"hv": "thượng ngọ"
+},
+{
+"h": "中午",
+"p": "zhōngwǔ",
+"v": "buổi trưa",
+"hv": "trung ngọ"
+},
+{
+"h": "下午",
+"p": "xiàwǔ",
+"v": "buổi chiều",
+"hv": "hạ ngọ"
+},
+{
+"h": "时候",
+"p": "shíhou",
+"v": "lúc, khi",
+"hv": "thời hậu"
+}
+],
+"sentences": [
+{
+"h": "今天几月几号？",
+"p": "Jīntiān jǐ yuè jǐ hào?",
+"v": "Hôm nay là ngày mấy tháng mấy?"
+},
+{
+"h": "明天星期六。",
+"p": "Míngtiān xīngqīliù.",
+"v": "Ngày mai là thứ bảy."
+},
+{
+"h": "现在几点？",
+"p": "Xiànzài jǐ diǎn?",
+"v": "Bây giờ là mấy giờ?"
+},
+{
+"h": "现在下午三点。",
+"p": "Xiànzài xiàwǔ sān diǎn.",
+"v": "Bây giờ là ba giờ chiều."
+}
+]
+},
+{
+"id": "hsk1-06",
+"title": "Ăn uống",
+"desc": "Món ăn, đồ uống, gọi món",
+"words": [
+{
+"h": "吃",
+"p": "chī",
+"v": "ăn",
+"hv": "ngật"
+},
+{
+"h": "喝",
+"p": "hē",
+"v": "uống",
+"hv": "hát"
+},
+{
+"h": "茶",
+"p": "chá",
+"v": "trà",
+"hv": "trà"
+},
+{
+"h": "水",
+"p": "shuǐ",
+"v": "nước",
+"hv": "thủy"
+},
+{
+"h": "米饭",
+"p": "mǐfàn",
+"v": "cơm",
+"hv": "mễ phạn"
+},
+{
+"h": "菜",
+"p": "cài",
+"v": "món ăn; rau",
+"hv": "thái"
+},
+{
+"h": "苹果",
+"p": "píngguǒ",
+"v": "quả táo",
+"hv": "bình quả"
+},
+{
+"h": "水果",
+"p": "shuǐguǒ",
+"v": "hoa quả",
+"hv": "thủy quả"
+},
+{
+"h": "杯子",
+"p": "bēizi",
+"v": "cái cốc",
+"hv": "bôi tử"
+},
+{
+"h": "饭店",
+"p": "fàndiàn",
+"v": "nhà hàng; khách sạn",
+"hv": "phạn điếm"
+},
+{
+"h": "想",
+"p": "xiǎng",
+"v": "muốn; nghĩ, nhớ",
+"hv": "tưởng"
+},
+{
+"h": "会",
+"p": "huì",
+"v": "biết (làm gì); sẽ",
+"hv": "hội"
+},
+{
+"h": "能",
+"p": "néng",
+"v": "có thể",
+"hv": "năng"
+},
+{
+"h": "很",
+"p": "hěn",
+"v": "rất",
+"hv": "ngận"
+},
+{
+"h": "太",
+"p": "tài",
+"v": "quá",
+"hv": "thái"
+}
+],
+"sentences": [
+{
+"h": "你想吃什么？",
+"p": "Nǐ xiǎng chī shénme?",
+"v": "Bạn muốn ăn gì?"
+},
+{
+"h": "我想喝茶。",
+"p": "Wǒ xiǎng hē chá.",
+"v": "Tôi muốn uống trà."
+},
+{
+"h": "我喜欢吃苹果。",
+"p": "Wǒ xǐhuan chī píngguǒ.",
+"v": "Tôi thích ăn táo."
+},
+{
+"h": "这个菜太好吃了！",
+"p": "Zhège cài tài hǎochī le!",
+"v": "Món này ngon quá!"
+}
+]
+},
+{
+"id": "hsk1-07",
+"title": "Mua sắm",
+"desc": "Hỏi giá, mô tả đồ vật",
+"words": [
+{
+"h": "买",
+"p": "mǎi",
+"v": "mua",
+"hv": "mãi"
+},
+{
+"h": "钱",
+"p": "qián",
+"v": "tiền",
+"hv": "tiền"
+},
+{
+"h": "块",
+"p": "kuài",
+"v": "đồng (đơn vị tiền, khẩu ngữ)",
+"hv": "khối"
+},
+{
+"h": "东西",
+"p": "dōngxi",
+"v": "đồ vật, đồ đạc",
+"hv": "đông tây"
+},
+{
+"h": "衣服",
+"p": "yīfu",
+"v": "quần áo",
+"hv": "y phục"
+},
+{
+"h": "商店",
+"p": "shāngdiàn",
+"v": "cửa hàng",
+"hv": "thương điếm"
+},
+{
+"h": "多",
+"p": "duō",
+"v": "nhiều",
+"hv": "đa"
+},
+{
+"h": "少",
+"p": "shǎo",
+"v": "ít",
+"hv": "thiểu"
+},
+{
+"h": "大",
+"p": "dà",
+"v": "to, lớn",
+"hv": "đại"
+},
+{
+"h": "小",
+"p": "xiǎo",
+"v": "nhỏ, bé",
+"hv": "tiểu"
+},
+{
+"h": "漂亮",
+"p": "piàoliang",
+"v": "đẹp",
+"hv": "phiêu lượng"
+},
+{
+"h": "些",
+"p": "xiē",
+"v": "một vài, những",
+"hv": "ta"
+},
+{
+"h": "这",
+"p": "zhè",
+"v": "này, đây",
+"hv": "giá"
+},
+{
+"h": "那",
+"p": "nà",
+"v": "kia, đó",
+"hv": "na"
+},
+{
+"h": "怎么样",
+"p": "zěnmeyàng",
+"v": "thế nào",
+"hv": "chẩm ma dạng"
+}
+],
+"sentences": [
+{
+"h": "这个多少钱？",
+"p": "Zhège duōshao qián?",
+"v": "Cái này bao nhiêu tiền?"
+},
+{
+"h": "十块钱。",
+"p": "Shí kuài qián.",
+"v": "Mười đồng."
+},
+{
+"h": "这件衣服很漂亮。",
+"p": "Zhè jiàn yīfu hěn piàoliang.",
+"v": "Bộ quần áo này rất đẹp."
+},
+{
+"h": "我去商店买东西。",
+"p": "Wǒ qù shāngdiàn mǎi dōngxi.",
+"v": "Tôi đi cửa hàng mua đồ."
+}
+]
+},
+{
+"id": "hsk1-08",
+"title": "Nơi chốn và đi lại",
+"desc": "Hỏi đường, vị trí, phương tiện",
+"words": [
+{
+"h": "去",
+"p": "qù",
+"v": "đi",
+"hv": "khứ"
+},
+{
+"h": "来",
+"p": "lái",
+"v": "đến, tới",
+"hv": "lai"
+},
+{
+"h": "回",
+"p": "huí",
+"v": "về, trở về",
+"hv": "hồi"
+},
+{
+"h": "在",
+"p": "zài",
+"v": "ở, tại; đang",
+"hv": "tại"
+},
+{
+"h": "住",
+"p": "zhù",
+"v": "sống, ở",
+"hv": "trú"
+},
+{
+"h": "哪",
+"p": "nǎ",
+"v": "nào",
+"hv": "na"
+},
+{
+"h": "哪儿",
+"p": "nǎr",
+"v": "ở đâu",
+"hv": "na nhi"
+},
+{
+"h": "里",
+"p": "lǐ",
+"v": "trong",
+"hv": "lý"
+},
+{
+"h": "上",
+"p": "shàng",
+"v": "trên",
+"hv": "thượng"
+},
+{
+"h": "下",
+"p": "xià",
+"v": "dưới",
+"hv": "hạ"
+},
+{
+"h": "前面",
+"p": "qiánmiàn",
+"v": "phía trước",
+"hv": "tiền diện"
+},
+{
+"h": "后面",
+"p": "hòumiàn",
+"v": "phía sau",
+"hv": "hậu diện"
+},
+{
+"h": "学校",
+"p": "xuéxiào",
+"v": "trường học",
+"hv": "học hiệu"
+},
+{
+"h": "医院",
+"p": "yīyuàn",
+"v": "bệnh viện",
+"hv": "y viện"
+},
+{
+"h": "出租车",
+"p": "chūzūchē",
+"v": "xe taxi",
+"hv": "xuất tô xa"
+},
+{
+"h": "飞机",
+"p": "fēijī",
+"v": "máy bay",
+"hv": "phi cơ"
+},
+{
+"h": "坐",
+"p": "zuò",
+"v": "ngồi; đi (xe)",
+"hv": "tọa"
+}
+],
+"sentences": [
+{
+"h": "你去哪儿？",
+"p": "Nǐ qù nǎr?",
+"v": "Bạn đi đâu?"
+},
+{
+"h": "我住在北京。",
+"p": "Wǒ zhù zài Běijīng.",
+"v": "Tôi sống ở Bắc Kinh."
+},
+{
+"h": "医院在学校后面。",
+"p": "Yīyuàn zài xuéxiào hòumiàn.",
+"v": "Bệnh viện ở phía sau trường học."
+},
+{
+"h": "我们坐出租车去吧。",
+"p": "Wǒmen zuò chūzūchē qù ba.",
+"v": "Chúng ta đi taxi nhé."
+}
+]
+},
+{
+"id": "hsk1-09",
+"title": "Học tập và sinh hoạt",
+"desc": "Học, làm việc, giải trí hằng ngày",
+"words": [
+{
+"h": "学习",
+"p": "xuéxí",
+"v": "học tập",
+"hv": "học tập"
+},
+{
+"h": "工作",
+"p": "gōngzuò",
+"v": "làm việc; công việc",
+"hv": "công tác"
+},
+{
+"h": "做",
+"p": "zuò",
+"v": "làm",
+"hv": "tố"
+},
+{
+"h": "读",
+"p": "dú",
+"v": "đọc",
+"hv": "độc"
+},
+{
+"h": "写",
+"p": "xiě",
+"v": "viết",
+"hv": "tả"
+},
+{
+"h": "字",
+"p": "zì",
+"v": "chữ",
+"hv": "tự"
+},
+{
+"h": "书",
+"p": "shū",
+"v": "sách",
+"hv": "thư"
+},
+{
+"h": "看",
+"p": "kàn",
+"v": "xem, nhìn",
+"hv": "khán"
+},
+{
+"h": "看见",
+"p": "kànjiàn",
+"v": "nhìn thấy",
+"hv": "khán kiến"
+},
+{
+"h": "听",
+"p": "tīng",
+"v": "nghe",
+"hv": "thính"
+},
+{
+"h": "说",
+"p": "shuō",
+"v": "nói",
+"hv": "thuyết"
+},
+{
+"h": "打电话",
+"p": "dǎ diànhuà",
+"v": "gọi điện thoại",
+"hv": "đả điện thoại"
+},
+{
+"h": "电脑",
+"p": "diànnǎo",
+"v": "máy tính",
+"hv": "điện não"
+},
+{
+"h": "电视",
+"p": "diànshì",
+"v": "ti vi",
+"hv": "điện thị"
+},
+{
+"h": "电影",
+"p": "diànyǐng",
+"v": "phim",
+"hv": "điện ảnh"
+},
+{
+"h": "睡觉",
+"p": "shuìjiào",
+"v": "ngủ",
+"hv": "thụy giác"
+},
+{
+"h": "开",
+"p": "kāi",
+"v": "mở; lái (xe)",
+"hv": "khai"
+},
+{
+"h": "医生",
+"p": "yīshēng",
+"v": "bác sĩ",
+"hv": "y sinh"
+}
+],
+"sentences": [
+{
+"h": "我在学习汉语。",
+"p": "Wǒ zài xuéxí Hànyǔ.",
+"v": "Tôi đang học tiếng Trung."
+},
+{
+"h": "你会写汉字吗？",
+"p": "Nǐ huì xiě Hànzì ma?",
+"v": "Bạn biết viết chữ Hán không?"
+},
+{
+"h": "我喜欢看电影。",
+"p": "Wǒ xǐhuan kàn diànyǐng.",
+"v": "Tôi thích xem phim."
+},
+{
+"h": "我妈妈是医生。",
+"p": "Wǒ māma shì yīshēng.",
+"v": "Mẹ tôi là bác sĩ."
+}
+]
+},
+{
+"id": "hsk1-10",
+"title": "Thời tiết và đồ vật",
+"desc": "Nói về thời tiết, đồ vật trong nhà, xưng hô",
+"words": [
+{
+"h": "天气",
+"p": "tiānqì",
+"v": "thời tiết",
+"hv": "thiên khí"
+},
+{
+"h": "冷",
+"p": "lěng",
+"v": "lạnh",
+"hv": "lãnh"
+},
+{
+"h": "热",
+"p": "rè",
+"v": "nóng",
+"hv": "nhiệt"
+},
+{
+"h": "下雨",
+"p": "xià yǔ",
+"v": "mưa",
+"hv": "hạ vũ"
+},
+{
+"h": "桌子",
+"p": "zhuōzi",
+"v": "cái bàn",
+"hv": "trác tử"
+},
+{
+"h": "椅子",
+"p": "yǐzi",
+"v": "cái ghế",
+"hv": "ỷ tử"
+},
+{
+"h": "本",
+"p": "běn",
+"v": "quyển (lượng từ)",
+"hv": "bản"
+},
+{
+"h": "先生",
+"p": "xiānsheng",
+"v": "ông, ngài; chồng",
+"hv": "tiên sinh"
+},
+{
+"h": "小姐",
+"p": "xiǎojiě",
+"v": "cô, chị (xưng hô)",
+"hv": "tiểu thư"
+},
+{
+"h": "怎么",
+"p": "zěnme",
+"v": "thế nào, sao",
+"hv": "chẩm ma"
+}
+],
+"sentences": [
+{
+"h": "今天天气怎么样？",
+"p": "Jīntiān tiānqì zěnmeyàng?",
+"v": "Hôm nay thời tiết thế nào?"
+},
+{
+"h": "今天很热。",
+"p": "Jīntiān hěn rè.",
+"v": "Hôm nay rất nóng."
+},
+{
+"h": "明天会下雨。",
+"p": "Míngtiān huì xià yǔ.",
+"v": "Ngày mai sẽ mưa."
+},
+{
+"h": "桌子上有一本书。",
+"p": "Zhuōzi shàng yǒu yì běn shū.",
+"v": "Trên bàn có một quyển sách."
+}
+]
+}
+]
+},
+{
+"id": "hsk2",
+"name": "HSK 2",
+"desc": "Sắp ra mắt",
+"lessons": []
+},
+{
+"id": "hsk3",
+"name": "HSK 3",
+"desc": "Sắp ra mắt",
+"lessons": []
+},
+{
+"id": "hsk4",
+"name": "HSK 4",
+"desc": "Sắp ra mắt",
+"lessons": []
+},
+{
+"id": "hsk5",
+"name": "HSK 5",
+"desc": "Sắp ra mắt",
+"lessons": []
+},
+{
+"id": "hsk6",
+"name": "HSK 6",
+"desc": "Sắp ra mắt",
+"lessons": []
+}
+],
+"topics": [
+{
+"id": "cd-01",
+"title": "Hoa quả và đồ uống",
+"desc": "Trái cây, cà phê, sữa, vị ngọt chua",
+"words": [
+{
+"h": "香蕉",
+"p": "xiāngjiāo",
+"v": "quả chuối",
+"hv": "hương tiêu"
+},
+{
+"h": "西瓜",
+"p": "xīguā",
+"v": "dưa hấu",
+"hv": "tây qua"
+},
+{
+"h": "葡萄",
+"p": "pútao",
+"v": "quả nho",
+"hv": "bồ đào"
+},
+{
+"h": "橙子",
+"p": "chéngzi",
+"v": "quả cam",
+"hv": "tranh tử"
+},
+{
+"h": "牛奶",
+"p": "niúnǎi",
+"v": "sữa bò",
+"hv": "ngưu nãi"
+},
+{
+"h": "咖啡",
+"p": "kāfēi",
+"v": "cà phê",
+"hv": "ca phê"
+},
+{
+"h": "果汁",
+"p": "guǒzhī",
+"v": "nước ép trái cây",
+"hv": "quả trấp"
+},
+{
+"h": "甜",
+"p": "tián",
+"v": "ngọt",
+"hv": "điềm"
+},
+{
+"h": "酸",
+"p": "suān",
+"v": "chua",
+"hv": "toan"
+},
+{
+"h": "新鲜",
+"p": "xīnxiān",
+"v": "tươi",
+"hv": "tân tiên"
+}
+],
+"sentences": [
+{
+"h": "我想喝一杯咖啡。",
+"p": "Wǒ xiǎng hē yì bēi kāfēi.",
+"v": "Tôi muốn uống một cốc cà phê."
+},
+{
+"h": "这个西瓜很甜。",
+"p": "Zhège xīguā hěn tián.",
+"v": "Quả dưa hấu này rất ngọt."
+},
+{
+"h": "你喜欢吃香蕉吗？",
+"p": "Nǐ xǐhuan chī xiāngjiāo ma?",
+"v": "Bạn có thích ăn chuối không?"
+},
+{
+"h": "葡萄有一点酸。",
+"p": "Pútao yǒu yìdiǎn suān.",
+"v": "Nho hơi chua một chút."
+}
+]
+},
+{
+"id": "cd-02",
+"title": "Cơ thể",
+"desc": "Các bộ phận cơ thể, nói chỗ bị đau",
+"words": [
+{
+"h": "身体",
+"p": "shēntǐ",
+"v": "cơ thể; sức khỏe",
+"hv": "thân thể"
+},
+{
+"h": "头",
+"p": "tóu",
+"v": "đầu",
+"hv": "đầu"
+},
+{
+"h": "眼睛",
+"p": "yǎnjing",
+"v": "mắt",
+"hv": "nhãn tình"
+},
+{
+"h": "耳朵",
+"p": "ěrduo",
+"v": "tai",
+"hv": "nhĩ đoá"
+},
+{
+"h": "鼻子",
+"p": "bízi",
+"v": "mũi",
+"hv": "tị tử"
+},
+{
+"h": "嘴",
+"p": "zuǐ",
+"v": "miệng",
+"hv": "chủy"
+},
+{
+"h": "手",
+"p": "shǒu",
+"v": "tay",
+"hv": "thủ"
+},
+{
+"h": "脚",
+"p": "jiǎo",
+"v": "bàn chân",
+"hv": "cước"
+},
+{
+"h": "头发",
+"p": "tóufa",
+"v": "tóc",
+"hv": "đầu phát"
+},
+{
+"h": "疼",
+"p": "téng",
+"v": "đau",
+"hv": "đông"
+}
+],
+"sentences": [
+{
+"h": "我头疼。",
+"p": "Wǒ tóu téng.",
+"v": "Tôi đau đầu."
+},
+{
+"h": "她的眼睛很大。",
+"p": "Tā de yǎnjing hěn dà.",
+"v": "Mắt cô ấy rất to."
+},
+{
+"h": "你身体好吗？",
+"p": "Nǐ shēntǐ hǎo ma?",
+"v": "Bạn có khỏe không?"
+},
+{
+"h": "请洗手。",
+"p": "Qǐng xǐ shǒu.",
+"v": "Hãy rửa tay."
+}
+]
+},
+{
+"id": "cd-03",
+"title": "Màu sắc",
+"desc": "Gọi tên màu, nói về quần áo và đồ mới",
+"words": [
+{
+"h": "颜色",
+"p": "yánsè",
+"v": "màu sắc",
+"hv": "nhan sắc"
+},
+{
+"h": "红色",
+"p": "hóngsè",
+"v": "màu đỏ",
+"hv": "hồng sắc"
+},
+{
+"h": "白色",
+"p": "báisè",
+"v": "màu trắng",
+"hv": "bạch sắc"
+},
+{
+"h": "黑色",
+"p": "hēisè",
+"v": "màu đen",
+"hv": "hắc sắc"
+},
+{
+"h": "蓝色",
+"p": "lánsè",
+"v": "màu xanh dương",
+"hv": "lam sắc"
+},
+{
+"h": "绿色",
+"p": "lǜsè",
+"v": "màu xanh lá",
+"hv": "lục sắc"
+},
+{
+"h": "黄色",
+"p": "huángsè",
+"v": "màu vàng",
+"hv": "hoàng sắc"
+},
+{
+"h": "穿",
+"p": "chuān",
+"v": "mặc (quần áo), đi (giày)",
+"hv": "xuyên"
+},
+{
+"h": "新",
+"p": "xīn",
+"v": "mới",
+"hv": "tân"
+},
+{
+"h": "旧",
+"p": "jiù",
+"v": "cũ",
+"hv": "cựu"
+}
+],
+"sentences": [
+{
+"h": "你喜欢什么颜色？",
+"p": "Nǐ xǐhuan shénme yánsè?",
+"v": "Bạn thích màu gì?"
+},
+{
+"h": "我喜欢蓝色。",
+"p": "Wǒ xǐhuan lánsè.",
+"v": "Tôi thích màu xanh dương."
+},
+{
+"h": "她穿红色的衣服。",
+"p": "Tā chuān hóngsè de yīfu.",
+"v": "Cô ấy mặc áo màu đỏ."
+},
+{
+"h": "这是我的新手机。",
+"p": "Zhè shì wǒ de xīn shǒujī.",
+"v": "Đây là điện thoại mới của tôi."
+}
+]
+},
+{
+"id": "cd-04",
+"title": "Động vật",
+"desc": "Con vật nuôi và con vật trong vườn thú",
+"words": [
+{
+"h": "动物",
+"p": "dòngwù",
+"v": "động vật",
+"hv": "động vật"
+},
+{
+"h": "鸟",
+"p": "niǎo",
+"v": "con chim",
+"hv": "điểu"
+},
+{
+"h": "鱼",
+"p": "yú",
+"v": "con cá",
+"hv": "ngư"
+},
+{
+"h": "马",
+"p": "mǎ",
+"v": "con ngựa",
+"hv": "mã"
+},
+{
+"h": "牛",
+"p": "niú",
+"v": "con bò",
+"hv": "ngưu"
+},
+{
+"h": "羊",
+"p": "yáng",
+"v": "con dê, con cừu",
+"hv": "dương"
+},
+{
+"h": "猪",
+"p": "zhū",
+"v": "con lợn",
+"hv": "trư"
+},
+{
+"h": "鸡",
+"p": "jī",
+"v": "con gà",
+"hv": "kê"
+},
+{
+"h": "熊猫",
+"p": "xióngmāo",
+"v": "gấu trúc",
+"hv": "hùng miêu"
+},
+{
+"h": "老虎",
+"p": "lǎohǔ",
+"v": "con hổ",
+"hv": "lão hổ"
+}
+],
+"sentences": [
+{
+"h": "我很喜欢熊猫。",
+"p": "Wǒ hěn xǐhuan xióngmāo.",
+"v": "Tôi rất thích gấu trúc."
+},
+{
+"h": "河里有很多鱼。",
+"p": "Hé li yǒu hěn duō yú.",
+"v": "Dưới sông có rất nhiều cá."
+},
+{
+"h": "你家有狗吗？",
+"p": "Nǐ jiā yǒu gǒu ma?",
+"v": "Nhà bạn có chó không?"
+},
+{
+"h": "马跑得很快。",
+"p": "Mǎ pǎo de hěn kuài.",
+"v": "Ngựa chạy rất nhanh."
+}
+]
+},
+{
+"id": "cd-05",
+"title": "Phương tiện đi lại",
+"desc": "Xe buýt, tàu điện, xe đạp, mua vé",
+"words": [
+{
+"h": "公共汽车",
+"p": "gōnggòng qìchē",
+"v": "xe buýt",
+"hv": "công cộng khí xa"
+},
+{
+"h": "地铁",
+"p": "dìtiě",
+"v": "tàu điện ngầm",
+"hv": "địa thiết"
+},
+{
+"h": "火车",
+"p": "huǒchē",
+"v": "tàu hỏa",
+"hv": "hoả xa"
+},
+{
+"h": "自行车",
+"p": "zìxíngchē",
+"v": "xe đạp",
+"hv": "tự hành xa"
+},
+{
+"h": "开车",
+"p": "kāichē",
+"v": "lái xe",
+"hv": "khai xa"
+},
+{
+"h": "骑",
+"p": "qí",
+"v": "cưỡi, đạp (xe)",
+"hv": "kị"
+},
+{
+"h": "站",
+"p": "zhàn",
+"v": "trạm, bến, ga",
+"hv": "trạm"
+},
+{
+"h": "票",
+"p": "piào",
+"v": "vé",
+"hv": "phiếu"
+},
+{
+"h": "机场",
+"p": "jīchǎng",
+"v": "sân bay",
+"hv": "cơ trường"
+},
+{
+"h": "走路",
+"p": "zǒulù",
+"v": "đi bộ",
+"hv": "tẩu lộ"
+}
+],
+"sentences": [
+{
+"h": "我每天坐地铁上班。",
+"p": "Wǒ měitiān zuò dìtiě shàngbān.",
+"v": "Mỗi ngày tôi đi tàu điện ngầm đi làm."
+},
+{
+"h": "火车站在哪里？",
+"p": "Huǒchēzhàn zài nǎlǐ?",
+"v": "Ga tàu hỏa ở đâu?"
+},
+{
+"h": "他骑自行车去学校。",
+"p": "Tā qí zìxíngchē qù xuéxiào.",
+"v": "Anh ấy đạp xe đạp đến trường."
+},
+{
+"h": "我想买两张票。",
+"p": "Wǒ xiǎng mǎi liǎng zhāng piào.",
+"v": "Tôi muốn mua hai vé."
+}
+]
+},
+{
+"id": "cd-06",
+"title": "Thể thao",
+"desc": "Chạy bộ, bơi, bóng đá, thắng thua",
+"words": [
+{
+"h": "运动",
+"p": "yùndòng",
+"v": "thể thao, vận động",
+"hv": "vận động"
+},
+{
+"h": "跑步",
+"p": "pǎobù",
+"v": "chạy bộ",
+"hv": "bào bộ"
+},
+{
+"h": "游泳",
+"p": "yóuyǒng",
+"v": "bơi",
+"hv": "du vịnh"
+},
+{
+"h": "踢足球",
+"p": "tī zúqiú",
+"v": "đá bóng",
+"hv": "thích túc cầu"
+},
+{
+"h": "打篮球",
+"p": "dǎ lánqiú",
+"v": "chơi bóng rổ",
+"hv": "đả lam cầu"
+},
+{
+"h": "比赛",
+"p": "bǐsài",
+"v": "trận đấu, cuộc thi",
+"hv": "tỷ tái"
+},
+{
+"h": "赢",
+"p": "yíng",
+"v": "thắng",
+"hv": "doanh"
+},
+{
+"h": "输",
+"p": "shū",
+"v": "thua",
+"hv": "thâu"
+},
+{
+"h": "累",
+"p": "lèi",
+"v": "mệt",
+"hv": "lụy"
+},
+{
+"h": "每天",
+"p": "měitiān",
+"v": "mỗi ngày",
+"hv": "mỗi thiên"
+}
+],
+"sentences": [
+{
+"h": "你喜欢什么运动？",
+"p": "Nǐ xǐhuan shénme yùndòng?",
+"v": "Bạn thích môn thể thao nào?"
+},
+{
+"h": "我每天早上跑步。",
+"p": "Wǒ měitiān zǎoshang pǎobù.",
+"v": "Sáng nào tôi cũng chạy bộ."
+},
+{
+"h": "我们昨天赢了比赛。",
+"p": "Wǒmen zuótiān yíng le bǐsài.",
+"v": "Hôm qua chúng tôi thắng trận."
+},
+{
+"h": "游泳以后我很累。",
+"p": "Yóuyǒng yǐhòu wǒ hěn lèi.",
+"v": "Bơi xong tôi rất mệt."
+}
+]
+},
+{
+"id": "cd-07",
+"title": "Nghề nghiệp",
+"desc": "Các nghề, đi làm, tan làm",
+"words": [
+{
+"h": "工人",
+"p": "gōngrén",
+"v": "công nhân",
+"hv": "công nhân"
+},
+{
+"h": "司机",
+"p": "sījī",
+"v": "tài xế",
+"hv": "ti cơ"
+},
+{
+"h": "警察",
+"p": "jǐngchá",
+"v": "cảnh sát",
+"hv": "cảnh sát"
+},
+{
+"h": "护士",
+"p": "hùshi",
+"v": "y tá",
+"hv": "hộ sĩ"
+},
+{
+"h": "厨师",
+"p": "chúshī",
+"v": "đầu bếp",
+"hv": "trù sư"
+},
+{
+"h": "律师",
+"p": "lǜshī",
+"v": "luật sư",
+"hv": "luật sư"
+},
+{
+"h": "公司",
+"p": "gōngsī",
+"v": "công ty",
+"hv": "công ti"
+},
+{
+"h": "经理",
+"p": "jīnglǐ",
+"v": "giám đốc, quản lý",
+"hv": "kinh lý"
+},
+{
+"h": "上班",
+"p": "shàngbān",
+"v": "đi làm",
+"hv": "thượng ban"
+},
+{
+"h": "下班",
+"p": "xiàbān",
+"v": "tan làm",
+"hv": "hạ ban"
+}
+],
+"sentences": [
+{
+"h": "你做什么工作？",
+"p": "Nǐ zuò shénme gōngzuò?",
+"v": "Bạn làm nghề gì?"
+},
+{
+"h": "我哥哥是司机。",
+"p": "Wǒ gēge shì sījī.",
+"v": "Anh trai tôi là tài xế."
+},
+{
+"h": "她在医院当护士。",
+"p": "Tā zài yīyuàn dāng hùshi.",
+"v": "Cô ấy làm y tá ở bệnh viện."
+},
+{
+"h": "你几点下班？",
+"p": "Nǐ jǐ diǎn xiàbān?",
+"v": "Mấy giờ bạn tan làm?"
+}
+]
+},
+{
+"id": "cd-08",
+"title": "Sở thích",
+"desc": "Ca hát, du lịch, chụp ảnh, cuối tuần",
+"words": [
+{
+"h": "爱好",
+"p": "àihào",
+"v": "sở thích",
+"hv": "ái hiếu"
+},
+{
+"h": "唱歌",
+"p": "chànggē",
+"v": "hát",
+"hv": "xướng ca"
+},
+{
+"h": "跳舞",
+"p": "tiàowǔ",
+"v": "nhảy múa",
+"hv": "khiêu vũ"
+},
+{
+"h": "画画",
+"p": "huàhuà",
+"v": "vẽ tranh",
+"hv": "hoạ hoạ"
+},
+{
+"h": "音乐",
+"p": "yīnyuè",
+"v": "âm nhạc",
+"hv": "âm nhạc"
+},
+{
+"h": "旅游",
+"p": "lǚyóu",
+"v": "du lịch",
+"hv": "lữ du"
+},
+{
+"h": "照相",
+"p": "zhàoxiàng",
+"v": "chụp ảnh",
+"hv": "chiếu tướng"
+},
+{
+"h": "玩",
+"p": "wán",
+"v": "chơi",
+"hv": "ngoạn"
+},
+{
+"h": "游戏",
+"p": "yóuxì",
+"v": "trò chơi",
+"hv": "du hí"
+},
+{
+"h": "周末",
+"p": "zhōumò",
+"v": "cuối tuần",
+"hv": "chu mạt"
+}
+],
+"sentences": [
+{
+"h": "你的爱好是什么？",
+"p": "Nǐ de àihào shì shénme?",
+"v": "Sở thích của bạn là gì?"
+},
+{
+"h": "我喜欢听音乐。",
+"p": "Wǒ xǐhuan tīng yīnyuè.",
+"v": "Tôi thích nghe nhạc."
+},
+{
+"h": "周末我们去旅游吧。",
+"p": "Zhōumò wǒmen qù lǚyóu ba.",
+"v": "Cuối tuần chúng ta đi du lịch nhé."
+},
+{
+"h": "她唱歌唱得很好。",
+"p": "Tā chànggē chàng de hěn hǎo.",
+"v": "Cô ấy hát rất hay."
+}
+]
+},
+{
+"id": "cd-09",
+"title": "Trong nhà",
+"desc": "Phòng, đồ đạc, dọn dẹp",
+"words": [
+{
+"h": "房间",
+"p": "fángjiān",
+"v": "căn phòng",
+"hv": "phòng gian"
+},
+{
+"h": "厨房",
+"p": "chúfáng",
+"v": "nhà bếp",
+"hv": "trù phòng"
+},
+{
+"h": "洗手间",
+"p": "xǐshǒujiān",
+"v": "nhà vệ sinh",
+"hv": "tẩy thủ gian"
+},
+{
+"h": "门",
+"p": "mén",
+"v": "cửa ra vào",
+"hv": "môn"
+},
+{
+"h": "窗户",
+"p": "chuānghu",
+"v": "cửa sổ",
+"hv": "song hộ"
+},
+{
+"h": "床",
+"p": "chuáng",
+"v": "cái giường",
+"hv": "sàng"
+},
+{
+"h": "沙发",
+"p": "shāfā",
+"v": "ghế sofa",
+"hv": "sa phát"
+},
+{
+"h": "冰箱",
+"p": "bīngxiāng",
+"v": "tủ lạnh",
+"hv": "băng rương"
+},
+{
+"h": "干净",
+"p": "gānjìng",
+"v": "sạch sẽ",
+"hv": "can tịnh"
+},
+{
+"h": "打扫",
+"p": "dǎsǎo",
+"v": "quét dọn",
+"hv": "đả tảo"
+}
+],
+"sentences": [
+{
+"h": "我的房间不大。",
+"p": "Wǒ de fángjiān bú dà.",
+"v": "Phòng của tôi không to."
+},
+{
+"h": "请开一下窗户。",
+"p": "Qǐng kāi yíxià chuānghu.",
+"v": "Làm ơn mở cửa sổ một chút."
+},
+{
+"h": "冰箱里有牛奶。",
+"p": "Bīngxiāng li yǒu niúnǎi.",
+"v": "Trong tủ lạnh có sữa."
+},
+{
+"h": "周末我打扫房间。",
+"p": "Zhōumò wǒ dǎsǎo fángjiān.",
+"v": "Cuối tuần tôi dọn phòng."
+}
+]
+},
+{
+"id": "cd-10",
+"title": "Ở lớp học",
+"desc": "Lên lớp, câu hỏi, bài tập, thi cử",
+"words": [
+{
+"h": "教室",
+"p": "jiàoshì",
+"v": "phòng học",
+"hv": "giáo thất"
+},
+{
+"h": "上课",
+"p": "shàngkè",
+"v": "vào học, lên lớp",
+"hv": "thượng khoá"
+},
+{
+"h": "下课",
+"p": "xiàkè",
+"v": "tan học",
+"hv": "hạ khoá"
+},
+{
+"h": "考试",
+"p": "kǎoshì",
+"v": "thi, kỳ thi",
+"hv": "khảo thí"
+},
+{
+"h": "问题",
+"p": "wèntí",
+"v": "câu hỏi; vấn đề",
+"hv": "vấn đề"
+},
+{
+"h": "回答",
+"p": "huídá",
+"v": "trả lời",
+"hv": "hồi đáp"
+},
+{
+"h": "作业",
+"p": "zuòyè",
+"v": "bài tập",
+"hv": "tác nghiệp"
+},
+{
+"h": "懂",
+"p": "dǒng",
+"v": "hiểu",
+"hv": "đổng"
+},
+{
+"h": "铅笔",
+"p": "qiānbǐ",
+"v": "bút chì",
+"hv": "duyên bút"
+},
+{
+"h": "黑板",
+"p": "hēibǎn",
+"v": "bảng đen",
+"hv": "hắc bản"
+}
+],
+"sentences": [
+{
+"h": "我们八点上课。",
+"p": "Wǒmen bā diǎn shàngkè.",
+"v": "Chúng tôi vào học lúc tám giờ."
+},
+{
+"h": "老师，我有一个问题。",
+"p": "Lǎoshī, wǒ yǒu yí ge wèntí.",
+"v": "Thưa thầy, em có một câu hỏi."
+},
+{
+"h": "你懂了吗？",
+"p": "Nǐ dǒng le ma?",
+"v": "Bạn hiểu chưa?"
+},
+{
+"h": "明天有考试。",
+"p": "Míngtiān yǒu kǎoshì.",
+"v": "Ngày mai có bài thi."
+}
+]
+},
+{
+"id": "cd-11",
+"title": "Sức khỏe",
+"desc": "Ốm, cảm, sốt, uống thuốc, nghỉ ngơi",
+"words": [
+{
+"h": "生病",
+"p": "shēngbìng",
+"v": "bị ốm",
+"hv": "sinh bệnh"
+},
+{
+"h": "感冒",
+"p": "gǎnmào",
+"v": "cảm cúm",
+"hv": "cảm mạo"
+},
+{
+"h": "发烧",
+"p": "fāshāo",
+"v": "sốt",
+"hv": "phát thiêu"
+},
+{
+"h": "咳嗽",
+"p": "késou",
+"v": "ho",
+"hv": "khái thấu"
+},
+{
+"h": "药",
+"p": "yào",
+"v": "thuốc",
+"hv": "dược"
+},
+{
+"h": "休息",
+"p": "xiūxi",
+"v": "nghỉ ngơi",
+"hv": "hưu tức"
+},
+{
+"h": "舒服",
+"p": "shūfu",
+"v": "dễ chịu, khỏe",
+"hv": "thư phục"
+},
+{
+"h": "检查",
+"p": "jiǎnchá",
+"v": "kiểm tra, khám",
+"hv": "kiểm tra"
+},
+{
+"h": "健康",
+"p": "jiànkāng",
+"v": "khỏe mạnh",
+"hv": "kiện khang"
+},
+{
+"h": "注意",
+"p": "zhùyì",
+"v": "chú ý",
+"hv": "chú ý"
+}
+],
+"sentences": [
+{
+"h": "我感冒了。",
+"p": "Wǒ gǎnmào le.",
+"v": "Tôi bị cảm rồi."
+},
+{
+"h": "你哪里不舒服？",
+"p": "Nǐ nǎlǐ bù shūfu?",
+"v": "Bạn khó chịu ở đâu?"
+},
+{
+"h": "医生说我要多休息。",
+"p": "Yīshēng shuō wǒ yào duō xiūxi.",
+"v": "Bác sĩ nói tôi cần nghỉ ngơi nhiều."
+},
+{
+"h": "这个药一天吃三次。",
+"p": "Zhège yào yì tiān chī sān cì.",
+"v": "Thuốc này một ngày uống ba lần."
+}
+]
+},
+{
+"id": "cd-12",
+"title": "Quần áo",
+"desc": "Váy, quần, giày, thử đồ",
+"words": [
+{
+"h": "裤子",
+"p": "kùzi",
+"v": "cái quần",
+"hv": "khố tử"
+},
+{
+"h": "裙子",
+"p": "qúnzi",
+"v": "cái váy",
+"hv": "quần tử"
+},
+{
+"h": "鞋",
+"p": "xié",
+"v": "giày",
+"hv": "hài"
+},
+{
+"h": "帽子",
+"p": "màozi",
+"v": "cái mũ",
+"hv": "mạo tử"
+},
+{
+"h": "衬衫",
+"p": "chènshān",
+"v": "áo sơ mi",
+"hv": "sấn sam"
+},
+{
+"h": "大衣",
+"p": "dàyī",
+"v": "áo khoác dài",
+"hv": "đại y"
+},
+{
+"h": "试",
+"p": "shì",
+"v": "thử",
+"hv": "thí"
+},
+{
+"h": "合适",
+"p": "héshì",
+"v": "vừa vặn, phù hợp",
+"hv": "hợp thích"
+},
+{
+"h": "长",
+"p": "cháng",
+"v": "dài",
+"hv": "trường"
+},
+{
+"h": "短",
+"p": "duǎn",
+"v": "ngắn",
+"hv": "đoản"
+}
+],
+"sentences": [
+{
+"h": "这条裙子很漂亮。",
+"p": "Zhè tiáo qúnzi hěn piàoliang.",
+"v": "Chiếc váy này rất đẹp."
+},
+{
+"h": "我可以试一下吗？",
+"p": "Wǒ kěyǐ shì yíxià ma?",
+"v": "Tôi thử một chút được không?"
+},
+{
+"h": "这双鞋太小了。",
+"p": "Zhè shuāng xié tài xiǎo le.",
+"v": "Đôi giày này nhỏ quá."
+},
+{
+"h": "冬天要穿大衣。",
+"p": "Dōngtiān yào chuān dàyī.",
+"v": "Mùa đông phải mặc áo khoác."
+}
+]
+},
+{
+"id": "cd-13",
+"title": "Bốn mùa",
+"desc": "Xuân hạ thu đông, gió, tuyết, trời nắng",
+"words": [
+{
+"h": "春天",
+"p": "chūntiān",
+"v": "mùa xuân",
+"hv": "xuân thiên"
+},
+{
+"h": "夏天",
+"p": "xiàtiān",
+"v": "mùa hè",
+"hv": "hạ thiên"
+},
+{
+"h": "秋天",
+"p": "qiūtiān",
+"v": "mùa thu",
+"hv": "thu thiên"
+},
+{
+"h": "冬天",
+"p": "dōngtiān",
+"v": "mùa đông",
+"hv": "đông thiên"
+},
+{
+"h": "季节",
+"p": "jìjié",
+"v": "mùa",
+"hv": "quý tiết"
+},
+{
+"h": "雪",
+"p": "xuě",
+"v": "tuyết",
+"hv": "tuyết"
+},
+{
+"h": "风",
+"p": "fēng",
+"v": "gió",
+"hv": "phong"
+},
+{
+"h": "晴",
+"p": "qíng",
+"v": "trời nắng, quang đãng",
+"hv": "tình"
+},
+{
+"h": "阴",
+"p": "yīn",
+"v": "trời âm u",
+"hv": "âm"
+},
+{
+"h": "暖和",
+"p": "nuǎnhuo",
+"v": "ấm áp",
+"hv": "noãn hoà"
+}
+],
+"sentences": [
+{
+"h": "你最喜欢哪个季节？",
+"p": "Nǐ zuì xǐhuan nǎge jìjié?",
+"v": "Bạn thích mùa nào nhất?"
+},
+{
+"h": "春天很暖和。",
+"p": "Chūntiān hěn nuǎnhuo.",
+"v": "Mùa xuân rất ấm áp."
+},
+{
+"h": "北京冬天常常下雪。",
+"p": "Běijīng dōngtiān chángcháng xià xuě.",
+"v": "Mùa đông ở Bắc Kinh thường có tuyết."
+},
+{
+"h": "今天是晴天。",
+"p": "Jīntiān shì qíngtiān.",
+"v": "Hôm nay trời nắng."
+}
+]
+},
+{
+"id": "cd-14",
+"title": "Điện thoại và mạng",
+"desc": "Số điện thoại, tin nhắn, ảnh, gọi video",
+"words": [
+{
+"h": "手机",
+"p": "shǒujī",
+"v": "điện thoại di động",
+"hv": "thủ cơ"
+},
+{
+"h": "号码",
+"p": "hàomǎ",
+"v": "con số, số (điện thoại)",
+"hv": "hiệu mã"
+},
+{
+"h": "短信",
+"p": "duǎnxìn",
+"v": "tin nhắn",
+"hv": "đoản tín"
+},
+{
+"h": "上网",
+"p": "shàngwǎng",
+"v": "lên mạng",
+"hv": "thượng võng"
+},
+{
+"h": "发",
+"p": "fā",
+"v": "gửi",
+"hv": "phát"
+},
+{
+"h": "照片",
+"p": "zhàopiàn",
+"v": "bức ảnh",
+"hv": "chiếu phiến"
+},
+{
+"h": "密码",
+"p": "mìmǎ",
+"v": "mật khẩu",
+"hv": "mật mã"
+},
+{
+"h": "充电",
+"p": "chōngdiàn",
+"v": "sạc điện",
+"hv": "sung điện"
+},
+{
+"h": "视频",
+"p": "shìpín",
+"v": "video",
+"hv": "thị tần"
+},
+{
+"h": "电",
+"p": "diàn",
+"v": "điện",
+"hv": "điện"
+}
+],
+"sentences": [
+{
+"h": "你的手机号码是多少？",
+"p": "Nǐ de shǒujī hàomǎ shì duōshao?",
+"v": "Số điện thoại của bạn là bao nhiêu?"
+},
+{
+"h": "我给你发短信。",
+"p": "Wǒ gěi nǐ fā duǎnxìn.",
+"v": "Tôi nhắn tin cho bạn."
+},
+{
+"h": "我的手机没电了。",
+"p": "Wǒ de shǒujī méi diàn le.",
+"v": "Điện thoại của tôi hết pin rồi."
+},
+{
+"h": "我们视频吧。",
+"p": "Wǒmen shìpín ba.",
+"v": "Chúng ta gọi video nhé."
+}
+]
+},
+{
+"id": "cd-15",
+"title": "Cảm xúc",
+"desc": "Vui, buồn, giận, lo lắng",
+"words": [
+{
+"h": "开心",
+"p": "kāixīn",
+"v": "vui vẻ",
+"hv": "khai tâm"
+},
+{
+"h": "难过",
+"p": "nánguò",
+"v": "buồn",
+"hv": "nan quá"
+},
+{
+"h": "生气",
+"p": "shēngqì",
+"v": "tức giận",
+"hv": "sinh khí"
+},
+{
+"h": "害怕",
+"p": "hàipà",
+"v": "sợ",
+"hv": "hại phạ"
+},
+{
+"h": "担心",
+"p": "dānxīn",
+"v": "lo lắng",
+"hv": "đảm tâm"
+},
+{
+"h": "着急",
+"p": "zháojí",
+"v": "sốt ruột",
+"hv": "trước cấp"
+},
+{
+"h": "紧张",
+"p": "jǐnzhāng",
+"v": "căng thẳng, hồi hộp",
+"hv": "khẩn trương"
+},
+{
+"h": "放心",
+"p": "fàngxīn",
+"v": "yên tâm",
+"hv": "phóng tâm"
+},
+{
+"h": "笑",
+"p": "xiào",
+"v": "cười",
+"hv": "tiếu"
+},
+{
+"h": "哭",
+"p": "kū",
+"v": "khóc",
+"hv": "khóc"
+}
+],
+"sentences": [
+{
+"h": "今天我很开心。",
+"p": "Jīntiān wǒ hěn kāixīn.",
+"v": "Hôm nay tôi rất vui."
+},
+{
+"h": "别担心，我没事。",
+"p": "Bié dānxīn, wǒ méi shì.",
+"v": "Đừng lo, tôi không sao."
+},
+{
+"h": "你为什么生气？",
+"p": "Nǐ wèishénme shēngqì?",
+"v": "Sao bạn giận vậy?"
+},
+{
+"h": "考试前我有一点紧张。",
+"p": "Kǎoshì qián wǒ yǒu yìdiǎn jǐnzhāng.",
+"v": "Trước kỳ thi tôi hơi hồi hộp."
+}
+]
+},
+{
+"id": "cd-16",
+"title": "Quanh thành phố",
+"desc": "Siêu thị, ngân hàng, công viên, chỉ vị trí",
+"words": [
+{
+"h": "超市",
+"p": "chāoshì",
+"v": "siêu thị",
+"hv": "siêu thị"
+},
+{
+"h": "银行",
+"p": "yínháng",
+"v": "ngân hàng",
+"hv": "ngân hàng"
+},
+{
+"h": "公园",
+"p": "gōngyuán",
+"v": "công viên",
+"hv": "công viên"
+},
+{
+"h": "图书馆",
+"p": "túshūguǎn",
+"v": "thư viện",
+"hv": "đồ thư quán"
+},
+{
+"h": "邮局",
+"p": "yóujú",
+"v": "bưu điện",
+"hv": "bưu cục"
+},
+{
+"h": "咖啡馆",
+"p": "kāfēiguǎn",
+"v": "quán cà phê",
+"hv": "ca phê quán"
+},
+{
+"h": "附近",
+"p": "fùjìn",
+"v": "gần đây, lân cận",
+"hv": "phụ cận"
+},
+{
+"h": "旁边",
+"p": "pángbiān",
+"v": "bên cạnh",
+"hv": "bàng biên"
+},
+{
+"h": "对面",
+"p": "duìmiàn",
+"v": "đối diện",
+"hv": "đối diện"
+},
+{
+"h": "就",
+"p": "jiù",
+"v": "thì, ngay (nhấn mạnh)",
+"hv": "tựu"
+}
+],
+"sentences": [
+{
+"h": "附近有超市吗？",
+"p": "Fùjìn yǒu chāoshì ma?",
+"v": "Gần đây có siêu thị không?"
+},
+{
+"h": "银行在公园旁边。",
+"p": "Yínháng zài gōngyuán pángbiān.",
+"v": "Ngân hàng ở bên cạnh công viên."
+},
+{
+"h": "我去图书馆看书。",
+"p": "Wǒ qù túshūguǎn kàn shū.",
+"v": "Tôi đến thư viện đọc sách."
+},
+{
+"h": "邮局就在对面。",
+"p": "Yóujú jiù zài duìmiàn.",
+"v": "Bưu điện ở ngay đối diện."
+}
+]
+},
+{
+"id": "cd-17",
+"title": "Nấu ăn và mùi vị",
+"desc": "Mì, sủi cảo, cay mặn, đói no",
+"words": [
+{
+"h": "做饭",
+"p": "zuòfàn",
+"v": "nấu cơm",
+"hv": "tố phạn"
+},
+{
+"h": "面条",
+"p": "miàntiáo",
+"v": "mì sợi",
+"hv": "miến điều"
+},
+{
+"h": "饺子",
+"p": "jiǎozi",
+"v": "sủi cảo",
+"hv": "cảo tử"
+},
+{
+"h": "鸡蛋",
+"p": "jīdàn",
+"v": "trứng gà",
+"hv": "kê đản"
+},
+{
+"h": "肉",
+"p": "ròu",
+"v": "thịt",
+"hv": "nhục"
+},
+{
+"h": "辣",
+"p": "là",
+"v": "cay",
+"hv": "lạt"
+},
+{
+"h": "咸",
+"p": "xián",
+"v": "mặn",
+"hv": "hàm"
+},
+{
+"h": "好吃",
+"p": "hǎochī",
+"v": "ngon",
+"hv": "hảo cật"
+},
+{
+"h": "饿",
+"p": "è",
+"v": "đói",
+"hv": "ngạ"
+},
+{
+"h": "饱",
+"p": "bǎo",
+"v": "no",
+"hv": "bão"
+}
+],
+"sentences": [
+{
+"h": "我饿了。",
+"p": "Wǒ è le.",
+"v": "Tôi đói rồi."
+},
+{
+"h": "妈妈做的饺子很好吃。",
+"p": "Māma zuò de jiǎozi hěn hǎochī.",
+"v": "Sủi cảo mẹ làm rất ngon."
+},
+{
+"h": "这个菜太辣了。",
+"p": "Zhège cài tài là le.",
+"v": "Món này cay quá."
+},
+{
+"h": "我吃饱了。",
+"p": "Wǒ chī bǎo le.",
+"v": "Tôi ăn no rồi."
+}
+]
+},
+{
+"id": "cd-18",
+"title": "Ngày lễ",
+"desc": "Tết, sinh nhật, quà, lời chúc",
+"words": [
+{
+"h": "节日",
+"p": "jiérì",
+"v": "ngày lễ",
+"hv": "tiết nhật"
+},
+{
+"h": "春节",
+"p": "Chūnjié",
+"v": "Tết Nguyên đán",
+"hv": "xuân tiết"
+},
+{
+"h": "生日",
+"p": "shēngrì",
+"v": "sinh nhật",
+"hv": "sinh nhật"
+},
+{
+"h": "礼物",
+"p": "lǐwù",
+"v": "món quà",
+"hv": "lễ vật"
+},
+{
+"h": "快乐",
+"p": "kuàilè",
+"v": "vui vẻ",
+"hv": "khoái lạc"
+},
+{
+"h": "蛋糕",
+"p": "dàngāo",
+"v": "bánh ngọt, bánh kem",
+"hv": "đản cao"
+},
+{
+"h": "红包",
+"p": "hóngbāo",
+"v": "bao lì xì",
+"hv": "hồng bao"
+},
+{
+"h": "祝",
+"p": "zhù",
+"v": "chúc",
+"hv": "chúc"
+},
+{
+"h": "放假",
+"p": "fàngjià",
+"v": "nghỉ lễ",
+"hv": "phóng giá"
+},
+{
+"h": "新年",
+"p": "xīnnián",
+"v": "năm mới",
+"hv": "tân niên"
+}
+],
+"sentences": [
+{
+"h": "生日快乐！",
+"p": "Shēngrì kuàilè!",
+"v": "Chúc mừng sinh nhật!"
+},
+{
+"h": "祝你新年快乐！",
+"p": "Zhù nǐ xīnnián kuàilè!",
+"v": "Chúc bạn năm mới vui vẻ!"
+},
+{
+"h": "春节我们放假七天。",
+"p": "Chūnjié wǒmen fàngjià qī tiān.",
+"v": "Tết chúng tôi được nghỉ bảy ngày."
+},
+{
+"h": "这是给你的礼物。",
+"p": "Zhè shì gěi nǐ de lǐwù.",
+"v": "Đây là quà tặng bạn."
+}
+]
+},
+{
+"id": "cd-19",
+"title": "Ngoại hình và tính cách",
+"desc": "Cao thấp, béo gầy, thông minh, đáng yêu",
+"words": [
+{
+"h": "高",
+"p": "gāo",
+"v": "cao",
+"hv": "cao"
+},
+{
+"h": "矮",
+"p": "ǎi",
+"v": "thấp",
+"hv": "ải"
+},
+{
+"h": "胖",
+"p": "pàng",
+"v": "béo",
+"hv": "bàn"
+},
+{
+"h": "瘦",
+"p": "shòu",
+"v": "gầy",
+"hv": "sấu"
+},
+{
+"h": "年轻",
+"p": "niánqīng",
+"v": "trẻ",
+"hv": "niên khinh"
+},
+{
+"h": "聪明",
+"p": "cōngming",
+"v": "thông minh",
+"hv": "thông minh"
+},
+{
+"h": "认真",
+"p": "rènzhēn",
+"v": "chăm chỉ, nghiêm túc",
+"hv": "nhận chân"
+},
+{
+"h": "热情",
+"p": "rèqíng",
+"v": "nhiệt tình",
+"hv": "nhiệt tình"
+},
+{
+"h": "可爱",
+"p": "kě'ài",
+"v": "đáng yêu",
+"hv": "khả ái"
+},
+{
+"h": "像",
+"p": "xiàng",
+"v": "giống",
+"hv": "tượng"
+}
+],
+"sentences": [
+{
+"h": "我弟弟很高。",
+"p": "Wǒ dìdi hěn gāo.",
+"v": "Em trai tôi rất cao."
+},
+{
+"h": "她又聪明又可爱。",
+"p": "Tā yòu cōngming yòu kě'ài.",
+"v": "Cô ấy vừa thông minh vừa đáng yêu."
+},
+{
+"h": "他工作很认真。",
+"p": "Tā gōngzuò hěn rènzhēn.",
+"v": "Anh ấy làm việc rất chăm chỉ."
+},
+{
+"h": "你长得像你妈妈。",
+"p": "Nǐ zhǎng de xiàng nǐ māma.",
+"v": "Bạn trông giống mẹ bạn."
+}
+]
+},
+{
+"id": "cd-20",
+"title": "Đi du lịch",
+"desc": "Hộ chiếu, hành lý, khách sạn, phong cảnh",
+"words": [
+{
+"h": "护照",
+"p": "hùzhào",
+"v": "hộ chiếu",
+"hv": "hộ chiếu"
+},
+{
+"h": "行李",
+"p": "xíngli",
+"v": "hành lý",
+"hv": "hành lý"
+},
+{
+"h": "地图",
+"p": "dìtú",
+"v": "bản đồ",
+"hv": "địa đồ"
+},
+{
+"h": "风景",
+"p": "fēngjǐng",
+"v": "phong cảnh",
+"hv": "phong cảnh"
+},
+{
+"h": "导游",
+"p": "dǎoyóu",
+"v": "hướng dẫn viên du lịch",
+"hv": "đạo du"
+},
+{
+"h": "酒店",
+"p": "jiǔdiàn",
+"v": "khách sạn",
+"hv": "tửu điếm"
+},
+{
+"h": "预订",
+"p": "yùdìng",
+"v": "đặt trước",
+"hv": "dự đính"
+},
+{
+"h": "出发",
+"p": "chūfā",
+"v": "xuất phát",
+"hv": "xuất phát"
+},
+{
+"h": "海边",
+"p": "hǎibiān",
+"v": "bờ biển",
+"hv": "hải biên"
+},
+{
+"h": "爬山",
+"p": "páshān",
+"v": "leo núi",
+"hv": "bà sơn"
+}
+],
+"sentences": [
+{
+"h": "我们明天早上出发。",
+"p": "Wǒmen míngtiān zǎoshang chūfā.",
+"v": "Sáng mai chúng tôi xuất phát."
+},
+{
+"h": "这里的风景很美。",
+"p": "Zhèlǐ de fēngjǐng hěn měi.",
+"v": "Phong cảnh ở đây rất đẹp."
+},
+{
+"h": "我预订了一个房间。",
+"p": "Wǒ yùdìng le yí ge fángjiān.",
+"v": "Tôi đã đặt trước một phòng."
+},
+{
+"h": "请给我看一下你的护照。",
+"p": "Qǐng gěi wǒ kàn yíxià nǐ de hùzhào.",
+"v": "Cho tôi xem hộ chiếu của bạn."
+}
+]
+}
+]
+}

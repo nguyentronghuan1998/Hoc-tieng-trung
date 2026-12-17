@@ -182,7 +182,8 @@ const lev=(a,b)=>{const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,j
 const KEY='eng.v1';
 let S={srs:{},les:{},days:{last:'',streak:0}};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{store();if(D)checkUnlock()};
 const studied=()=>{const t=today();if(S.days.last===t)return;S.days.streak=(S.days.last===addDays(-1))?S.days.streak+1:1;S.days.last=t;save()};
 const LS=id=>{const s=S.les[id]||(S.les[id]={listen:0,write:[],speak:[]});s.best=s.best||{};s.order=s.order||[];return s};
 
@@ -212,6 +213,20 @@ const known=()=>ALL.filter(w=>S.srs[w.w]&&S.srs[w.w].b>=2).length;
 const speakItems=l=>l.words.map(w=>({e:w.w,ipa:w.ipa,v:w.v})).concat(l.sentences);
 const status=l=>{const s=LS(l.id);return{vocab:l.words.every(w=>S.srs[w.w]),listen:s.listen>=80,write:l.words.every(w=>s.write.includes(w.w)),speak:s.speak.length>=Math.ceil(speakItems(l).length/2)}};
 const DOTS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']];
+/* ---------- chủ đề mở dần: học xong 1 bài (đủ 4 phần) thì mở thêm 1 chủ đề mới ---------- */
+const isDone=l=>{const s=status(l);return s.vocab&&s.listen&&s.write&&s.speak};
+const openTopics=()=>(D.topics||[]).slice(0,S.unlk||1);
+function checkUnlock(){const T=D&&D.topics;if(!T||!T.length)return;const had=S.unlk;
+  const done=D.levels.flatMap(x=>x.lessons).concat(T.slice(0,had||1)).filter(isDone).length,n=Math.min(T.length,Math.max(had||1,1+done));
+  if(n===had)return;S.unlk=n;store();if(had&&n>had)unlockToast(T.slice(had,n))}
+function unlockToast(ts){const old=document.getElementById('unl');if(old)old.remove();const t=ts[ts.length-1],d=document.createElement('div');d.id='unl';d.className='unl';d.setAttribute('role','status');
+  d.innerHTML=`<b>🎉 Mở khóa chủ đề mới!</b><span>Bạn vừa học xong một bài. Chủ đề mới: <b>${esc(t.title)}</b>${ts.length>1?` và ${ts.length-1} chủ đề khác`:''}.</span><div class="row"><button class="pri" id="unlGo">Học ngay</button><button id="unlX">Để sau</button></div>`;
+  document.body.appendChild(d);d.querySelector('#unlGo').onclick=()=>{d.remove();tab='vocab';location.hash='bai-'+t.id};d.querySelector('#unlX').onclick=()=>d.remove();try{window.funConfetti&&window.funConfetti()}catch(e){}}
+const topicSection=(card)=>{const T=D.topics||[];if(!T.length)return'';const op=openTopics(),nx=T[op.length];
+  return `<h2>Chủ đề mới cho bạn</h2><p class="sub">Mỗi khi bạn học xong một bài (đủ 4 phần Từ vựng, Nghe, Viết, Nói), app tự mở thêm một chủ đề mới.</p>
+  <div class="grid">${op.map(card).join('')}${nx?`<div class="card les locked" aria-disabled="true"><span class="no">🔒 Chủ đề tiếp theo</span><span class="tt">${esc(nx.title)}</span><span class="sub" style="margin:0;font-size:14px">Học xong thêm một bài để mở chủ đề này.</span></div>`:''}</div>
+  ${nx?'':`<p class="note" style="max-width:none">Bạn đã mở hết ${T.length} chủ đề hiện có. Chủ đề mới sẽ tiếp tục được thêm vào.</p>`}`};
+
 function renderStats(){
   const due=D?dueList().length:0;
   $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+(S.days.last>=addDays(-1)?S.days.streak:0)+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
@@ -236,7 +251,7 @@ function home(){
   <div class="levels">${D.levels.map(x=>`<button data-lv="${esc(x.id)}" class="${x.id===lv.id?'on':''}">${esc(x.name)}</button>`).join('')}</div>
   <p class="sub">${esc(lv.desc)}</p>
   <div class="grid">${lv.lessons.map(l=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="tt">${esc(l.title)}</span><span class="zhs en">${esc(l.words.slice(0,4).map(w=>w.w).join(' · '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${DOTS.map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>
-  <p class="note" style="margin:24px 0 0;max-width:none">Các chủ đề mới sẽ được thêm dần.</p>`;
+  ${topicSection((l,i)=>{const st=status(l),nw=!l.words.some(w=>S.srs[w.w]);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${nw?'✨ Mới · ':''}Chủ đề mới ${i+1}</span><span class="tt">${esc(l.title)}</span><span class="zhs en">${esc(l.words.slice(0,4).map(w=>w.w).join(' · '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${DOTS.map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`})}`;
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{group=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
   $('#goRev').onclick=()=>{location.hash='on-tap'};
@@ -246,7 +261,7 @@ function home(){
 /* ---------- trang bài học ---------- */
 let tab='vocab';
 const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ nhớ']];
-const findLesson=id=>{for(const lv of D.levels){const l=lv.lessons.find(x=>x.id===id);if(l)return{l,lv}}return null};
+const findLesson=id=>{for(const lv of D.levels){const l=lv.lessons.find(x=>x.id===id);if(l)return{l,lv}}const t=openTopics().find(x=>x.id===id);return t?{l:t,lv:{name:'Chủ đề mới'}}:null};
 function lesson(id){
   const f=findLesson(id);if(!f){location.hash='';return}
   const {l,lv}=f;
@@ -429,9 +444,10 @@ function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=loc
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 addEventListener('hashchange',route);
 fetch('data/english.json').then(r=>r.json()).then(d=>{D=d;
-  const seen=new Set();for(const w of d.levels.flatMap(x=>x.lessons).flatMap(l=>l.words))if(!seen.has(w.w)){seen.add(w.w);ALL.push(w)}
-  const ss=new Set();for(const s of d.levels.flatMap(x=>x.lessons).flatMap(l=>l.sentences))if(!ss.has(s.e)){ss.add(s.e);ALL_SENT.push(s)}
-  route();
+  const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]);
+  const seen=new Set();for(const w of ls.flatMap(l=>l.words))if(!seen.has(w.w)){seen.add(w.w);ALL.push(w)}
+  const ss=new Set();for(const s of ls.flatMap(l=>l.sentences))if(!ss.has(s.e)){ss.add(s.e);ALL_SENT.push(s)}
+  checkUnlock();route();
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
 </script>

@@ -146,7 +146,8 @@ const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const KEY='hanngu.v1';
 let S={srs:{},les:{},days:{last:'',streak:0}};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{store();if(D)checkUnlock()};
 const studied=()=>{const t=today();if(S.days.last===t)return;S.days.streak=(S.days.last===addDays(-1))?S.days.streak+1:1;S.days.last=t;save()};
 const LS=id=>S.les[id]||(S.les[id]={listen:0,write:[],speak:[]});
 
@@ -193,6 +194,20 @@ const lessonChars=l=>[...new Set(l.words.flatMap(w=>[...w.h].filter(isHan)))];
 const speakItems=l=>l.words.map(w=>({h:w.h,p:w.p,v:w.v})).concat(l.sentences);
 const status=l=>{const s=LS(l.id);return{vocab:l.words.every(w=>S.srs[w.h]),listen:s.listen>=80,write:lessonChars(l).every(c=>s.write.includes(c)),speak:s.speak.length>=Math.ceil(speakItems(l).length/2)}};
 
+/* ---------- chủ đề mở dần: học xong 1 bài (đủ 4 phần) thì mở thêm 1 chủ đề mới ---------- */
+const isDone=l=>{const s=status(l);return s.vocab&&s.listen&&s.write&&s.speak};
+const openTopics=()=>(D.topics||[]).slice(0,S.unlk||1);
+function checkUnlock(){const T=D&&D.topics;if(!T||!T.length)return;const had=S.unlk;
+  const done=D.levels.flatMap(x=>x.lessons).concat(T.slice(0,had||1)).filter(isDone).length,n=Math.min(T.length,Math.max(had||1,1+done));
+  if(n===had)return;S.unlk=n;store();if(had&&n>had)unlockToast(T.slice(had,n))}
+function unlockToast(ts){const old=document.getElementById('unl');if(old)old.remove();const t=ts[ts.length-1],d=document.createElement('div');d.id='unl';d.className='unl';d.setAttribute('role','status');
+  d.innerHTML=`<b>🎉 Mở khóa chủ đề mới!</b><span>Bạn vừa học xong một bài. Chủ đề mới: <b>${esc(t.title)}</b>${ts.length>1?` và ${ts.length-1} chủ đề khác`:''}.</span><div class="row"><button class="pri" id="unlGo">Học ngay</button><button id="unlX">Để sau</button></div>`;
+  document.body.appendChild(d);d.querySelector('#unlGo').onclick=()=>{d.remove();tab='vocab';location.hash='bai-'+t.id};d.querySelector('#unlX').onclick=()=>d.remove();try{window.funConfetti&&window.funConfetti()}catch(e){}}
+const topicSection=(card)=>{const T=D.topics||[];if(!T.length)return'';const op=openTopics(),nx=T[op.length];
+  return `<h2>Chủ đề mới cho bạn</h2><p class="sub">Mỗi khi bạn học xong một bài (đủ 4 phần Từ vựng, Nghe, Viết, Nói), app tự mở thêm một chủ đề mới.</p>
+  <div class="grid">${op.map(card).join('')}${nx?`<div class="card les locked" aria-disabled="true"><span class="no">🔒 Chủ đề tiếp theo</span><span class="tt">${esc(nx.title)}</span><span class="sub" style="margin:0;font-size:14px">Học xong thêm một bài để mở chủ đề này.</span></div>`:''}</div>
+  ${nx?'':`<p class="note" style="max-width:none">Bạn đã mở hết ${T.length} chủ đề hiện có. Chủ đề mới sẽ tiếp tục được thêm vào.</p>`}`};
+
 function renderStats(){
   const due=D?dueList().length:0;
   $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+(S.days.last>=addDays(-1)?S.days.streak:0)+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
@@ -220,7 +235,7 @@ function home(){
   <div class="levels">${D.levels.map(x=>`<button data-lv="${esc(x.id)}" class="${x.id===lv.id?'on':''}">${esc(x.name)}${x.lessons.length?'':' · sắp có'}</button>`).join('')}</div>
   <p class="sub">${esc(lv.desc)}</p>
   ${lv.lessons.length?`<div class="grid">${lv.lessons.map((l,i)=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">Bài ${i+1}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,4).map(w=>w.h).join(' '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>`:'<p class="empty">Các bài của cấp này đang được soạn và sẽ sớm có mặt.</p>'}
-  ${D.topics&&D.topics.length?`<h2>Bài theo chủ đề mỗi tuần</h2><div class="grid">${D.topics.map(l=>`<button class="card les" data-go="${esc(l.id)}"><span class="no">${esc(l.week||'')}</span><span class="tt">${esc(l.title)}</span><span class="sub" style="margin:0">${esc(l.desc)}</span></button>`).join('')}</div>`:''}`;
+  ${topicSection((l,i)=>{const st=status(l),nw=!l.words.some(w=>S.srs[w.h]);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${nw?'✨ Mới · ':''}Chủ đề ${i+1}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,4).map(w=>w.h).join(' '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`})}`;
   const sq=$('#todaySq');
   if(window.HanziWriter){const w=mkWriter(sq,ch,{showOutline:true});w.animateCharacter();$('#replay').onclick=()=>w.animateCharacter()}else{sq.innerHTML='<div class="zh" style="font-size:180px;text-align:center;line-height:320px">'+esc(ch)+'</div>'}
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{level=b.dataset.lv;home()});
@@ -233,7 +248,7 @@ function home(){
 /* ---------- trang bài học ---------- */
 let tab='vocab';
 const TABS=[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói'],['flash','Thẻ nhớ']];
-function findLesson(id){for(const lv of D.levels)for(const l of lv.lessons)if(l.id===id)return{l,n:lv.lessons.indexOf(l)+1,lv};const t=(D.topics||[]).find(x=>x.id===id);if(t)return{l:t,n:0,lv:{name:'Chủ đề'}};const m=D.mine.find(x=>x.id===id);return m?{l:m,n:0,lv:{name:'Bài của tôi'},mine:1}:null}
+function findLesson(id){for(const lv of D.levels)for(const l of lv.lessons)if(l.id===id)return{l,n:lv.lessons.indexOf(l)+1,lv};const ti=openTopics().findIndex(x=>x.id===id);if(ti>=0)return{l:D.topics[ti],n:0,lv:{name:'Chủ đề mới'}};const m=D.mine.find(x=>x.id===id);return m?{l:m,n:0,lv:{name:'Bài của tôi'},mine:1}:null}
 function lesson(id){
   const f=findLesson(id);if(!f){location.hash='';return}
   const {l,n,lv}=f;
@@ -600,7 +615,7 @@ addEventListener('hashchange',route);
 function rebuild(){const d=D;d.mine=loadMine();
   const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]),all=ls.concat(d.mine);ALL=[];const seen=new Set();for(const w of all.flatMap(l=>l.words))if(!seen.has(w.h)){seen.add(w.h);ALL.push(w)}ALL_SENT=all.flatMap(l=>l.sentences);
   PYMAP={};for(const w of ls.flatMap(l=>l.words).concat(d.mine.flatMap(l=>l.words))){const cs=[...w.h].filter(isHan),sy=sylls(w.p);if(cs.length===sy.length)cs.forEach((c,i)=>{if(!PYMAP[c]||cs.length===1)PYMAP[c]=sy[i]})}}
-fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();
+fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();checkUnlock();
   route();loadStrokes();
 }).catch(()=>{app.innerHTML='<p class="empty">Không tải được bài học. Hãy kiểm tra mạng và tải lại trang.</p>'});
 }
