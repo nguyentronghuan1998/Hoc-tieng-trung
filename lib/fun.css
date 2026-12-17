@@ -135,3 +135,10 @@ footer{border:0;border-top:2px dashed var(--line)}
   .today .row{flex-wrap:nowrap;gap:6px}.today .row button:not(.spk){padding:6px 10px;font-size:14px}
 }
 @media(max-width:720px){body.in-lesson .bnav{display:none}body.has-bnav.in-lesson{padding-bottom:0}}
+
+/* Chủ đề mới: thẻ khóa và thông báo mở khóa */
+.les.locked{opacity:.7;border:2px dashed var(--line);box-shadow:none;background:transparent;cursor:default}
+.unl{position:fixed;left:12px;right:12px;margin:0 auto;max-width:440px;bottom:max(20px,env(safe-area-inset-bottom));z-index:60;
+  background:var(--paper,#fff);border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:16px 18px;display:grid;gap:8px;animation:rise .35s both}
+.unl>b{font-size:19px}.unl .row{justify-content:flex-start;gap:8px}
+body.has-bnav:not(.in-lesson) .unl{bottom:calc(86px + env(safe-area-inset-bottom))}
