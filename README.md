@@ -11,7 +11,7 @@ Web app học tiếng Trung theo lộ trình HSK, giao diện tiếng Việt.
 
 Tiến độ lưu trong trình duyệt (localStorage). Bài học ở `data/lessons.json`.
 
-**Chủ đề mới mở dần**: mỗi khi người học xong một bài (đủ 4 phần Từ vựng, Nghe, Viết, Nói), app tự mở thêm một chủ đề từ kho (`topics` trong `data/lessons.json` và `data/english.json`) và báo "Mở khóa chủ đề mới". Số chủ đề đã mở lưu ở `unlk` trong `hanngu.v1` / `eng.v1`. Thêm chủ đề: tiếng Trung viết vào cuối `tools/topics-zh.txt` rồi chạy `tools/build-topics.py` và `tools/build-strokes.py`; tiếng Anh thêm `top(...)` vào cuối kho trong `tools/build-english.py`. Chủ đề mới thêm vào kho sẽ tự mở cho người đã học hết kho cũ.
+**Chủ đề mới mở dần**: mỗi khi người học xong một bài (đủ 4 phần Từ vựng, Nghe, Viết, Nói), app tự mở thêm một chủ đề từ kho. Chủ đề mới học theo cụm từ và mẫu câu thông dụng (mỗi chủ đề 8 cụm từ + 6 mẫu câu), không học từ rời. Kho nằm ở `topics` trong `data/lessons.json` và `data/english.json`; app báo "Mở khóa chủ đề mới". Số chủ đề đã mở lưu ở `unlk` trong `hanngu.v1` / `eng.v1`. Thêm chủ đề: tiếng Trung viết vào cuối `tools/topics-zh.txt` rồi chạy `tools/build-topics.py` và `tools/build-strokes.py`; tiếng Anh thêm `top(...)` vào cuối kho trong `tools/build-english.py`. Chủ đề mới thêm vào kho sẽ tự mở cho người đã học hết kho cũ.
 
 Dữ liệu nét chữ: [Hanzi Writer](https://github.com/chanind/hanzi-writer) / Make Me a Hanzi (Arphic Public License).
 

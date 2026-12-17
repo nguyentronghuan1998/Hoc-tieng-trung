@@ -1243,74 +1243,72 @@
 {
 "id": "cd-01",
 "title": "Hoa quả và đồ uống",
-"desc": "Trái cây, cà phê, sữa, vị ngọt chua",
+"desc": "Gọi đồ uống, mua trái cây, nói vị ngọt chua",
 "words": [
 {
-"h": "香蕉",
-"p": "xiāngjiāo",
-"v": "quả chuối",
-"hv": "hương tiêu"
+"h": "喝咖啡",
+"p": "hē kāfēi",
+"v": "uống cà phê",
+"hv": "hát ca phê"
 },
 {
-"h": "西瓜",
-"p": "xīguā",
-"v": "dưa hấu",
-"hv": "tây qua"
+"h": "一杯牛奶",
+"p": "yì bēi niúnǎi",
+"v": "một cốc sữa",
+"hv": "nhất bôi ngưu nãi"
 },
 {
-"h": "葡萄",
-"p": "pútao",
-"v": "quả nho",
-"hv": "bồ đào"
+"h": "买水果",
+"p": "mǎi shuǐguǒ",
+"v": "mua trái cây",
+"hv": "mãi thủy quả"
 },
 {
-"h": "橙子",
-"p": "chéngzi",
-"v": "quả cam",
-"hv": "tranh tử"
+"h": "很新鲜",
+"p": "hěn xīnxiān",
+"v": "rất tươi",
+"hv": "ngận tân tiên"
 },
 {
-"h": "牛奶",
-"p": "niúnǎi",
-"v": "sữa bò",
-"hv": "ngưu nãi"
+"h": "太甜了",
+"p": "tài tián le",
+"v": "ngọt quá",
+"hv": "thái điềm liễu"
 },
 {
-"h": "咖啡",
-"p": "kāfēi",
-"v": "cà phê",
-"hv": "ca phê"
+"h": "有一点酸",
+"p": "yǒu yìdiǎn suān",
+"v": "hơi chua",
+"hv": "hữu nhất điểm toan"
 },
 {
-"h": "果汁",
-"p": "guǒzhī",
-"v": "nước ép trái cây",
-"hv": "quả trấp"
+"h": "来一杯果汁",
+"p": "lái yì bēi guǒzhī",
+"v": "cho một cốc nước ép",
+"hv": "lai nhất bôi quả trấp"
 },
 {
-"h": "甜",
-"p": "tián",
-"v": "ngọt",
-"hv": "điềm"
-},
-{
-"h": "酸",
-"p": "suān",
-"v": "chua",
-"hv": "toan"
-},
-{
-"h": "新鲜",
-"p": "xīnxiān",
-"v": "tươi",
-"hv": "tân tiên"
+"h": "不加糖",
+"p": "bù jiā táng",
+"v": "không cho đường",
+"hv": "bất gia đường"
 }
 ],
 "sentences": [
 {
+"h": "你想喝什么？",
+"p": "Nǐ xiǎng hē shénme?",
+"v": "Bạn muốn uống gì?"
+},
+{
 "h": "我想喝一杯咖啡。",
 "p": "Wǒ xiǎng hē yì bēi kāfēi.",
 "v": "Tôi muốn uống một cốc cà phê."
+},
+{
+"h": "咖啡不加糖，谢谢。",
+"p": "Kāfēi bù jiā táng, xièxie.",
+"v": "Cà phê không đường, cảm ơn."
 },
 {
 "h": "这个西瓜很甜。",
@@ -1318,81 +1316,69 @@
 "v": "Quả dưa hấu này rất ngọt."
 },
 {
-"h": "你喜欢吃香蕉吗？",
-"p": "Nǐ xǐhuan chī xiāngjiāo ma?",
-"v": "Bạn có thích ăn chuối không?"
+"h": "香蕉多少钱一斤？",
+"p": "Xiāngjiāo duōshao qián yì jīn?",
+"v": "Chuối bao nhiêu tiền một cân?"
 },
 {
 "h": "葡萄有一点酸。",
 "p": "Pútao yǒu yìdiǎn suān.",
-"v": "Nho hơi chua một chút."
+"v": "Nho hơi chua."
 }
 ]
 },
 {
 "id": "cd-02",
 "title": "Cơ thể",
-"desc": "Các bộ phận cơ thể, nói chỗ bị đau",
+"desc": "Nói chỗ bị đau, rửa tay, đánh răng",
 "words": [
 {
-"h": "身体",
-"p": "shēntǐ",
-"v": "cơ thể; sức khỏe",
-"hv": "thân thể"
+"h": "头疼",
+"p": "tóu téng",
+"v": "đau đầu",
+"hv": "đầu đông"
 },
 {
-"h": "头",
-"p": "tóu",
-"v": "đầu",
-"hv": "đầu"
+"h": "肚子疼",
+"p": "dùzi téng",
+"v": "đau bụng",
+"hv": "đỗ tử đông"
 },
 {
-"h": "眼睛",
-"p": "yǎnjing",
-"v": "mắt",
-"hv": "nhãn tình"
+"h": "洗手",
+"p": "xǐ shǒu",
+"v": "rửa tay",
+"hv": "tẩy thủ"
 },
 {
-"h": "耳朵",
-"p": "ěrduo",
-"v": "tai",
-"hv": "nhĩ đoá"
+"h": "刷牙",
+"p": "shuā yá",
+"v": "đánh răng",
+"hv": "xoát nha"
 },
 {
-"h": "鼻子",
-"p": "bízi",
-"v": "mũi",
-"hv": "tị tử"
+"h": "闭上眼睛",
+"p": "bìshang yǎnjing",
+"v": "nhắm mắt lại",
+"hv": "bế thượng nhãn tình"
 },
 {
-"h": "嘴",
-"p": "zuǐ",
-"v": "miệng",
-"hv": "chủy"
+"h": "眼睛很大",
+"p": "yǎnjing hěn dà",
+"v": "mắt to",
+"hv": "nhãn tình ngận đại"
 },
 {
-"h": "手",
-"p": "shǒu",
-"v": "tay",
-"hv": "thủ"
+"h": "长头发",
+"p": "cháng tóufa",
+"v": "tóc dài",
+"hv": "trường đầu phát"
 },
 {
-"h": "脚",
-"p": "jiǎo",
-"v": "bàn chân",
-"hv": "cước"
-},
-{
-"h": "头发",
-"p": "tóufa",
-"v": "tóc",
-"hv": "đầu phát"
-},
-{
-"h": "疼",
-"p": "téng",
-"v": "đau",
-"hv": "đông"
+"h": "身体很好",
+"p": "shēntǐ hěn hǎo",
+"v": "sức khỏe rất tốt",
+"hv": "thân thể ngận hảo"
 }
 ],
 "sentences": [
@@ -1400,6 +1386,21 @@
 "h": "我头疼。",
 "p": "Wǒ tóu téng.",
 "v": "Tôi đau đầu."
+},
+{
+"h": "你哪里疼？",
+"p": "Nǐ nǎlǐ téng?",
+"v": "Bạn đau ở đâu?"
+},
+{
+"h": "吃饭前要洗手。",
+"p": "Chī fàn qián yào xǐ shǒu.",
+"v": "Trước khi ăn phải rửa tay."
+},
+{
+"h": "我每天刷两次牙。",
+"p": "Wǒ měitiān shuā liǎng cì yá.",
+"v": "Mỗi ngày tôi đánh răng hai lần."
 },
 {
 "h": "她的眼睛很大。",
@@ -1410,78 +1411,61 @@
 "h": "你身体好吗？",
 "p": "Nǐ shēntǐ hǎo ma?",
 "v": "Bạn có khỏe không?"
-},
-{
-"h": "请洗手。",
-"p": "Qǐng xǐ shǒu.",
-"v": "Hãy rửa tay."
 }
 ]
 },
 {
 "id": "cd-03",
 "title": "Màu sắc",
-"desc": "Gọi tên màu, nói về quần áo và đồ mới",
+"desc": "Hỏi màu, chọn màu, đổi màu khác",
 "words": [
 {
-"h": "颜色",
-"p": "yánsè",
-"v": "màu sắc",
-"hv": "nhan sắc"
+"h": "什么颜色",
+"p": "shénme yánsè",
+"v": "màu gì",
+"hv": "thậm ma nhan sắc"
 },
 {
-"h": "红色",
-"p": "hóngsè",
-"v": "màu đỏ",
-"hv": "hồng sắc"
+"h": "红色的衣服",
+"p": "hóngsè de yīfu",
+"v": "quần áo màu đỏ",
+"hv": "hồng sắc đích y phục"
 },
 {
-"h": "白色",
-"p": "báisè",
-"v": "màu trắng",
-"hv": "bạch sắc"
+"h": "白色的鞋",
+"p": "báisè de xié",
+"v": "giày màu trắng",
+"hv": "bạch sắc đích hài"
 },
 {
-"h": "黑色",
-"p": "hēisè",
-"v": "màu đen",
-"hv": "hắc sắc"
+"h": "喜欢蓝色",
+"p": "xǐhuan lánsè",
+"v": "thích màu xanh dương",
+"hv": "hỷ hoan lam sắc"
 },
 {
-"h": "蓝色",
-"p": "lánsè",
-"v": "màu xanh dương",
-"hv": "lam sắc"
+"h": "穿黑色",
+"p": "chuān hēisè",
+"v": "mặc màu đen",
+"hv": "xuyên hắc sắc"
 },
 {
-"h": "绿色",
-"p": "lǜsè",
-"v": "màu xanh lá",
-"hv": "lục sắc"
+"h": "新手机",
+"p": "xīn shǒujī",
+"v": "điện thoại mới",
+"hv": "tân thủ cơ"
 },
 {
-"h": "黄色",
-"p": "huángsè",
-"v": "màu vàng",
-"hv": "hoàng sắc"
+"h": "换一个颜色",
+"p": "huàn yí ge yánsè",
+"v": "đổi màu khác",
+"hv": "hoán nhất cá nhan sắc"
 },
 {
-"h": "穿",
-"p": "chuān",
-"v": "mặc (quần áo), đi (giày)",
-"hv": "xuyên"
-},
-{
-"h": "新",
-"p": "xīn",
-"v": "mới",
-"hv": "tân"
-},
-{
-"h": "旧",
-"p": "jiù",
-"v": "cũ",
-"hv": "cựu"
+"h": "有没有绿色的",
+"p": "yǒu méiyǒu lǜsè de",
+"v": "có cái màu xanh lá không",
+"hv": "hữu một hữu lục sắc đích"
 }
 ],
 "sentences": [
@@ -1501,6 +1485,16 @@
 "v": "Cô ấy mặc áo màu đỏ."
 },
 {
+"h": "有没有白色的？",
+"p": "Yǒu méiyǒu báisè de?",
+"v": "Có màu trắng không?"
+},
+{
+"h": "我想换一个颜色。",
+"p": "Wǒ xiǎng huàn yí ge yánsè.",
+"v": "Tôi muốn đổi màu khác."
+},
+{
 "h": "这是我的新手机。",
 "p": "Zhè shì wǒ de xīn shǒujī.",
 "v": "Đây là điện thoại mới của tôi."
@@ -1510,159 +1504,155 @@
 {
 "id": "cd-04",
 "title": "Động vật",
-"desc": "Con vật nuôi và con vật trong vườn thú",
+"desc": "Nuôi thú cưng, đi sở thú",
 "words": [
 {
-"h": "动物",
-"p": "dòngwù",
-"v": "động vật",
-"hv": "động vật"
+"h": "养狗",
+"p": "yǎng gǒu",
+"v": "nuôi chó",
+"hv": "dưỡng cẩu"
 },
 {
-"h": "鸟",
-"p": "niǎo",
-"v": "con chim",
-"hv": "điểu"
+"h": "一只猫",
+"p": "yì zhī māo",
+"v": "một con mèo",
+"hv": "nhất chỉ miêu"
 },
 {
-"h": "鱼",
-"p": "yú",
-"v": "con cá",
-"hv": "ngư"
+"h": "去动物园",
+"p": "qù dòngwùyuán",
+"v": "đi sở thú",
+"hv": "khứ động vật viên"
 },
 {
-"h": "马",
-"p": "mǎ",
-"v": "con ngựa",
-"hv": "mã"
+"h": "看熊猫",
+"p": "kàn xióngmāo",
+"v": "xem gấu trúc",
+"hv": "khán hùng miêu"
 },
 {
-"h": "牛",
-"p": "niú",
-"v": "con bò",
-"hv": "ngưu"
+"h": "喂鱼",
+"p": "wèi yú",
+"v": "cho cá ăn",
+"hv": "uy ngư"
 },
 {
-"h": "羊",
-"p": "yáng",
-"v": "con dê, con cừu",
-"hv": "dương"
+"h": "跑得很快",
+"p": "pǎo de hěn kuài",
+"v": "chạy rất nhanh",
+"hv": "bào đắc ngận khoái"
 },
 {
-"h": "猪",
-"p": "zhū",
-"v": "con lợn",
-"hv": "trư"
+"h": "很可爱",
+"p": "hěn kě'ài",
+"v": "rất đáng yêu",
+"hv": "ngận khả ái"
 },
 {
-"h": "鸡",
-"p": "jī",
-"v": "con gà",
-"hv": "kê"
-},
-{
-"h": "熊猫",
-"p": "xióngmāo",
-"v": "gấu trúc",
-"hv": "hùng miêu"
-},
-{
-"h": "老虎",
-"p": "lǎohǔ",
-"v": "con hổ",
-"hv": "lão hổ"
+"h": "怕老虎",
+"p": "pà lǎohǔ",
+"v": "sợ hổ",
+"hv": "phạ lão hổ"
 }
 ],
 "sentences": [
 {
-"h": "我很喜欢熊猫。",
-"p": "Wǒ hěn xǐhuan xióngmāo.",
-"v": "Tôi rất thích gấu trúc."
+"h": "你家养狗吗？",
+"p": "Nǐ jiā yǎng gǒu ma?",
+"v": "Nhà bạn có nuôi chó không?"
 },
 {
-"h": "河里有很多鱼。",
-"p": "Hé li yǒu hěn duō yú.",
-"v": "Dưới sông có rất nhiều cá."
+"h": "我家有一只猫。",
+"p": "Wǒ jiā yǒu yì zhī māo.",
+"v": "Nhà tôi có một con mèo."
 },
 {
-"h": "你家有狗吗？",
-"p": "Nǐ jiā yǒu gǒu ma?",
-"v": "Nhà bạn có chó không?"
+"h": "周末我们去动物园吧。",
+"p": "Zhōumò wǒmen qù dòngwùyuán ba.",
+"v": "Cuối tuần mình đi sở thú nhé."
+},
+{
+"h": "熊猫真可爱！",
+"p": "Xióngmāo zhēn kě'ài!",
+"v": "Gấu trúc thật đáng yêu!"
 },
 {
 "h": "马跑得很快。",
 "p": "Mǎ pǎo de hěn kuài.",
 "v": "Ngựa chạy rất nhanh."
+},
+{
+"h": "河里有很多鱼。",
+"p": "Hé li yǒu hěn duō yú.",
+"v": "Dưới sông có rất nhiều cá."
 }
 ]
 },
 {
 "id": "cd-05",
 "title": "Phương tiện đi lại",
-"desc": "Xe buýt, tàu điện, xe đạp, mua vé",
+"desc": "Đi xe buýt, tàu điện, mua vé, tắc đường",
 "words": [
 {
-"h": "公共汽车",
-"p": "gōnggòng qìchē",
-"v": "xe buýt",
-"hv": "công cộng khí xa"
+"h": "坐地铁",
+"p": "zuò dìtiě",
+"v": "đi tàu điện ngầm",
+"hv": "tọa địa thiết"
 },
 {
-"h": "地铁",
-"p": "dìtiě",
-"v": "tàu điện ngầm",
-"hv": "địa thiết"
+"h": "坐公共汽车",
+"p": "zuò gōnggòng qìchē",
+"v": "đi xe buýt",
+"hv": "tọa công cộng khí xa"
 },
 {
-"h": "火车",
-"p": "huǒchē",
-"v": "tàu hỏa",
-"hv": "hoả xa"
+"h": "骑自行车",
+"p": "qí zìxíngchē",
+"v": "đạp xe đạp",
+"hv": "kỵ tự hành xa"
 },
 {
-"h": "自行车",
-"p": "zìxíngchē",
-"v": "xe đạp",
-"hv": "tự hành xa"
+"h": "开车去",
+"p": "kāichē qù",
+"v": "lái xe đi",
+"hv": "khai xa khứ"
 },
 {
-"h": "开车",
-"p": "kāichē",
-"v": "lái xe",
-"hv": "khai xa"
+"h": "走路去",
+"p": "zǒulù qù",
+"v": "đi bộ đến",
+"hv": "tẩu lộ khứ"
 },
 {
-"h": "骑",
-"p": "qí",
-"v": "cưỡi, đạp (xe)",
-"hv": "kị"
+"h": "买票",
+"p": "mǎi piào",
+"v": "mua vé",
+"hv": "mãi phiếu"
 },
 {
-"h": "站",
-"p": "zhàn",
-"v": "trạm, bến, ga",
-"hv": "trạm"
+"h": "在哪里下车",
+"p": "zài nǎlǐ xià chē",
+"v": "xuống xe ở đâu",
+"hv": "tại na lý hạ xa"
 },
 {
-"h": "票",
-"p": "piào",
-"v": "vé",
-"hv": "phiếu"
-},
-{
-"h": "机场",
-"p": "jīchǎng",
-"v": "sân bay",
-"hv": "cơ trường"
-},
-{
-"h": "走路",
-"p": "zǒulù",
-"v": "đi bộ",
-"hv": "tẩu lộ"
+"h": "堵车",
+"p": "dǔchē",
+"v": "tắc đường",
+"hv": "đổ xa"
 }
 ],
 "sentences": [
+{
+"h": "你怎么去学校？",
+"p": "Nǐ zěnme qù xuéxiào?",
+"v": "Bạn đến trường bằng gì?"
+},
+{
+"h": "我骑自行车去。",
+"p": "Wǒ qí zìxíngchē qù.",
+"v": "Tôi đạp xe đi."
+},
 {
 "h": "我每天坐地铁上班。",
 "p": "Wǒ měitiān zuò dìtiě shàngbān.",
@@ -1674,39 +1664,33 @@
 "v": "Ga tàu hỏa ở đâu?"
 },
 {
-"h": "他骑自行车去学校。",
-"p": "Tā qí zìxíngchē qù xuéxiào.",
-"v": "Anh ấy đạp xe đạp đến trường."
-},
-{
 "h": "我想买两张票。",
 "p": "Wǒ xiǎng mǎi liǎng zhāng piào.",
 "v": "Tôi muốn mua hai vé."
+},
+{
+"h": "今天堵车，我会晚一点到。",
+"p": "Jīntiān dǔchē, wǒ huì wǎn yìdiǎn dào.",
+"v": "Hôm nay tắc đường, tôi sẽ đến muộn một chút."
 }
 ]
 },
 {
 "id": "cd-06",
 "title": "Thể thao",
-"desc": "Chạy bộ, bơi, bóng đá, thắng thua",
+"desc": "Rủ chơi thể thao, hỏi thắng thua",
 "words": [
 {
-"h": "运动",
-"p": "yùndòng",
-"v": "thể thao, vận động",
-"hv": "vận động"
+"h": "去跑步",
+"p": "qù pǎobù",
+"v": "đi chạy bộ",
+"hv": "khứ bào bộ"
 },
 {
-"h": "跑步",
-"p": "pǎobù",
-"v": "chạy bộ",
-"hv": "bào bộ"
-},
-{
-"h": "游泳",
-"p": "yóuyǒng",
-"v": "bơi",
-"hv": "du vịnh"
+"h": "去游泳",
+"p": "qù yóuyǒng",
+"v": "đi bơi",
+"hv": "khứ du vịnh"
 },
 {
 "h": "踢足球",
@@ -1721,34 +1705,28 @@
 "hv": "đả lam cầu"
 },
 {
-"h": "比赛",
-"p": "bǐsài",
-"v": "trận đấu, cuộc thi",
-"hv": "tỷ tái"
+"h": "看比赛",
+"p": "kàn bǐsài",
+"v": "xem trận đấu",
+"hv": "khán tỷ tái"
 },
 {
-"h": "赢",
-"p": "yíng",
-"v": "thắng",
-"hv": "doanh"
+"h": "赢了",
+"p": "yíng le",
+"v": "thắng rồi",
+"hv": "doanh liễu"
 },
 {
-"h": "输",
-"p": "shū",
-"v": "thua",
-"hv": "thâu"
+"h": "输了",
+"p": "shū le",
+"v": "thua rồi",
+"hv": "thâu liễu"
 },
 {
-"h": "累",
-"p": "lèi",
-"v": "mệt",
-"hv": "lụy"
-},
-{
-"h": "每天",
-"p": "měitiān",
-"v": "mỗi ngày",
-"hv": "mỗi thiên"
+"h": "每天锻炼",
+"p": "měitiān duànliàn",
+"v": "tập luyện mỗi ngày",
+"hv": "mỗi thiên đoán luyện"
 }
 ],
 "sentences": [
@@ -1763,9 +1741,19 @@
 "v": "Sáng nào tôi cũng chạy bộ."
 },
 {
-"h": "我们昨天赢了比赛。",
-"p": "Wǒmen zuótiān yíng le bǐsài.",
-"v": "Hôm qua chúng tôi thắng trận."
+"h": "我们一起去打篮球吧。",
+"p": "Wǒmen yìqǐ qù dǎ lánqiú ba.",
+"v": "Chúng mình cùng đi chơi bóng rổ nhé."
+},
+{
+"h": "昨天的比赛谁赢了？",
+"p": "Zuótiān de bǐsài shéi yíng le?",
+"v": "Trận hôm qua ai thắng?"
+},
+{
+"h": "我们队输了。",
+"p": "Wǒmen duì shū le.",
+"v": "Đội chúng tôi thua rồi."
 },
 {
 "h": "游泳以后我很累。",
@@ -1777,67 +1765,55 @@
 {
 "id": "cd-07",
 "title": "Nghề nghiệp",
-"desc": "Các nghề, đi làm, tan làm",
+"desc": "Hỏi nghề, đi làm, họp, làm thêm giờ",
 "words": [
 {
-"h": "工人",
-"p": "gōngrén",
-"v": "công nhân",
-"hv": "công nhân"
+"h": "做什么工作",
+"p": "zuò shénme gōngzuò",
+"v": "làm nghề gì",
+"hv": "tố thậm ma công tác"
 },
 {
-"h": "司机",
-"p": "sījī",
-"v": "tài xế",
-"hv": "ti cơ"
+"h": "在公司上班",
+"p": "zài gōngsī shàngbān",
+"v": "làm việc ở công ty",
+"hv": "tại công ti thượng ban"
 },
 {
-"h": "警察",
-"p": "jǐngchá",
-"v": "cảnh sát",
-"hv": "cảnh sát"
+"h": "当医生",
+"p": "dāng yīshēng",
+"v": "làm bác sĩ",
+"hv": "đang y sinh"
 },
 {
-"h": "护士",
-"p": "hùshi",
-"v": "y tá",
-"hv": "hộ sĩ"
+"h": "几点下班",
+"p": "jǐ diǎn xiàbān",
+"v": "mấy giờ tan làm",
+"hv": "kỷ điểm hạ ban"
 },
 {
-"h": "厨师",
-"p": "chúshī",
-"v": "đầu bếp",
-"hv": "trù sư"
+"h": "工作很忙",
+"p": "gōngzuò hěn máng",
+"v": "công việc rất bận",
+"hv": "công tác ngận mang"
 },
 {
-"h": "律师",
-"p": "lǜshī",
-"v": "luật sư",
-"hv": "luật sư"
+"h": "找工作",
+"p": "zhǎo gōngzuò",
+"v": "tìm việc",
+"hv": "trảo công tác"
 },
 {
-"h": "公司",
-"p": "gōngsī",
-"v": "công ty",
-"hv": "công ti"
+"h": "开会",
+"p": "kāihuì",
+"v": "họp",
+"hv": "khai hội"
 },
 {
-"h": "经理",
-"p": "jīnglǐ",
-"v": "giám đốc, quản lý",
-"hv": "kinh lý"
-},
-{
-"h": "上班",
-"p": "shàngbān",
-"v": "đi làm",
-"hv": "thượng ban"
-},
-{
-"h": "下班",
-"p": "xiàbān",
-"v": "tan làm",
-"hv": "hạ ban"
+"h": "加班",
+"p": "jiābān",
+"v": "làm thêm giờ",
+"hv": "gia ban"
 }
 ],
 "sentences": [
@@ -1847,9 +1823,9 @@
 "v": "Bạn làm nghề gì?"
 },
 {
-"h": "我哥哥是司机。",
-"p": "Wǒ gēge shì sījī.",
-"v": "Anh trai tôi là tài xế."
+"h": "我在一家公司上班。",
+"p": "Wǒ zài yì jiā gōngsī shàngbān.",
+"v": "Tôi làm ở một công ty."
 },
 {
 "h": "她在医院当护士。",
@@ -1860,19 +1836,35 @@
 "h": "你几点下班？",
 "p": "Nǐ jǐ diǎn xiàbān?",
 "v": "Mấy giờ bạn tan làm?"
+},
+{
+"h": "今天我要加班。",
+"p": "Jīntiān wǒ yào jiābān.",
+"v": "Hôm nay tôi phải làm thêm."
+},
+{
+"h": "经理在开会。",
+"p": "Jīnglǐ zài kāihuì.",
+"v": "Giám đốc đang họp."
 }
 ]
 },
 {
 "id": "cd-08",
 "title": "Sở thích",
-"desc": "Ca hát, du lịch, chụp ảnh, cuối tuần",
+"desc": "Lúc rảnh làm gì, rủ xem phim, đi du lịch",
 "words": [
 {
-"h": "爱好",
-"p": "àihào",
-"v": "sở thích",
-"hv": "ái hiếu"
+"h": "听音乐",
+"p": "tīng yīnyuè",
+"v": "nghe nhạc",
+"hv": "thính âm lạc"
+},
+{
+"h": "看电影",
+"p": "kàn diànyǐng",
+"v": "xem phim",
+"hv": "khán điện ảnh"
 },
 {
 "h": "唱歌",
@@ -1881,28 +1873,16 @@
 "hv": "xướng ca"
 },
 {
-"h": "跳舞",
-"p": "tiàowǔ",
-"v": "nhảy múa",
-"hv": "khiêu vũ"
+"h": "去旅游",
+"p": "qù lǚyóu",
+"v": "đi du lịch",
+"hv": "khứ lữ du"
 },
 {
-"h": "画画",
-"p": "huàhuà",
-"v": "vẽ tranh",
-"hv": "hoạ hoạ"
-},
-{
-"h": "音乐",
-"p": "yīnyuè",
-"v": "âm nhạc",
-"hv": "âm nhạc"
-},
-{
-"h": "旅游",
-"p": "lǚyóu",
-"v": "du lịch",
-"hv": "lữ du"
+"h": "玩游戏",
+"p": "wán yóuxì",
+"v": "chơi game",
+"hv": "ngoạn du hí"
 },
 {
 "h": "照相",
@@ -1911,22 +1891,16 @@
 "hv": "chiếu tướng"
 },
 {
-"h": "玩",
-"p": "wán",
-"v": "chơi",
-"hv": "ngoạn"
+"h": "有空的时候",
+"p": "yǒu kòng de shíhou",
+"v": "khi rảnh",
+"hv": "hữu không đích thời hậu"
 },
 {
-"h": "游戏",
-"p": "yóuxì",
-"v": "trò chơi",
-"hv": "du hí"
-},
-{
-"h": "周末",
-"p": "zhōumò",
-"v": "cuối tuần",
-"hv": "chu mạt"
+"h": "周末做什么",
+"p": "zhōumò zuò shénme",
+"v": "cuối tuần làm gì",
+"hv": "chu mạt tố thậm ma"
 }
 ],
 "sentences": [
@@ -1939,6 +1913,16 @@
 "h": "我喜欢听音乐。",
 "p": "Wǒ xǐhuan tīng yīnyuè.",
 "v": "Tôi thích nghe nhạc."
+},
+{
+"h": "你有空的时候做什么？",
+"p": "Nǐ yǒu kòng de shíhou zuò shénme?",
+"v": "Lúc rảnh bạn làm gì?"
+},
+{
+"h": "我们一起去看电影吧。",
+"p": "Wǒmen yìqǐ qù kàn diànyǐng ba.",
+"v": "Mình cùng đi xem phim nhé."
 },
 {
 "h": "周末我们去旅游吧。",
@@ -1955,74 +1939,62 @@
 {
 "id": "cd-09",
 "title": "Trong nhà",
-"desc": "Phòng, đồ đạc, dọn dẹp",
+"desc": "Mở cửa, dọn phòng, hỏi nhà vệ sinh",
 "words": [
 {
-"h": "房间",
-"p": "fángjiān",
-"v": "căn phòng",
-"hv": "phòng gian"
+"h": "打扫房间",
+"p": "dǎsǎo fángjiān",
+"v": "dọn phòng",
+"hv": "đả tảo phòng gian"
 },
 {
-"h": "厨房",
-"p": "chúfáng",
-"v": "nhà bếp",
-"hv": "trù phòng"
+"h": "开窗户",
+"p": "kāi chuānghu",
+"v": "mở cửa sổ",
+"hv": "khai song hộ"
 },
 {
-"h": "洗手间",
-"p": "xǐshǒujiān",
-"v": "nhà vệ sinh",
-"hv": "tẩy thủ gian"
+"h": "关门",
+"p": "guān mén",
+"v": "đóng cửa",
+"hv": "quan môn"
 },
 {
-"h": "门",
-"p": "mén",
-"v": "cửa ra vào",
-"hv": "môn"
+"h": "在厨房做饭",
+"p": "zài chúfáng zuòfàn",
+"v": "nấu ăn trong bếp",
+"hv": "tại trù phòng tố phạn"
 },
 {
-"h": "窗户",
-"p": "chuānghu",
-"v": "cửa sổ",
-"hv": "song hộ"
+"h": "放在冰箱里",
+"p": "fàng zài bīngxiāng li",
+"v": "để trong tủ lạnh",
+"hv": "phóng tại băng rương lý"
 },
 {
-"h": "床",
-"p": "chuáng",
-"v": "cái giường",
-"hv": "sàng"
+"h": "洗手间在哪里",
+"p": "xǐshǒujiān zài nǎlǐ",
+"v": "nhà vệ sinh ở đâu",
+"hv": "tẩy thủ gian tại na lý"
 },
 {
-"h": "沙发",
-"p": "shāfā",
-"v": "ghế sofa",
-"hv": "sa phát"
+"h": "很干净",
+"p": "hěn gānjìng",
+"v": "rất sạch",
+"hv": "ngận can tịnh"
 },
 {
-"h": "冰箱",
-"p": "bīngxiāng",
-"v": "tủ lạnh",
-"hv": "băng rương"
-},
-{
-"h": "干净",
-"p": "gānjìng",
-"v": "sạch sẽ",
-"hv": "can tịnh"
-},
-{
-"h": "打扫",
-"p": "dǎsǎo",
-"v": "quét dọn",
-"hv": "đả tảo"
+"h": "坐在沙发上",
+"p": "zuò zài shāfā shang",
+"v": "ngồi trên ghế sofa",
+"hv": "tọa tại sa phát thượng"
 }
 ],
 "sentences": [
 {
-"h": "我的房间不大。",
-"p": "Wǒ de fángjiān bú dà.",
-"v": "Phòng của tôi không to."
+"h": "请问，洗手间在哪里？",
+"p": "Qǐngwèn, xǐshǒujiān zài nǎlǐ?",
+"v": "Xin hỏi, nhà vệ sinh ở đâu?"
 },
 {
 "h": "请开一下窗户。",
@@ -2030,9 +2002,19 @@
 "v": "Làm ơn mở cửa sổ một chút."
 },
 {
-"h": "冰箱里有牛奶。",
-"p": "Bīngxiāng li yǒu niúnǎi.",
-"v": "Trong tủ lạnh có sữa."
+"h": "出门的时候请关门。",
+"p": "Chūmén de shíhou qǐng guān mén.",
+"v": "Khi ra ngoài nhớ đóng cửa."
+},
+{
+"h": "我的房间不大，但是很干净。",
+"p": "Wǒ de fángjiān bú dà, dànshì hěn gānjìng.",
+"v": "Phòng tôi không to nhưng rất sạch."
+},
+{
+"h": "牛奶放在冰箱里。",
+"p": "Niúnǎi fàng zài bīngxiāng li.",
+"v": "Sữa để trong tủ lạnh."
 },
 {
 "h": "周末我打扫房间。",
@@ -2044,67 +2026,55 @@
 {
 "id": "cd-10",
 "title": "Ở lớp học",
-"desc": "Lên lớp, câu hỏi, bài tập, thi cử",
+"desc": "Hỏi thầy cô, nhờ nói lại, làm bài, ôn thi",
 "words": [
 {
-"h": "教室",
-"p": "jiàoshì",
-"v": "phòng học",
-"hv": "giáo thất"
+"h": "上课了",
+"p": "shàngkè le",
+"v": "vào học rồi",
+"hv": "thượng khóa liễu"
 },
 {
-"h": "上课",
-"p": "shàngkè",
-"v": "vào học, lên lớp",
-"hv": "thượng khoá"
+"h": "下课了",
+"p": "xiàkè le",
+"v": "tan học rồi",
+"hv": "hạ khóa liễu"
 },
 {
-"h": "下课",
-"p": "xiàkè",
-"v": "tan học",
-"hv": "hạ khoá"
+"h": "有一个问题",
+"p": "yǒu yí ge wèntí",
+"v": "có một câu hỏi",
+"hv": "hữu nhất cá vấn đề"
 },
 {
-"h": "考试",
-"p": "kǎoshì",
-"v": "thi, kỳ thi",
-"hv": "khảo thí"
+"h": "回答问题",
+"p": "huídá wèntí",
+"v": "trả lời câu hỏi",
+"hv": "hồi đáp vấn đề"
 },
 {
-"h": "问题",
-"p": "wèntí",
-"v": "câu hỏi; vấn đề",
-"hv": "vấn đề"
+"h": "做作业",
+"p": "zuò zuòyè",
+"v": "làm bài tập",
+"hv": "tố tác nghiệp"
 },
 {
-"h": "回答",
-"p": "huídá",
-"v": "trả lời",
-"hv": "hồi đáp"
+"h": "听懂了",
+"p": "tīngdǒng le",
+"v": "nghe hiểu rồi",
+"hv": "thính đổng liễu"
 },
 {
-"h": "作业",
-"p": "zuòyè",
-"v": "bài tập",
-"hv": "tác nghiệp"
+"h": "再说一遍",
+"p": "zài shuō yí biàn",
+"v": "nói lại một lần nữa",
+"hv": "tái thuyết nhất biến"
 },
 {
-"h": "懂",
-"p": "dǒng",
-"v": "hiểu",
-"hv": "đổng"
-},
-{
-"h": "铅笔",
-"p": "qiānbǐ",
-"v": "bút chì",
-"hv": "duyên bút"
-},
-{
-"h": "黑板",
-"p": "hēibǎn",
-"v": "bảng đen",
-"hv": "hắc bản"
+"h": "准备考试",
+"p": "zhǔnbèi kǎoshì",
+"v": "ôn thi",
+"hv": "chuẩn bị khảo thí"
 }
 ],
 "sentences": [
@@ -2119,81 +2089,79 @@
 "v": "Thưa thầy, em có một câu hỏi."
 },
 {
-"h": "你懂了吗？",
-"p": "Nǐ dǒng le ma?",
-"v": "Bạn hiểu chưa?"
+"h": "你听懂了吗？",
+"p": "Nǐ tīngdǒng le ma?",
+"v": "Bạn nghe hiểu chưa?"
 },
 {
-"h": "明天有考试。",
-"p": "Míngtiān yǒu kǎoshì.",
-"v": "Ngày mai có bài thi."
+"h": "请再说一遍。",
+"p": "Qǐng zài shuō yí biàn.",
+"v": "Xin nói lại một lần nữa."
+},
+{
+"h": "我还没做作业。",
+"p": "Wǒ hái méi zuò zuòyè.",
+"v": "Tôi chưa làm bài tập."
+},
+{
+"h": "明天有考试，我要准备。",
+"p": "Míngtiān yǒu kǎoshì, wǒ yào zhǔnbèi.",
+"v": "Mai có bài thi, tôi phải ôn."
 }
 ]
 },
 {
 "id": "cd-11",
 "title": "Sức khỏe",
-"desc": "Ốm, cảm, sốt, uống thuốc, nghỉ ngơi",
+"desc": "Bị cảm, đi khám, uống thuốc, nghỉ ngơi",
 "words": [
 {
-"h": "生病",
-"p": "shēngbìng",
-"v": "bị ốm",
-"hv": "sinh bệnh"
-},
-{
-"h": "感冒",
-"p": "gǎnmào",
-"v": "cảm cúm",
-"hv": "cảm mạo"
+"h": "感冒了",
+"p": "gǎnmào le",
+"v": "bị cảm rồi",
+"hv": "cảm mạo liễu"
 },
 {
 "h": "发烧",
 "p": "fāshāo",
-"v": "sốt",
+"v": "bị sốt",
 "hv": "phát thiêu"
 },
 {
-"h": "咳嗽",
-"p": "késou",
-"v": "ho",
-"hv": "khái thấu"
+"h": "不舒服",
+"p": "bù shūfu",
+"v": "khó chịu, không khỏe",
+"hv": "bất thư phục"
 },
 {
-"h": "药",
-"p": "yào",
-"v": "thuốc",
-"hv": "dược"
+"h": "去医院",
+"p": "qù yīyuàn",
+"v": "đi bệnh viện",
+"hv": "khứ y viện"
 },
 {
-"h": "休息",
-"p": "xiūxi",
-"v": "nghỉ ngơi",
-"hv": "hưu tức"
+"h": "看医生",
+"p": "kàn yīshēng",
+"v": "đi khám bác sĩ",
+"hv": "khán y sinh"
 },
 {
-"h": "舒服",
-"p": "shūfu",
-"v": "dễ chịu, khỏe",
-"hv": "thư phục"
+"h": "吃药",
+"p": "chī yào",
+"v": "uống thuốc",
+"hv": "cật dược"
 },
 {
-"h": "检查",
-"p": "jiǎnchá",
-"v": "kiểm tra, khám",
-"hv": "kiểm tra"
+"h": "多休息",
+"p": "duō xiūxi",
+"v": "nghỉ ngơi nhiều",
+"hv": "đa hưu tức"
 },
 {
-"h": "健康",
-"p": "jiànkāng",
-"v": "khỏe mạnh",
-"hv": "kiện khang"
-},
-{
-"h": "注意",
-"p": "zhùyì",
-"v": "chú ý",
-"hv": "chú ý"
+"h": "多喝水",
+"p": "duō hē shuǐ",
+"v": "uống nhiều nước",
+"hv": "đa hát thủy"
 }
 ],
 "sentences": [
@@ -2208,89 +2176,82 @@
 "v": "Bạn khó chịu ở đâu?"
 },
 {
-"h": "医生说我要多休息。",
-"p": "Yīshēng shuō wǒ yào duō xiūxi.",
-"v": "Bác sĩ nói tôi cần nghỉ ngơi nhiều."
+"h": "你应该去看医生。",
+"p": "Nǐ yīnggāi qù kàn yīshēng.",
+"v": "Bạn nên đi khám bác sĩ."
 },
 {
 "h": "这个药一天吃三次。",
 "p": "Zhège yào yì tiān chī sān cì.",
 "v": "Thuốc này một ngày uống ba lần."
+},
+{
+"h": "医生说我要多休息。",
+"p": "Yīshēng shuō wǒ yào duō xiūxi.",
+"v": "Bác sĩ nói tôi cần nghỉ ngơi nhiều."
+},
+{
+"h": "多喝水，早一点睡觉。",
+"p": "Duō hē shuǐ, zǎo yìdiǎn shuìjiào.",
+"v": "Uống nhiều nước, ngủ sớm một chút."
 }
 ]
 },
 {
 "id": "cd-12",
 "title": "Quần áo",
-"desc": "Váy, quần, giày, thử đồ",
+"desc": "Thử đồ, hỏi cỡ, mặc cả",
 "words": [
 {
-"h": "裤子",
-"p": "kùzi",
-"v": "cái quần",
-"hv": "khố tử"
+"h": "试一下",
+"p": "shì yíxià",
+"v": "thử một chút",
+"hv": "thí nhất hạ"
 },
 {
-"h": "裙子",
-"p": "qúnzi",
-"v": "cái váy",
-"hv": "quần tử"
+"h": "太大了",
+"p": "tài dà le",
+"v": "to quá",
+"hv": "thái đại liễu"
 },
 {
-"h": "鞋",
-"p": "xié",
-"v": "giày",
-"hv": "hài"
+"h": "小一点的",
+"p": "xiǎo yìdiǎn de",
+"v": "cái nhỏ hơn một chút",
+"hv": "tiểu nhất điểm đích"
 },
 {
-"h": "帽子",
-"p": "màozi",
-"v": "cái mũ",
-"hv": "mạo tử"
+"h": "很合适",
+"p": "hěn héshì",
+"v": "rất vừa",
+"hv": "ngận hợp thích"
 },
 {
-"h": "衬衫",
-"p": "chènshān",
-"v": "áo sơ mi",
-"hv": "sấn sam"
+"h": "穿裙子",
+"p": "chuān qúnzi",
+"v": "mặc váy",
+"hv": "xuyên quần tử"
 },
 {
-"h": "大衣",
-"p": "dàyī",
-"v": "áo khoác dài",
-"hv": "đại y"
+"h": "戴帽子",
+"p": "dài màozi",
+"v": "đội mũ",
+"hv": "đội mạo tử"
 },
 {
-"h": "试",
-"p": "shì",
-"v": "thử",
-"hv": "thí"
+"h": "这双鞋",
+"p": "zhè shuāng xié",
+"v": "đôi giày này",
+"hv": "giá song hài"
 },
 {
-"h": "合适",
-"p": "héshì",
-"v": "vừa vặn, phù hợp",
-"hv": "hợp thích"
-},
-{
-"h": "长",
-"p": "cháng",
-"v": "dài",
-"hv": "trường"
-},
-{
-"h": "短",
-"p": "duǎn",
-"v": "ngắn",
-"hv": "đoản"
+"h": "打个折",
+"p": "dǎ ge zhé",
+"v": "giảm giá",
+"hv": "đả cá chiết"
 }
 ],
 "sentences": [
-{
-"h": "这条裙子很漂亮。",
-"p": "Zhè tiáo qúnzi hěn piàoliang.",
-"v": "Chiếc váy này rất đẹp."
-},
 {
 "h": "我可以试一下吗？",
 "p": "Wǒ kěyǐ shì yíxià ma?",
@@ -2302,6 +2263,21 @@
 "v": "Đôi giày này nhỏ quá."
 },
 {
+"h": "有没有大一点的？",
+"p": "Yǒu méiyǒu dà yìdiǎn de?",
+"v": "Có cái to hơn một chút không?"
+},
+{
+"h": "这条裙子很漂亮。",
+"p": "Zhè tiáo qúnzi hěn piàoliang.",
+"v": "Chiếc váy này rất đẹp."
+},
+{
+"h": "能打个折吗？",
+"p": "Néng dǎ ge zhé ma?",
+"v": "Giảm giá được không?"
+},
+{
 "h": "冬天要穿大衣。",
 "p": "Dōngtiān yào chuān dàyī.",
 "v": "Mùa đông phải mặc áo khoác."
@@ -2311,67 +2287,55 @@
 {
 "id": "cd-13",
 "title": "Bốn mùa",
-"desc": "Xuân hạ thu đông, gió, tuyết, trời nắng",
+"desc": "Nói về thời tiết, mùa yêu thích, dự báo",
 "words": [
 {
-"h": "春天",
-"p": "chūntiān",
-"v": "mùa xuân",
-"hv": "xuân thiên"
+"h": "下雪了",
+"p": "xià xuě le",
+"v": "tuyết rơi rồi",
+"hv": "hạ tuyết liễu"
 },
 {
-"h": "夏天",
-"p": "xiàtiān",
-"v": "mùa hè",
-"hv": "hạ thiên"
+"h": "刮风",
+"p": "guā fēng",
+"v": "gió thổi",
+"hv": "quát phong"
 },
 {
-"h": "秋天",
-"p": "qiūtiān",
-"v": "mùa thu",
-"hv": "thu thiên"
+"h": "晴天",
+"p": "qíngtiān",
+"v": "ngày nắng",
+"hv": "tình thiên"
 },
 {
-"h": "冬天",
-"p": "dōngtiān",
-"v": "mùa đông",
-"hv": "đông thiên"
+"h": "阴天",
+"p": "yīntiān",
+"v": "ngày âm u",
+"hv": "âm thiên"
 },
 {
-"h": "季节",
-"p": "jìjié",
-"v": "mùa",
-"hv": "quý tiết"
+"h": "很暖和",
+"p": "hěn nuǎnhuo",
+"v": "rất ấm áp",
+"hv": "ngận noãn hòa"
 },
 {
-"h": "雪",
-"p": "xuě",
-"v": "tuyết",
-"hv": "tuyết"
+"h": "越来越冷",
+"p": "yuè lái yuè lěng",
+"v": "càng ngày càng lạnh",
+"hv": "việt lai việt lãnh"
 },
 {
-"h": "风",
-"p": "fēng",
-"v": "gió",
-"hv": "phong"
+"h": "最喜欢的季节",
+"p": "zuì xǐhuan de jìjié",
+"v": "mùa thích nhất",
+"hv": "tối hỷ hoan đích quý tiết"
 },
 {
-"h": "晴",
-"p": "qíng",
-"v": "trời nắng, quang đãng",
-"hv": "tình"
-},
-{
-"h": "阴",
-"p": "yīn",
-"v": "trời âm u",
-"hv": "âm"
-},
-{
-"h": "暖和",
-"p": "nuǎnhuo",
-"v": "ấm áp",
-"hv": "noãn hoà"
+"h": "天气预报",
+"p": "tiānqì yùbào",
+"v": "dự báo thời tiết",
+"hv": "thiên khí dự báo"
 }
 ],
 "sentences": [
@@ -2386,39 +2350,55 @@
 "v": "Mùa xuân rất ấm áp."
 },
 {
+"h": "外面刮风了，多穿一点衣服。",
+"p": "Wàimiàn guā fēng le, duō chuān yìdiǎn yīfu.",
+"v": "Ngoài trời có gió, mặc thêm áo vào."
+},
+{
+"h": "天气越来越冷了。",
+"p": "Tiānqì yuè lái yuè lěng le.",
+"v": "Trời càng ngày càng lạnh."
+},
+{
+"h": "天气预报说明天下雨。",
+"p": "Tiānqì yùbào shuō míngtiān xià yǔ.",
+"v": "Dự báo nói mai trời mưa."
+},
+{
 "h": "北京冬天常常下雪。",
 "p": "Běijīng dōngtiān chángcháng xià xuě.",
 "v": "Mùa đông ở Bắc Kinh thường có tuyết."
-},
-{
-"h": "今天是晴天。",
-"p": "Jīntiān shì qíngtiān.",
-"v": "Hôm nay trời nắng."
 }
 ]
 },
 {
 "id": "cd-14",
 "title": "Điện thoại và mạng",
-"desc": "Số điện thoại, tin nhắn, ảnh, gọi video",
+"desc": "Xin số, kết bạn WeChat, nhắn tin, sạc pin",
 "words": [
 {
-"h": "手机",
-"p": "shǒujī",
-"v": "điện thoại di động",
-"hv": "thủ cơ"
+"h": "打电话",
+"p": "dǎ diànhuà",
+"v": "gọi điện thoại",
+"hv": "đả điện thoại"
 },
 {
-"h": "号码",
-"p": "hàomǎ",
-"v": "con số, số (điện thoại)",
-"hv": "hiệu mã"
+"h": "发短信",
+"p": "fā duǎnxìn",
+"v": "gửi tin nhắn",
+"hv": "phát đoản tín"
 },
 {
-"h": "短信",
-"p": "duǎnxìn",
-"v": "tin nhắn",
-"hv": "đoản tín"
+"h": "手机号码",
+"p": "shǒujī hàomǎ",
+"v": "số điện thoại",
+"hv": "thủ cơ hiệu mã"
+},
+{
+"h": "加微信",
+"p": "jiā Wēixìn",
+"v": "kết bạn WeChat",
+"hv": "gia vi tín"
 },
 {
 "h": "上网",
@@ -2427,40 +2407,22 @@
 "hv": "thượng võng"
 },
 {
-"h": "发",
-"p": "fā",
-"v": "gửi",
-"hv": "phát"
-},
-{
-"h": "照片",
-"p": "zhàopiàn",
-"v": "bức ảnh",
-"hv": "chiếu phiến"
-},
-{
-"h": "密码",
-"p": "mìmǎ",
-"v": "mật khẩu",
-"hv": "mật mã"
+"h": "没电了",
+"p": "méi diàn le",
+"v": "hết pin rồi",
+"hv": "một điện liễu"
 },
 {
 "h": "充电",
 "p": "chōngdiàn",
-"v": "sạc điện",
+"v": "sạc pin",
 "hv": "sung điện"
 },
 {
-"h": "视频",
-"p": "shìpín",
-"v": "video",
-"hv": "thị tần"
-},
-{
-"h": "电",
-"p": "diàn",
-"v": "điện",
-"hv": "điện"
+"h": "发照片",
+"p": "fā zhàopiàn",
+"v": "gửi ảnh",
+"hv": "phát chiếu phiến"
 }
 ],
 "sentences": [
@@ -2470,9 +2432,9 @@
 "v": "Số điện thoại của bạn là bao nhiêu?"
 },
 {
-"h": "我给你发短信。",
-"p": "Wǒ gěi nǐ fā duǎnxìn.",
-"v": "Tôi nhắn tin cho bạn."
+"h": "我们加个微信吧。",
+"p": "Wǒmen jiā ge Wēixìn ba.",
+"v": "Mình kết bạn WeChat nhé."
 },
 {
 "h": "我的手机没电了。",
@@ -2480,76 +2442,74 @@
 "v": "Điện thoại của tôi hết pin rồi."
 },
 {
-"h": "我们视频吧。",
-"p": "Wǒmen shìpín ba.",
-"v": "Chúng ta gọi video nhé."
+"h": "这里可以充电吗？",
+"p": "Zhèlǐ kěyǐ chōngdiàn ma?",
+"v": "Ở đây sạc pin được không?"
+},
+{
+"h": "到了给我发短信。",
+"p": "Dào le gěi wǒ fā duǎnxìn.",
+"v": "Đến nơi thì nhắn tin cho tôi."
+},
+{
+"h": "晚上我给你打电话。",
+"p": "Wǎnshang wǒ gěi nǐ dǎ diànhuà.",
+"v": "Tối tôi gọi điện cho bạn."
 }
 ]
 },
 {
 "id": "cd-15",
 "title": "Cảm xúc",
-"desc": "Vui, buồn, giận, lo lắng",
+"desc": "Vui, lo, giận, an ủi người khác",
 "words": [
 {
-"h": "开心",
-"p": "kāixīn",
-"v": "vui vẻ",
-"hv": "khai tâm"
+"h": "很开心",
+"p": "hěn kāixīn",
+"v": "rất vui",
+"hv": "ngận khai tâm"
 },
 {
-"h": "难过",
-"p": "nánguò",
-"v": "buồn",
-"hv": "nan quá"
+"h": "别担心",
+"p": "bié dānxīn",
+"v": "đừng lo",
+"hv": "biệt đảm tâm"
 },
 {
-"h": "生气",
-"p": "shēngqì",
-"v": "tức giận",
-"hv": "sinh khí"
+"h": "别生气",
+"p": "bié shēngqì",
+"v": "đừng giận",
+"hv": "biệt sinh khí"
 },
 {
-"h": "害怕",
-"p": "hàipà",
-"v": "sợ",
-"hv": "hại phạ"
+"h": "有一点紧张",
+"p": "yǒu yìdiǎn jǐnzhāng",
+"v": "hơi hồi hộp",
+"hv": "hữu nhất điểm khẩn trương"
 },
 {
-"h": "担心",
-"p": "dānxīn",
-"v": "lo lắng",
-"hv": "đảm tâm"
+"h": "放心吧",
+"p": "fàngxīn ba",
+"v": "yên tâm đi",
+"hv": "phóng tâm ba"
 },
 {
-"h": "着急",
-"p": "zháojí",
-"v": "sốt ruột",
-"hv": "trước cấp"
+"h": "太好了",
+"p": "tài hǎo le",
+"v": "tuyệt quá",
+"hv": "thái hảo liễu"
 },
 {
-"h": "紧张",
-"p": "jǐnzhāng",
-"v": "căng thẳng, hồi hộp",
-"hv": "khẩn trương"
+"h": "没事",
+"p": "méi shì",
+"v": "không sao",
+"hv": "một sự"
 },
 {
-"h": "放心",
-"p": "fàngxīn",
-"v": "yên tâm",
-"hv": "phóng tâm"
-},
-{
-"h": "笑",
-"p": "xiào",
-"v": "cười",
-"hv": "tiếu"
-},
-{
-"h": "哭",
-"p": "kū",
-"v": "khóc",
-"hv": "khóc"
+"h": "真倒霉",
+"p": "zhēn dǎoméi",
+"v": "xui thật",
+"hv": "chân đảo mốc"
 }
 ],
 "sentences": [
@@ -2572,73 +2532,71 @@
 "h": "考试前我有一点紧张。",
 "p": "Kǎoshì qián wǒ yǒu yìdiǎn jǐnzhāng.",
 "v": "Trước kỳ thi tôi hơi hồi hộp."
+},
+{
+"h": "放心吧，我会帮你。",
+"p": "Fàngxīn ba, wǒ huì bāng nǐ.",
+"v": "Yên tâm đi, tôi sẽ giúp bạn."
+},
+{
+"h": "太好了！我们赢了！",
+"p": "Tài hǎo le! Wǒmen yíng le!",
+"v": "Tuyệt quá! Chúng ta thắng rồi!"
 }
 ]
 },
 {
 "id": "cd-16",
 "title": "Quanh thành phố",
-"desc": "Siêu thị, ngân hàng, công viên, chỉ vị trí",
+"desc": "Hỏi chỗ, chỉ đường, đi ngân hàng",
 "words": [
 {
-"h": "超市",
-"p": "chāoshì",
-"v": "siêu thị",
-"hv": "siêu thị"
+"h": "在附近",
+"p": "zài fùjìn",
+"v": "ở gần đây",
+"hv": "tại phụ cận"
 },
 {
-"h": "银行",
-"p": "yínháng",
-"v": "ngân hàng",
-"hv": "ngân hàng"
+"h": "在旁边",
+"p": "zài pángbiān",
+"v": "ở bên cạnh",
+"hv": "tại bàng biên"
 },
 {
-"h": "公园",
-"p": "gōngyuán",
-"v": "công viên",
-"hv": "công viên"
+"h": "在对面",
+"p": "zài duìmiàn",
+"v": "ở đối diện",
+"hv": "tại đối diện"
 },
 {
-"h": "图书馆",
-"p": "túshūguǎn",
-"v": "thư viện",
-"hv": "đồ thư quán"
+"h": "去超市",
+"p": "qù chāoshì",
+"v": "đi siêu thị",
+"hv": "khứ siêu thị"
 },
 {
-"h": "邮局",
-"p": "yóujú",
-"v": "bưu điện",
-"hv": "bưu cục"
+"h": "去银行取钱",
+"p": "qù yínháng qǔ qián",
+"v": "đến ngân hàng rút tiền",
+"hv": "khứ ngân hành thủ tiền"
 },
 {
-"h": "咖啡馆",
-"p": "kāfēiguǎn",
-"v": "quán cà phê",
-"hv": "ca phê quán"
+"h": "往前走",
+"p": "wǎng qián zǒu",
+"v": "đi thẳng về phía trước",
+"hv": "vãng tiền tẩu"
 },
 {
-"h": "附近",
-"p": "fùjìn",
-"v": "gần đây, lân cận",
-"hv": "phụ cận"
+"h": "往左拐",
+"p": "wǎng zuǒ guǎi",
+"v": "rẽ trái",
+"hv": "vãng tả quải"
 },
 {
-"h": "旁边",
-"p": "pángbiān",
-"v": "bên cạnh",
-"hv": "bàng biên"
-},
-{
-"h": "对面",
-"p": "duìmiàn",
-"v": "đối diện",
-"hv": "đối diện"
-},
-{
-"h": "就",
-"p": "jiù",
-"v": "thì, ngay (nhấn mạnh)",
-"hv": "tựu"
+"h": "离这里远吗",
+"p": "lí zhèlǐ yuǎn ma",
+"v": "cách đây xa không",
+"hv": "ly giá lý viễn ma"
 }
 ],
 "sentences": [
@@ -2653,21 +2611,31 @@
 "v": "Ngân hàng ở bên cạnh công viên."
 },
 {
-"h": "我去图书馆看书。",
-"p": "Wǒ qù túshūguǎn kàn shū.",
-"v": "Tôi đến thư viện đọc sách."
+"h": "一直往前走，然后往左拐。",
+"p": "Yìzhí wǎng qián zǒu, ránhòu wǎng zuǒ guǎi.",
+"v": "Cứ đi thẳng rồi rẽ trái."
 },
 {
-"h": "邮局就在对面。",
-"p": "Yóujú jiù zài duìmiàn.",
-"v": "Bưu điện ở ngay đối diện."
+"h": "邮局离这里远吗？",
+"p": "Yóujú lí zhèlǐ yuǎn ma?",
+"v": "Bưu điện cách đây xa không?"
+},
+{
+"h": "不远，走路五分钟。",
+"p": "Bù yuǎn, zǒulù wǔ fēnzhōng.",
+"v": "Không xa, đi bộ năm phút."
+},
+{
+"h": "我去银行取钱。",
+"p": "Wǒ qù yínháng qǔ qián.",
+"v": "Tôi đến ngân hàng rút tiền."
 }
 ]
 },
 {
 "id": "cd-17",
 "title": "Nấu ăn và mùi vị",
-"desc": "Mì, sủi cảo, cay mặn, đói no",
+"desc": "Đói no, nấu món, khen chê món ăn",
 "words": [
 {
 "h": "做饭",
@@ -2676,65 +2644,58 @@
 "hv": "tố phạn"
 },
 {
-"h": "面条",
-"p": "miàntiáo",
-"v": "mì sợi",
-"hv": "miến điều"
+"h": "包饺子",
+"p": "bāo jiǎozi",
+"v": "gói sủi cảo",
+"hv": "bao cảo tử"
 },
 {
-"h": "饺子",
-"p": "jiǎozi",
-"v": "sủi cảo",
-"hv": "cảo tử"
+"h": "煮面条",
+"p": "zhǔ miàntiáo",
+"v": "nấu mì",
+"hv": "chử diện điều"
 },
 {
-"h": "鸡蛋",
-"p": "jīdàn",
-"v": "trứng gà",
-"hv": "kê đản"
+"h": "炒鸡蛋",
+"p": "chǎo jīdàn",
+"v": "trứng xào",
+"hv": "sao kê đản"
 },
 {
-"h": "肉",
-"p": "ròu",
-"v": "thịt",
-"hv": "nhục"
+"h": "太辣了",
+"p": "tài là le",
+"v": "cay quá",
+"hv": "thái lạt liễu"
 },
 {
-"h": "辣",
-"p": "là",
-"v": "cay",
-"hv": "lạt"
+"h": "有一点咸",
+"p": "yǒu yìdiǎn xián",
+"v": "hơi mặn",
+"hv": "hữu nhất điểm hàm"
 },
 {
-"h": "咸",
-"p": "xián",
-"v": "mặn",
-"hv": "hàm"
+"h": "饿了",
+"p": "è le",
+"v": "đói rồi",
+"hv": "ngạ liễu"
 },
 {
-"h": "好吃",
-"p": "hǎochī",
-"v": "ngon",
-"hv": "hảo cật"
-},
-{
-"h": "饿",
-"p": "è",
-"v": "đói",
-"hv": "ngạ"
-},
-{
-"h": "饱",
-"p": "bǎo",
-"v": "no",
-"hv": "bão"
+"h": "吃饱了",
+"p": "chī bǎo le",
+"v": "ăn no rồi",
+"hv": "ngật bão liễu"
 }
 ],
 "sentences": [
 {
-"h": "我饿了。",
-"p": "Wǒ è le.",
-"v": "Tôi đói rồi."
+"h": "我饿了，我们吃饭吧。",
+"p": "Wǒ è le, wǒmen chī fàn ba.",
+"v": "Tôi đói rồi, mình ăn cơm thôi."
+},
+{
+"h": "晚饭你想吃什么？",
+"p": "Wǎnfàn nǐ xiǎng chī shénme?",
+"v": "Bữa tối bạn muốn ăn gì?"
 },
 {
 "h": "妈妈做的饺子很好吃。",
@@ -2747,64 +2708,51 @@
 "v": "Món này cay quá."
 },
 {
-"h": "我吃饱了。",
-"p": "Wǒ chī bǎo le.",
-"v": "Tôi ăn no rồi."
+"h": "我会做炒鸡蛋。",
+"p": "Wǒ huì zuò chǎo jīdàn.",
+"v": "Tôi biết làm trứng xào."
+},
+{
+"h": "我吃饱了，谢谢。",
+"p": "Wǒ chī bǎo le, xièxie.",
+"v": "Tôi no rồi, cảm ơn."
 }
 ]
 },
 {
 "id": "cd-18",
 "title": "Ngày lễ",
-"desc": "Tết, sinh nhật, quà, lời chúc",
+"desc": "Lời chúc Tết, sinh nhật, tặng quà",
 "words": [
 {
-"h": "节日",
-"p": "jiérì",
-"v": "ngày lễ",
-"hv": "tiết nhật"
+"h": "生日快乐",
+"p": "shēngrì kuàilè",
+"v": "chúc mừng sinh nhật",
+"hv": "sinh nhật khoái lạc"
 },
 {
-"h": "春节",
-"p": "Chūnjié",
-"v": "Tết Nguyên đán",
-"hv": "xuân tiết"
+"h": "新年快乐",
+"p": "xīnnián kuàilè",
+"v": "chúc mừng năm mới",
+"hv": "tân niên khoái lạc"
 },
 {
-"h": "生日",
-"p": "shēngrì",
-"v": "sinh nhật",
-"hv": "sinh nhật"
+"h": "送礼物",
+"p": "sòng lǐwù",
+"v": "tặng quà",
+"hv": "tống lễ vật"
 },
 {
-"h": "礼物",
-"p": "lǐwù",
-"v": "món quà",
-"hv": "lễ vật"
+"h": "过春节",
+"p": "guò Chūnjié",
+"v": "ăn Tết",
+"hv": "quá xuân tiết"
 },
 {
-"h": "快乐",
-"p": "kuàilè",
-"v": "vui vẻ",
-"hv": "khoái lạc"
-},
-{
-"h": "蛋糕",
-"p": "dàngāo",
-"v": "bánh ngọt, bánh kem",
-"hv": "đản cao"
-},
-{
-"h": "红包",
-"p": "hóngbāo",
-"v": "bao lì xì",
-"hv": "hồng bao"
-},
-{
-"h": "祝",
-"p": "zhù",
-"v": "chúc",
-"hv": "chúc"
+"h": "给红包",
+"p": "gěi hóngbāo",
+"v": "lì xì",
+"hv": "cấp hồng bao"
 },
 {
 "h": "放假",
@@ -2813,10 +2761,16 @@
 "hv": "phóng giá"
 },
 {
-"h": "新年",
-"p": "xīnnián",
-"v": "năm mới",
-"hv": "tân niên"
+"h": "万事如意",
+"p": "wànshì rúyì",
+"v": "vạn sự như ý",
+"hv": "vạn sự như ý"
+},
+{
+"h": "身体健康",
+"p": "shēntǐ jiànkāng",
+"v": "sức khỏe dồi dào",
+"hv": "thân thể kiện khang"
 }
 ],
 "sentences": [
@@ -2826,9 +2780,19 @@
 "v": "Chúc mừng sinh nhật!"
 },
 {
-"h": "祝你新年快乐！",
-"p": "Zhù nǐ xīnnián kuàilè!",
-"v": "Chúc bạn năm mới vui vẻ!"
+"h": "祝你新年快乐，万事如意！",
+"p": "Zhù nǐ xīnnián kuàilè, wànshì rúyì!",
+"v": "Chúc bạn năm mới vui vẻ, vạn sự như ý!"
+},
+{
+"h": "祝你身体健康！",
+"p": "Zhù nǐ shēntǐ jiànkāng!",
+"v": "Chúc bạn sức khỏe dồi dào!"
+},
+{
+"h": "你回家过春节吗？",
+"p": "Nǐ huí jiā guò Chūnjié ma?",
+"v": "Bạn có về quê ăn Tết không?"
 },
 {
 "h": "春节我们放假七天。",
@@ -2845,74 +2809,62 @@
 {
 "id": "cd-19",
 "title": "Ngoại hình và tính cách",
-"desc": "Cao thấp, béo gầy, thông minh, đáng yêu",
+"desc": "Tả dáng người, khen tính cách",
 "words": [
 {
-"h": "高",
-"p": "gāo",
-"v": "cao",
-"hv": "cao"
+"h": "个子很高",
+"p": "gèzi hěn gāo",
+"v": "dáng người cao",
+"hv": "cá tử ngận cao"
 },
 {
-"h": "矮",
-"p": "ǎi",
-"v": "thấp",
-"hv": "ải"
+"h": "长得很漂亮",
+"p": "zhǎng de hěn piàoliang",
+"v": "trông rất xinh",
+"hv": "trường đắc ngận phiêu lượng"
 },
 {
-"h": "胖",
-"p": "pàng",
-"v": "béo",
-"hv": "bàn"
+"h": "又高又瘦",
+"p": "yòu gāo yòu shòu",
+"v": "vừa cao vừa gầy",
+"hv": "hựu cao hựu sấu"
 },
 {
-"h": "瘦",
-"p": "shòu",
-"v": "gầy",
-"hv": "sấu"
+"h": "很聪明",
+"p": "hěn cōngming",
+"v": "rất thông minh",
+"hv": "ngận thông minh"
 },
 {
-"h": "年轻",
-"p": "niánqīng",
-"v": "trẻ",
-"hv": "niên khinh"
+"h": "很热情",
+"p": "hěn rèqíng",
+"v": "rất nhiệt tình",
+"hv": "ngận nhiệt tình"
 },
 {
-"h": "聪明",
-"p": "cōngming",
-"v": "thông minh",
-"hv": "thông minh"
+"h": "工作很认真",
+"p": "gōngzuò hěn rènzhēn",
+"v": "làm việc rất chăm chỉ",
+"hv": "công tác ngận nhận chân"
 },
 {
-"h": "认真",
-"p": "rènzhēn",
-"v": "chăm chỉ, nghiêm túc",
-"hv": "nhận chân"
+"h": "长得像妈妈",
+"p": "zhǎng de xiàng māma",
+"v": "trông giống mẹ",
+"hv": "trường đắc tượng má má"
 },
 {
-"h": "热情",
-"p": "rèqíng",
-"v": "nhiệt tình",
-"hv": "nhiệt tình"
-},
-{
-"h": "可爱",
-"p": "kě'ài",
-"v": "đáng yêu",
-"hv": "khả ái"
-},
-{
-"h": "像",
-"p": "xiàng",
-"v": "giống",
-"hv": "tượng"
+"h": "看起来很年轻",
+"p": "kàn qilai hěn niánqīng",
+"v": "trông rất trẻ",
+"hv": "khán khởi lai ngận niên khinh"
 }
 ],
 "sentences": [
 {
-"h": "我弟弟很高。",
-"p": "Wǒ dìdi hěn gāo.",
-"v": "Em trai tôi rất cao."
+"h": "我弟弟个子很高。",
+"p": "Wǒ dìdi gèzi hěn gāo.",
+"v": "Em trai tôi dáng cao."
 },
 {
 "h": "她又聪明又可爱。",
@@ -2928,73 +2880,71 @@
 "h": "你长得像你妈妈。",
 "p": "Nǐ zhǎng de xiàng nǐ māma.",
 "v": "Bạn trông giống mẹ bạn."
+},
+{
+"h": "你看起来很年轻。",
+"p": "Nǐ kàn qilai hěn niánqīng.",
+"v": "Trông bạn rất trẻ."
+},
+{
+"h": "这里的人都很热情。",
+"p": "Zhèlǐ de rén dōu hěn rèqíng.",
+"v": "Người ở đây đều rất nhiệt tình."
 }
 ]
 },
 {
 "id": "cd-20",
 "title": "Đi du lịch",
-"desc": "Hộ chiếu, hành lý, khách sạn, phong cảnh",
+"desc": "Đặt phòng, mang hộ chiếu, nhờ chụp ảnh",
 "words": [
 {
-"h": "护照",
-"p": "hùzhào",
-"v": "hộ chiếu",
-"hv": "hộ chiếu"
+"h": "订酒店",
+"p": "dìng jiǔdiàn",
+"v": "đặt khách sạn",
+"hv": "đính tửu điếm"
 },
 {
-"h": "行李",
-"p": "xíngli",
-"v": "hành lý",
-"hv": "hành lý"
+"h": "带护照",
+"p": "dài hùzhào",
+"v": "mang hộ chiếu",
+"hv": "đới hộ chiếu"
 },
 {
-"h": "地图",
-"p": "dìtú",
-"v": "bản đồ",
-"hv": "địa đồ"
+"h": "拿行李",
+"p": "ná xíngli",
+"v": "lấy hành lý",
+"hv": "nã hành lý"
 },
 {
-"h": "风景",
-"p": "fēngjǐng",
-"v": "phong cảnh",
-"hv": "phong cảnh"
+"h": "去海边",
+"p": "qù hǎibiān",
+"v": "đi biển",
+"hv": "khứ hải biên"
 },
 {
-"h": "导游",
-"p": "dǎoyóu",
-"v": "hướng dẫn viên du lịch",
-"hv": "đạo du"
+"h": "去爬山",
+"p": "qù páshān",
+"v": "đi leo núi",
+"hv": "khứ bà sơn"
 },
 {
-"h": "酒店",
-"p": "jiǔdiàn",
-"v": "khách sạn",
-"hv": "tửu điếm"
+"h": "拍照片",
+"p": "pāi zhàopiàn",
+"v": "chụp ảnh",
+"hv": "phách chiếu phiến"
 },
 {
-"h": "预订",
-"p": "yùdìng",
-"v": "đặt trước",
-"hv": "dự đính"
+"h": "风景很美",
+"p": "fēngjǐng hěn měi",
+"v": "phong cảnh rất đẹp",
+"hv": "phong cảnh ngận mỹ"
 },
 {
-"h": "出发",
-"p": "chūfā",
-"v": "xuất phát",
-"hv": "xuất phát"
-},
-{
-"h": "海边",
-"p": "hǎibiān",
-"v": "bờ biển",
-"hv": "hải biên"
-},
-{
-"h": "爬山",
-"p": "páshān",
-"v": "leo núi",
-"hv": "bà sơn"
+"h": "玩得很开心",
+"p": "wán de hěn kāixīn",
+"v": "chơi rất vui",
+"hv": "ngoạn đắc ngận khai tâm"
 }
 ],
 "sentences": [
@@ -3004,19 +2954,29 @@
 "v": "Sáng mai chúng tôi xuất phát."
 },
 {
+"h": "别忘了带护照。",
+"p": "Bié wàng le dài hùzhào.",
+"v": "Đừng quên mang hộ chiếu."
+},
+{
+"h": "我订了一个房间。",
+"p": "Wǒ dìng le yí ge fángjiān.",
+"v": "Tôi đã đặt một phòng."
+},
+{
 "h": "这里的风景很美。",
 "p": "Zhèlǐ de fēngjǐng hěn měi.",
 "v": "Phong cảnh ở đây rất đẹp."
 },
 {
-"h": "我预订了一个房间。",
-"p": "Wǒ yùdìng le yí ge fángjiān.",
-"v": "Tôi đã đặt trước một phòng."
+"h": "可以帮我们拍张照片吗？",
+"p": "Kěyǐ bāng wǒmen pāi zhāng zhàopiàn ma?",
+"v": "Chụp giúp chúng tôi một tấm ảnh được không?"
 },
 {
-"h": "请给我看一下你的护照。",
-"p": "Qǐng gěi wǒ kàn yíxià nǐ de hùzhào.",
-"v": "Cho tôi xem hộ chiếu của bạn."
+"h": "这次旅游我们玩得很开心。",
+"p": "Zhè cì lǚyóu wǒmen wán de hěn kāixīn.",
+"v": "Chuyến du lịch này chúng tôi chơi rất vui."
 }
 ]
 }
