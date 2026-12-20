@@ -36,6 +36,10 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 `lib/backup.js` thêm mục "💾 Sao lưu tiến độ" ở cuối trang chính của cả hai phần. "Tải file sao lưu" tạo một file JSON (`hoc-tieng-sao-luu-NGÀY.json`) chứa `hanngu.v1`, `eng.v1` và `hanngu.my`; trên điện thoại app mở bảng chia sẻ để lưu vào Tệp, Drive hay gửi qua Zalo. "Khôi phục từ file" hỏi lại trước khi thay, giữ tiến độ cũ ở `backup.undo` để bấm "Quay lại bản trước khi khôi phục". Ngày sao lưu gần nhất lưu ở `backup.v1`.
 
+## Góp ý của người học
+
+`lib/feedback.js` thêm mục "💬 Góp ý cho app" trên trang chính và nút "🐞 Báo lỗi hoặc góp ý cho bài này" cuối mỗi bài, ở cả hai phần. Người học chọn loại (Góp ý, Báo lỗi, Muốn có bài mới), viết nội dung, có thể để lại email. Ý kiến gửi qua [Web3Forms](https://web3forms.com) về email chủ app, cùng khóa với `lib/visit.js`, kèm phần và bài đang học, loại máy, trình duyệt. Mất mạng thì giữ ở `feedback.queue` và tự gửi khi có mạng. Gói miễn phí của Web3Forms có 250 lượt gửi mỗi tháng, dùng chung với thống kê lượt mở.
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
