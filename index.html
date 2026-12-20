@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c8231b">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Học tiếng">
 <title>Học tiếng Trung HSK</title>
 <meta name="claude:search" content="Ứng dụng học tiếng Trung theo lộ trình HSK, giao diện tiếng Việt. Người học nghe phát âm, tập viết chữ Hán theo thứ tự nét trên ô điền tự cách, luyện nói có chấm thanh điệu và ôn từ vựng bằng thẻ ghi nhớ lặp lại ngắt quãng. Trông như một cuốn vở tập viết ô vuông đỏ, giống các app như Duolingo hay HelloChinese.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -622,5 +629,6 @@ fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();checkUnlock(
 </script>
 <script src="lib/fun.js" defer></script>
 <script src="lib/visit.js" defer></script>
+<script src="lib/pwa.js" defer></script>
 </body>
 </html>

@@ -23,6 +23,15 @@ Bài từ ảnh dùng:
 
 Tạo lại dữ liệu: `tools/build-dict.py` (từ điển), `tools/build-strokes.py` (nét chữ của các bài trong `lessons.json`).
 
+## Cài như app và học offline
+
+App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw.js` (lưu tệp để học khi mất mạng) và `lib/pwa.js` (đăng ký service worker, nút "📲 Cài app" trên thanh đầu trang, hướng dẫn cài trên iPhone/iPad và trong Zalo/Facebook, báo khi mất mạng).
+
+- Trang, bài học và thư viện nhỏ được lưu sẵn ngay lần mở đầu. Khi có mạng, app luôn tải bản mới nhất (mạng chậm quá 3 giây thì dùng bản đã lưu), nên đăng bản mới không cần đổi gì trong `sw.js`.
+- Từ điển và bộ đọc chữ (bài từ ảnh) chỉ lưu khi dùng lần đầu.
+- Thêm tệp mới mà muốn có sẵn khi offline: thêm vào danh sách `CORE` trong `sw.js`. Chỉ đổi `CACHE` khi sửa cách lưu trong `sw.js`.
+- Tạo lại icon: `python3 tools/build-icons.py icons` (cần Pillow).
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
