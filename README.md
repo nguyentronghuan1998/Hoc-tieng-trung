@@ -32,6 +32,10 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 - Thêm tệp mới mà muốn có sẵn khi offline: thêm vào danh sách `CORE` trong `sw.js`. Chỉ đổi `CACHE` khi sửa cách lưu trong `sw.js`.
 - Tạo lại icon: `python3 tools/build-icons.py icons` (cần Pillow).
 
+## Sao lưu và khôi phục tiến độ
+
+`lib/backup.js` thêm mục "💾 Sao lưu tiến độ" ở cuối trang chính của cả hai phần. "Tải file sao lưu" tạo một file JSON (`hoc-tieng-sao-luu-NGÀY.json`) chứa `hanngu.v1`, `eng.v1` và `hanngu.my`; trên điện thoại app mở bảng chia sẻ để lưu vào Tệp, Drive hay gửi qua Zalo. "Khôi phục từ file" hỏi lại trước khi thay, giữ tiến độ cũ ở `backup.undo` để bấm "Quay lại bản trước khi khôi phục". Ngày sao lưu gần nhất lưu ở `backup.v1`.
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
