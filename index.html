@@ -139,6 +139,7 @@ footer a{color:inherit}
 <footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Dữ liệu nét chữ: <a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> (Make Me a Hanzi, Arphic PL). Từ điển cho bài từ ảnh: <a href="https://github.com/ph0ngp/CVDICT">CVDICT</a> (CC BY-SA 4.0), Hán Việt: <a href="https://github.com/ph0ngp/hanviet-pinyin-words">hanviet-pinyin-words</a>, nhận chữ: <a href="https://github.com/naptha/tesseract.js">Tesseract.js</a>.</footer>
 <script src="lib/hanzi-writer.min.js"></script>
 <script src="lib/pinyin-pro.min.js" defer></script>
+<script src="lib/goal.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), app=$('#app');
@@ -155,7 +156,7 @@ let S={srs:{},les:{},days:{last:'',streak:0}};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const save=()=>{store();if(D)checkUnlock()};
-const studied=()=>{const t=today();if(S.days.last===t)return;S.days.streak=(S.days.last===addDays(-1))?S.days.streak+1:1;S.days.last=t;save()};
+const studied=()=>{const ev=Goal.onStudy(S.days,today());save();Goal.announce(ev)};
 const LS=id=>S.les[id]||(S.les[id]={listen:0,write:[],speak:[]});
 
 /* ---------- pinyin và thanh điệu ---------- */
@@ -217,7 +218,7 @@ const topicSection=(card)=>{const T=D.topics||[];if(!T.length)return'';const op=
 
 function renderStats(){
   const due=D?dueList().length:0;
-  $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+(S.days.last>=addDays(-1)?S.days.streak:0)+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
+  $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+Goal.streak(S.days,today())+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
 }
 
 /* ---------- trang chủ ---------- */
@@ -236,6 +237,7 @@ function home(){
     <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với Bài 1, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
   </div>
+  ${Goal.card(S.days,today())}
   <h2>Bài của tôi</h2><p class="sub">Chụp trang sách hoặc danh sách từ, app sẽ đọc chữ Hán và tạo bài học mới (lưu trên máy này).</p>
   <div class="grid"><button class="card les newbtn" id="goMk">＋ Tạo bài từ ảnh</button>${D.mine.map(l=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${esc(l.date||'')}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,4).map(w=>w.h).join(' '))}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>
   <h2>Lộ trình học</h2>
@@ -245,6 +247,7 @@ function home(){
   ${topicSection((l,i)=>{const st=status(l),nw=!l.words.some(w=>S.srs[w.h]);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${nw?'✨ Mới · ':''}Chủ đề ${i+1}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,2).map(w=>w.h).join(' · '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`})}`;
   const sq=$('#todaySq');
   if(window.HanziWriter){const w=mkWriter(sq,ch,{showOutline:true});w.animateCharacter();$('#replay').onclick=()=>w.animateCharacter()}else{sq.innerHTML='<div class="zh" style="font-size:180px;text-align:center;line-height:320px">'+esc(ch)+'</div>'}
+  Goal.bind(app,S.days,()=>{save();home()});
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{level=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
   $('#goRev').onclick=()=>{location.hash='on-tap'};

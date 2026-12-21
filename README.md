@@ -40,6 +40,10 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 `lib/feedback.js` thêm mục "💬 Góp ý cho app" trên trang chính và nút "🐞 Báo lỗi hoặc góp ý cho bài này" cuối mỗi bài, ở cả hai phần. Người học chọn loại (Góp ý, Báo lỗi, Muốn có bài mới), viết nội dung, có thể để lại email. Ý kiến gửi qua [Web3Forms](https://web3forms.com) về email chủ app, cùng khóa với `lib/visit.js`, kèm phần và bài đang học, loại máy, trình duyệt. Mất mạng thì giữ ở `feedback.queue` và tự gửi khi có mạng. Gói miễn phí của Web3Forms có 250 lượt gửi mỗi tháng, dùng chung với thống kê lượt mở.
 
+## Đóng băng chuỗi và mục tiêu ngày
+
+`lib/goal.js` dùng chung cho hai phần, nạp trước mã của trang. Trang chính có thẻ "🎯 Mục tiêu hôm nay" (vòng tiến độ, chọn 5, 10, 20 hoặc 40 lượt học mỗi ngày) và số lượt đóng băng chuỗi. Mỗi lần app gọi `studied()` là một lượt học. Nghỉ học mà còn lượt đóng băng thì chuỗi được giữ (mỗi ngày nghỉ dùng một lượt); cứ đủ 7 ngày liên tiếp được thêm một lượt, giữ tối đa 2, ai cũng có sẵn 1 lượt. Số liệu nằm trong `S.days` của mỗi phần: `freeze`, `goal`, `done`, `doneDay`.
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.

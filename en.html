@@ -168,6 +168,7 @@ body{background:var(--bg)}
 </div></header>
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
 <footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Phát âm dùng giọng đọc tiếng Anh có sẵn trong máy, phiên âm theo giọng Mỹ.</footer>
+<script src="lib/goal.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), app=$('#app');
@@ -191,7 +192,7 @@ let S={srs:{},les:{},days:{last:'',streak:0}};
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
 const store=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const save=()=>{store();if(D)checkUnlock()};
-const studied=()=>{const t=today();if(S.days.last===t)return;S.days.streak=(S.days.last===addDays(-1))?S.days.streak+1:1;S.days.last=t;save()};
+const studied=()=>{const ev=Goal.onStudy(S.days,today());save();Goal.announce(ev)};
 const LS=id=>{const s=S.les[id]||(S.les[id]={listen:0,write:[],speak:[]});s.best=s.best||{};s.order=s.order||[];return s};
 
 /* ---------- giọng đọc tiếng Anh của máy ---------- */
@@ -236,7 +237,7 @@ const topicSection=(card)=>{const T=D.topics||[];if(!T.length)return'';const op=
 
 function renderStats(){
   const due=D?dueList().length:0;
-  $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+(S.days.last>=addDays(-1)?S.days.streak:0)+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
+  $('#stats').innerHTML='<span><b>'+known()+'</b>từ đã nhớ</span><span><b>'+Goal.streak(S.days,today())+'</b>ngày liên tiếp</span><span><b>'+due+'</b>thẻ cần ôn</span>';
 }
 
 /* ---------- trang chủ ---------- */
@@ -254,11 +255,13 @@ function home(){
     <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với chủ đề Chào hỏi, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Chào hỏi</button>'}</div></section>
   </div>
+  ${Goal.card(S.days,today())}
   <h2>Học theo chủ đề giao tiếp</h2>
   <div class="levels">${D.levels.map(x=>`<button data-lv="${esc(x.id)}" class="${x.id===lv.id?'on':''}">${esc(x.name)}</button>`).join('')}</div>
   <p class="sub">${esc(lv.desc)}</p>
   <div class="grid">${lv.lessons.map(l=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="tt">${esc(l.title)}</span><span class="zhs en">${esc(l.words.slice(0,4).map(w=>w.w).join(' · '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${DOTS.map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>
   ${topicSection((l,i)=>{const st=status(l),nw=!l.words.some(w=>S.srs[w.w]);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${nw?'✨ Mới · ':''}Chủ đề mới ${i+1}</span><span class="tt">${esc(l.title)}</span><span class="zhs en">${esc(l.words.slice(0,2).map(w=>w.w).join(' · '))}</span><span class="sub" style="margin:0;font-size:14px">${esc(l.desc)}</span><span class="dots">${DOTS.map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`})}`;
+  Goal.bind(app,S.days,()=>{save();home()});
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{group=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
   $('#goRev').onclick=()=>{location.hash='on-tap'};
