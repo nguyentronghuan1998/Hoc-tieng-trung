@@ -3,8 +3,8 @@
 Web app học tiếng Trung theo lộ trình HSK, giao diện tiếng Việt.
 
 - **Từ vựng**: pinyin tô màu theo thanh điệu, âm Hán Việt, nghe phát âm
-- **Nghe**: nghe và chọn đúng chữ / nghĩa
-- **Viết**: tập viết theo thứ tự nét (Hanzi Writer)
+- **Nghe**: nghe và chọn đúng chữ / nghĩa, nghe và gõ lại (pinyin không dấu, có số thanh, hoặc chữ Hán đều được)
+- **Viết**: tập viết theo thứ tự nét (Hanzi Writer), xếp từ thành câu (chia câu theo pinyin; câu nào không chia được thì xếp từng chữ)
 - **Nói**: ghi âm bằng micro, chấm thanh điệu theo đường cao độ giọng
 - **Thẻ ghi nhớ**: ôn tập lặp lại ngắt quãng
 - **Tạo bài từ ảnh**: chụp trang sách, app đọc chữ Hán ngay trên máy (Tesseract.js), tra pinyin, nghĩa tiếng Việt, Hán Việt rồi lưu thành bài mới (localStorage key `hanngu.my`)
