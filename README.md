@@ -34,7 +34,7 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 ## Sao lưu và khôi phục tiến độ
 
-`lib/backup.js` thêm mục "💾 Sao lưu tiến độ" ở cuối trang chính của cả hai phần. "Tải file sao lưu" tạo một file JSON (`hoc-tieng-sao-luu-NGÀY.json`) chứa `hanngu.v1`, `eng.v1` và `hanngu.my`; trên điện thoại app mở bảng chia sẻ để lưu vào Tệp, Drive hay gửi qua Zalo. "Khôi phục từ file" hỏi lại trước khi thay, giữ tiến độ cũ ở `backup.undo` để bấm "Quay lại bản trước khi khôi phục". Ngày sao lưu gần nhất lưu ở `backup.v1`.
+`lib/backup.js` thêm mục "💾 Sao lưu tiến độ" ở cuối trang chính của cả hai phần. "Tải file sao lưu" tạo một file JSON (`hoc-tieng-sao-luu-NGÀY.json`) chứa `hanngu.v1`, `eng.v1`, `hanngu.my` và `days.v1`; trên điện thoại app mở bảng chia sẻ để lưu vào Tệp, Drive hay gửi qua Zalo. "Khôi phục từ file" hỏi lại trước khi thay, giữ tiến độ cũ ở `backup.undo` để bấm "Quay lại bản trước khi khôi phục". Ngày sao lưu gần nhất lưu ở `backup.v1`.
 
 ## Góp ý của người học
 
@@ -42,7 +42,7 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 ## Đóng băng chuỗi và mục tiêu ngày
 
-`lib/goal.js` dùng chung cho hai phần, nạp trước mã của trang. Trang chính có thẻ "🎯 Mục tiêu hôm nay" (vòng tiến độ, chọn 5, 10, 20 hoặc 40 lượt học mỗi ngày) và số lượt đóng băng chuỗi. Mỗi lần app gọi `studied()` là một lượt học. Nghỉ học mà còn lượt đóng băng thì chuỗi được giữ (mỗi ngày nghỉ dùng một lượt); cứ đủ 7 ngày liên tiếp được thêm một lượt, giữ tối đa 2, ai cũng có sẵn 1 lượt. Số liệu nằm trong `S.days` của mỗi phần: `freeze`, `goal`, `done`, `doneDay`.
+`lib/goal.js` dùng chung cho hai phần, nạp trước mã của trang. Trang chính có thẻ "🎯 Mục tiêu hôm nay" (vòng tiến độ, chọn 5, 10, 20 hoặc 40 lượt học mỗi ngày) và số lượt đóng băng chuỗi. Mỗi lần app gọi `studied()` là một lượt học. Nghỉ học mà còn lượt đóng băng thì chuỗi được giữ (mỗi ngày nghỉ dùng một lượt); cứ đủ 7 ngày liên tiếp được thêm một lượt, giữ tối đa 2, ai cũng có sẵn 1 lượt. Chuỗi ngày, lượt đóng băng và mục tiêu là chung cho cả hai phần (học tiếng nào cũng giữ chuỗi), lưu ở `days.v1`; lần đầu mở, chuỗi cũ riêng của từng phần (`S.days`) được gộp vào, và `S.days` vẫn được chép theo để bản sao lưu cũ đọc được. Thẻ mục tiêu cũng hiện số thẻ cần ôn của phần còn lại, bấm để chuyển sang.
 
 ## Học tiếng Anh (`en.html`)
 
