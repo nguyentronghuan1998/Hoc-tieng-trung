@@ -44,6 +44,10 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 `lib/goal.js` dùng chung cho hai phần, nạp trước mã của trang. Trang chính có thẻ "🎯 Mục tiêu hôm nay" (vòng tiến độ, chọn 5, 10, 20 hoặc 40 lượt học mỗi ngày) và số lượt đóng băng chuỗi. Mỗi lần app gọi `studied()` là một lượt học. Nghỉ học mà còn lượt đóng băng thì chuỗi được giữ (mỗi ngày nghỉ dùng một lượt); cứ đủ 7 ngày liên tiếp được thêm một lượt, giữ tối đa 2, ai cũng có sẵn 1 lượt. Chuỗi ngày, lượt đóng băng và mục tiêu là chung cho cả hai phần (học tiếng nào cũng giữ chuỗi), lưu ở `days.v1`; lần đầu mở, chuỗi cũ riêng của từng phần (`S.days`) được gộp vào, và `S.days` vẫn được chép theo để bản sao lưu cũ đọc được. Thẻ mục tiêu cũng hiện số thẻ cần ôn của phần còn lại, bấm để chuyển sang.
 
+## Học song song Trung và Anh
+
+`lib/parallel.js` thêm mục "🔀 Học song song Trung và Anh" ở trang chính của cả hai phần. Màn riêng liệt kê 20 cặp chủ đề cùng nội dung (danh sách `PAIRS` theo tên chủ đề; cặp chỉ mở khi đã mở khóa ở cả hai phần), bảng 3 cột Việt, Trung, Anh (từ cùng nghĩa tiếng Việt đứng chung một hàng, xếp đầu bảng) và câu đố chọn từ tiếng Anh cho chữ Hán và ngược lại, dùng mọi cặp từ cùng nghĩa trong hai kho (hiện khoảng 80 cặp). Làm xong một câu đố tính một lượt học. Thêm chủ đề mới mà muốn ghép cặp thì thêm tên vào `PAIRS`.
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
