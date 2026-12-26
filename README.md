@@ -48,6 +48,10 @@ App là một PWA: `manifest.webmanifest` (tên, icon trong `icons/`, màu), `sw
 
 `lib/parallel.js` thêm mục "🔀 Học song song Trung và Anh" ở trang chính của cả hai phần. Màn riêng liệt kê 20 cặp chủ đề cùng nội dung (danh sách `PAIRS` theo tên chủ đề; cặp chỉ mở khi đã mở khóa ở cả hai phần), bảng 3 cột Việt, Trung, Anh (từ cùng nghĩa tiếng Việt đứng chung một hàng, xếp đầu bảng) và câu đố chọn từ tiếng Anh cho chữ Hán và ngược lại, dùng mọi cặp từ cùng nghĩa trong hai kho (hiện khoảng 80 cặp). Làm xong một câu đố tính một lượt học. Thêm chủ đề mới mà muốn ghép cặp thì thêm tên vào `PAIRS`.
 
+## Luyện cặp thanh điệu
+
+`lib/tones.js` (chỉ phần Trung) thêm mục "🎵 Luyện cặp thanh điệu" ở trang chính. Câu đố 10 câu: nghe một từ hai âm tiết (giọng đọc của máy) và chọn cặp thanh, ví dụ thanh 2 + thanh 4; đáp án nhiễu ưu tiên cặp chỉ khác một thanh. Có bảng 20 cặp thanh (4 thanh × 4 thanh và thanh nhẹ), mỗi ô một từ mẫu lấy từ bài học, bấm để nghe, kèm hình đường thanh. Từ lấy tự động từ `data/lessons.json` (từ đúng 2 chữ Hán, 2 âm tiết; hiện 85 từ phủ đủ 20 cặp). Cặp hay nhầm được hỏi nhiều hơn, lưu ở `tones.v1` (có trong file sao lưu). Xong một câu đố tính một lượt học.
+
 ## Học tiếng Anh (`en.html`)
 
 Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên thanh đầu trang. Học theo chủ đề (không chia cấp), 14 chủ đề, 168 từ.
