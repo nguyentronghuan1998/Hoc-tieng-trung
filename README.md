@@ -59,7 +59,7 @@ Phần tiếng Anh giao tiếp, mở từ nút "Aa Học tiếng Anh" trên than
 - **Từ vựng**: từ, phiên âm IPA (giọng Mỹ), nghĩa tiếng Việt, câu mẫu, nghe phát âm
 - **Nghe**: nghe chọn từ / nghĩa, nghe câu, nghe và gõ lại
 - **Viết**: gõ từ tiếng Anh theo nghĩa tiếng Việt (có gợi ý từng chữ cái), xếp từ thành câu
-- **Nói**: máy nghe bằng SpeechRecognition (en-US) và chấm điểm 0-100 theo từng từ; đạt từ 80. Trình duyệt không hỗ trợ thì ghi âm, nghe lại và tự đánh giá
+- **Nói**: máy nghe bằng SpeechRecognition (en-US) và chấm điểm 0-100 theo từng từ; đạt từ 80. Trình duyệt không hỗ trợ thì ghi âm, nghe lại và tự đánh giá. Chưa đạt thì `lib/entips.js` liệt kê các từ máy chưa nghe ra kèm phiên âm IPA của từ, nút nghe riêng từ đó và mẹo sửa theo lỗi người Việt hay gặp (âm cuối, th, sh/ch, r, l cuối, s/z cuối, cụm phụ âm, /æ/, trọng âm); mẹo dựa vào cách viết và phiên âm vì trình duyệt chỉ trả về chữ
 - **Thẻ ghi nhớ** và **Ôn tập** như phần tiếng Trung
 
 Bài học ở `data/english.json`, tạo bằng `tools/build-english.py`. Tiến độ lưu riêng trong localStorage key `eng.v1`.

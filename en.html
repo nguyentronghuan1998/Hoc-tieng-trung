@@ -169,6 +169,7 @@ body{background:var(--bg)}
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
 <footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Phát âm dùng giọng đọc tiếng Anh có sẵn trong máy, phiên âm theo giọng Mỹ.</footer>
 <script src="lib/goal.js"></script>
+<script src="lib/entips.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), app=$('#app');
@@ -423,7 +424,7 @@ function speak(l,p){
       $('#best').textContent='Điểm cao nhất: '+Math.max(pct,prev)+'/100'+(pct>prev&&prev?' (kỷ lục mới!)':'');
       const T=it.e.split(/\s+/);const words=toksN(it.e).length===T.length?T.map((w,k)=>`<span class="${g.marks[k]===1?'ok-t':g.marks[k]?'mid-t':'bad-t'}">${esc(w)}</span>`).join(' '):esc(it.e);
       $('#res').innerHTML=`<div class="verdict ${good?'good':'bad'}"><div class="score">${pct}<small>/100</small></div><div>${pct===100?'Chuẩn!':good?'Rất tốt! Đạt.':pct>=50?'Gần được rồi, thử lại nhé.':'Chưa rõ, nghe mẫu rồi thử lại.'}<br><small>Máy nghe được: “${esc(g.heard||'')}”</small></div></div>
-        <p class="en" style="font-size:22px;margin:8px 0">${words}</p><p class="note" style="margin-top:0">Từ màu xanh: máy nghe rõ. Màu cam: gần đúng. Màu đỏ: máy chưa nghe ra, hãy nghe chậm và đọc lại từ đó.</p>`;
+        <p class="en" style="font-size:22px;margin:8px 0">${words}</p><p class="note" style="margin-top:0">Từ màu xanh: máy nghe rõ. Màu cam: gần đúng. Màu đỏ: máy chưa nghe ra, hãy nghe chậm và đọc lại từ đó.</p>${!good&&window.EnTips&&toksN(it.e).length===T.length?EnTips.box(it,g.marks,ALL):''}`;
       $('#fb').innerHTML=good?'<span class="ok-t">Đạt! Bạn có thể chuyển sang mục tiếp theo.</span>':''};
   };
   draw();
