@@ -157,6 +157,7 @@ body{background:var(--bg)}
 .opts button.wrong,.verdict.bad{background:#c8231b;border-color:#c8231b}
 @media(max-width:480px){.sw{order:3}.slots i{width:20px;height:30px;font-size:19px}}
 @media(prefers-reduced-motion:reduce){.tin input.wrong{animation:none}}
+.rt{display:flex;flex-direction:column;align-items:center;line-height:1.2}.rt small{font-size:12px;opacity:.75;font-weight:400}.qbar i{transition:width .25s linear}
 </style>
 <link rel="stylesheet" href="lib/fun.css">
 </head>
@@ -169,6 +170,7 @@ body{background:var(--bg)}
 <main id="app"><p class="empty">Đang tải bài học…</p></main>
 <footer>Tiến độ được lưu ngay trên trình duyệt của máy này. Để biết app được mở trên những loại máy nào, app gửi thông tin thiết bị ẩn danh (loại máy, hệ điều hành, trình duyệt, múi giờ), tối đa 1 lần/ngày, không kèm tên hay tiến độ học. Phát âm dùng giọng đọc tiếng Anh có sẵn trong máy, phiên âm theo giọng Mỹ.</footer>
 <script src="lib/goal.js"></script>
+<script src="lib/fsrs.js"></script>
 <script src="lib/entips.js"></script>
 <script>
 {
@@ -214,7 +216,7 @@ let D=null,ALL=[],ALL_SENT=[];
 
 /* ---------- thẻ ghi nhớ (lặp lại ngắt quãng) ---------- */
 const GAPS=[1,2,4,7,15,30,60];
-const rate=(h,g)=>{const c=S.srs[h]||{b:0};if(g===0){c.b=0;c.d=today()}else if(g===1){c.d=addDays(1)}else{c.d=addDays(GAPS[Math.min(c.b,GAPS.length-1)]);c.b++}S.srs[h]=c;studied();save()};
+const rate=(h,g)=>{S.srs[h]=FSRS.next(S.srs[h],g,today());studied();save()}; // lịch ôn theo FSRS (lib/fsrs.js)
 const dueList=()=>ALL.filter(w=>S.srs[w.w]&&S.srs[w.w].d<=today());
 const known=()=>ALL.filter(w=>S.srs[w.w]&&S.srs[w.w].b>=2).length;
 
@@ -254,7 +256,7 @@ function home(){
      <div class="row" style="justify-content:flex-start"><button class="spk" data-say="${esc(cw.w)}" aria-label="Nghe">${SPK}</button>${ex?`<button data-say="${esc(ex.e)}">▶ Nghe câu</button>`:''}</div></section>
    <section class="card review"><div class="n">${due}</div><b>thẻ từ vựng cần ôn hôm nay</b>
     <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với chủ đề Chào hỏi, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
-    <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'':'<button id="goL1">Học Chào hỏi</button>'}</div></section>
+    <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'<button id="goQuick">⚡ Ôn nhanh 3 phút</button> ':''}${started?'':'<button id="goL1">Học Chào hỏi</button>'}</div></section>
   </div>
   ${Goal.card(S.days,today())}
   <h2>Học theo chủ đề giao tiếp</h2>
@@ -265,7 +267,7 @@ function home(){
   Goal.bind(app,S.days,()=>{save();home()});
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{group=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
-  $('#goRev').onclick=()=>{location.hash='on-tap'};
+  $('#goRev').onclick=()=>{location.hash='on-tap'};if($('#goQuick'))$('#goQuick').onclick=()=>{location.hash='on-nhanh'};
   if($('#goL1'))$('#goL1').onclick=()=>{tab='vocab';location.hash='bai-'+D.levels[0].lessons[0].id};
 }
 
@@ -435,23 +437,36 @@ function cards(list,p,kind){
   const q=list.slice();let cur=null;
   const next=()=>{
     renderStats();
+    if(QEND&&Date.now()>QEND&&p.dataset.q!=null){QEND=0;clearInterval(QT);const n=+p.dataset.q;p.innerHTML=`<div class="empty card"><h2 style="margin-top:0">⚡ Hết 3 phút!</h2><p>Bạn đã ôn ${n} thẻ. Mỗi ngày vài phút như vậy là đủ để nhớ lâu.</p><button class="pri" id="home">Về trang chính</button></div>`;$('#home').onclick=()=>{location.hash=''};return}
     if(!q.length){p.innerHTML=`<div class="empty card"><h2 style="margin-top:0">Xong rồi!</h2><p>${kind==='rev'?'Bạn đã ôn hết thẻ của hôm nay. Hẹn gặp lại ngày mai.':'Bạn đã xem hết thẻ của chủ đề này. Các thẻ sẽ tự quay lại trong mục Ôn tập đúng lúc cần nhớ.'}</p><button class="pri" id="home">Về trang chính</button></div>`;$('#home').onclick=()=>{location.hash=''};return}
     cur=q[0];
     p.innerHTML=`<p class="sub" style="text-align:center">Còn ${q.length} thẻ · chạm vào thẻ để lật</p>
      <div class="card flash" id="fc" tabindex="0" role="button" aria-label="Lật thẻ"><div class="en fw">${esc(cur.w)}</div><div class="back"><div class="ipa" style="font-size:20px">${esc(cur.ipa)}</div><div style="font-size:21px">${esc(cur.v)}</div></div></div>
      <div class="row"><button class="spk" data-say="${esc(cur.w)}" aria-label="Nghe">${SPK}</button></div>
-     <div class="row" id="rate" style="visibility:hidden"><button data-g="0">Quên</button><button data-g="1">Khó</button><button class="pri" data-g="2">Nhớ</button></div>`;
+     <div class="row" id="rate" style="visibility:hidden">${[["0","Quên",""],["1","Khó",""],["2","Nhớ","pri"]].map(([g,t,c])=>`<button data-g="${g}" class="rt ${c}">${t}<small>${FSRS.label(S.srs[cur.w],+g,today())}</small></button>`).join("")}</div>`;
     const fc=$('#fc'),flip=()=>{fc.classList.add('open');$('#rate').style.visibility='visible';say(cur.w)};
     fc.onclick=flip;fc.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
-    p.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const g=+b.dataset.g;rate(cur.w,g);q.shift();if(g===0)q.splice(Math.min(3,q.length),0,cur);next()});
+    p.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const g=+b.dataset.g;if(p.dataset.q!=null)p.dataset.q=+p.dataset.q+1;rate(cur.w,g);q.shift();if(g===0)q.splice(Math.min(3,q.length),0,cur);next()});
   };
   next();
 }
 const flash=(l,p)=>cards(shuffle(l.words),p,'les');
 function review(){app.innerHTML='<button class="ghost" id="back">← Trang chính</button><h1>Ôn tập hôm nay</h1><p class="sub">Những từ đến lúc cần nhắc lại.</p><div id="pane"></div>';$('#back').onclick=()=>{location.hash=''};cards(shuffle(dueList()),$('#pane'),'rev')}
+/* ôn nhanh 3 phút: thẻ đến hạn trước, rồi các thẻ dễ quên nhất (theo FSRS) */
+let QEND=0,QT=0;
+function quick(){
+  const t=today(),due=shuffle(dueList()),rest=ALL.filter(w=>S.srs[w.w]&&!due.includes(w)).sort((a,b)=>FSRS.recall(S.srs[a.w],t)-FSRS.recall(S.srs[b.w],t));
+  const list=due.concat(rest);
+  app.innerHTML='<button class="ghost" id="back">← Trang chính</button><h1>⚡ Ôn nhanh 3 phút</h1><p class="sub">Thẻ đến hạn trước, sau đó là các thẻ bạn dễ quên nhất.</p><div class="bar qbar"><i id="qt" style="width:100%"></i></div><p class="sub" id="ql" style="text-align:center;margin:6px 0 0">3:00</p><div id="pane"></div>';
+  $('#back').onclick=()=>{QEND=0;clearInterval(QT);location.hash=''};
+  if(!list.length){$('#pane').innerHTML='<div class="empty card"><p>Bạn chưa có thẻ nào để ôn. Hãy học phần Thẻ nhớ của một bài trước nhé.</p></div>';return}
+  clearInterval(QT);QEND=Date.now()+180000;const pane=$('#pane');pane.dataset.q=0;
+  QT=setInterval(()=>{const left=Math.max(0,QEND-Date.now()),el=$('#qt'),lb=$('#ql');if(!el||!QEND){clearInterval(QT);return}el.style.width=(left/1800)+'%';lb.textContent=Math.floor(left/60000)+':'+String(Math.floor(left/1000)%60).padStart(2,'0');if(!left)lb.textContent='Hết giờ, chấm nốt thẻ này nhé'},250);
+  cards(list,pane,'rev');
+}
 
 /* ---------- điều hướng ---------- */
-function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h==='on-tap')review();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
+function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h!=='on-nhanh'){QEND=0;clearInterval(QT)}if(h==='on-tap')review();else if(h==='on-nhanh')quick();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 addEventListener('hashchange',route);
 fetch('data/english.json').then(r=>r.json()).then(d=>{D=d;
