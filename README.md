@@ -7,6 +7,7 @@ Web app học tiếng Trung theo lộ trình HSK, giao diện tiếng Việt.
 - **Viết**: tập viết theo thứ tự nét (Hanzi Writer), xếp từ thành câu (chia câu theo pinyin; câu nào không chia được thì xếp từng chữ)
 - **Nói**: ghi âm bằng micro, chấm thanh điệu theo đường cao độ giọng
 - **Thẻ ghi nhớ**: ôn tập lặp lại ngắt quãng theo thuật toán FSRS (`lib/fsrs.js`, bản 4.5 với tham số mặc định, dùng chung cho hai phần): mỗi thẻ có độ ổn định `s`, độ khó `df`, ngày ôn trước `lr`, vẫn giữ `d` (ngày đến hạn) và `b` (số lần nhớ liền nhau). Thẻ cũ theo khoảng cố định 1, 2, 4, 7, 15, 30, 60 ngày được chuyển sang ở lần chấm kế tiếp. Nút chấm hiện thẻ sẽ quay lại sau bao lâu, khoảng ôn tối đa 1 năm. Trang chính có "⚡ Ôn nhanh 3 phút" (`#on-nhanh`): thẻ đến hạn trước, rồi thẻ dễ quên nhất
+- **Sổ từ của tôi** (`#so-tu`, cả hai phần): nút ☆ cạnh mỗi từ trong bài học (cả bài tạo từ ảnh) và trên thẻ nhớ để lưu từ, ô tìm trong toàn bộ từ của app (không dấu cũng được) để thêm từ. Từ đã lưu nằm trong `S.saved` (khóa → thời điểm lưu) của `hanngu.v1` hoặc `eng.v1`, nên sao lưu tiến độ có luôn. Lưu một từ chưa có thẻ thì thêm thẻ đến hạn hôm nay, để từ đó vào mục Ôn tập theo lịch FSRS; bỏ lưu không xóa thẻ. Trang Sổ từ có nút ôn riêng các từ trong sổ
 - **Tạo bài từ ảnh**: chụp trang sách, app đọc chữ Hán ngay trên máy (Tesseract.js), tra pinyin, nghĩa tiếng Việt, Hán Việt rồi lưu thành bài mới (localStorage key `hanngu.my`)
 
 Tiến độ lưu trong trình duyệt (localStorage). Bài học ở `data/lessons.json`.

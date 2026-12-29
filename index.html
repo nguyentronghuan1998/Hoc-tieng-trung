@@ -140,6 +140,7 @@ footer a{color:inherit}
 .bagw{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .bagw button:disabled{opacity:.25}
 .rt{display:flex;flex-direction:column;align-items:center;line-height:1.2}.rt small{font-size:12px;opacity:.75;font-weight:400}.qbar i{transition:width .25s linear}
+.wb{display:flex;flex-direction:column;gap:6px}.star{font-size:22px;line-height:1;color:var(--mute)}.star.on{color:light-dark(#a86e00,#f2b93b)}.bq{font:inherit;width:100%;min-height:48px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
 </style>
 <link rel="stylesheet" href="lib/fun.css">
 </head>
@@ -257,7 +258,7 @@ function home(){
      <div class="row" style="justify-content:flex-start"><button class="spk" data-say="${esc(cw.h)}" aria-label="Nghe">${SPK}</button><button id="replay">Xem lại nét</button></div></div></section>
    <section class="card review"><div class="n">${due}</div><b>thẻ từ vựng cần ôn hôm nay</b>
     <p class="sub" style="margin:0">${started?'Ôn đúng lúc giúp nhớ lâu hơn. Mỗi lần nhớ được, thẻ sẽ quay lại sau lâu hơn.':'Bắt đầu với Bài 1, phần Thẻ nhớ, để có thẻ ôn tập mỗi ngày.'}</p>
-    <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'<button id="goQuick">⚡ Ôn nhanh 3 phút</button> ':''}${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
+    <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'<button id="goQuick">⚡ Ôn nhanh 3 phút</button> ':''}<button id="goBook">📒 Sổ từ${Object.keys(saved()).length?' ('+Object.keys(saved()).length+')':''}</button> ${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
   </div>
   ${Goal.card(S.days,today())}
   <h2>Bài của tôi</h2><p class="sub">Chụp trang sách hoặc danh sách từ, app sẽ đọc chữ Hán và tạo bài học mới (lưu trên máy này).</p>
@@ -272,7 +273,7 @@ function home(){
   Goal.bind(app,S.days,()=>{save();home()});
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{level=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
-  $('#goRev').onclick=()=>{location.hash='on-tap'};if($('#goQuick'))$('#goQuick').onclick=()=>{location.hash='on-nhanh'};
+  $('#goRev').onclick=()=>{location.hash='on-tap'};if($('#goQuick'))$('#goQuick').onclick=()=>{location.hash='on-nhanh'};$('#goBook').onclick=()=>{location.hash='so-tu'};
   $('#goMk').onclick=()=>{location.hash='tao-bai'};
   if($('#goL1'))$('#goL1').onclick=()=>{tab='vocab';location.hash='bai-'+D.levels[0].lessons[0].id};
 }
@@ -294,7 +295,7 @@ function lesson(id){
     $('#delMy').onclick=()=>{if(!confirm('Xóa bài "'+l.title+'" khỏi máy này?'))return;saveMine(D.mine.filter(x=>x.id!==l.id));rebuild();location.hash=''}}
 }
 function vocab(l,p){
-  p.innerHTML=`<div class="words">${l.words.map(w=>`<div class="card w"><span class="zh${w.h.length>3?' lg':''}">${esc(w.h)}</span><div><span class="py">${pyHtml(w.p)}</span><span>${esc(w.v)}</span><small>Hán Việt: ${esc(w.hv||'')}</small></div><button class="spk" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button></div>`).join('')}</div>
+  p.innerHTML=`<div class="words">${l.words.map(wordCard).join('')}</div>
    <h2>Câu mẫu</h2>${l.sentences.map(s=>`<div class="sent"><button class="spk" data-say="${esc(s.h)}" aria-label="Nghe câu">${SPK}</button><div><div class="zh">${esc(s.h)}</div><div class="py">${pyHtml(s.p)}</div><div class="sub" style="margin:0">${esc(s.v)}</div></div></div>`).join('')}
    <p class="note">Màu pinyin cho biết thanh điệu: <span class="t1">thanh 1</span>, <span class="t2">thanh 2</span>, <span class="t3">thanh 3</span>, <span class="t4">thanh 4</span>, <span class="t5">thanh nhẹ</span>.</p>${voiceNote()}`;
 }
@@ -571,11 +572,11 @@ function cards(list,p,title){
   const next=()=>{
     renderStats();
     if(QEND&&Date.now()>QEND&&p.dataset.q!=null){QEND=0;clearInterval(QT);const n=+p.dataset.q;p.innerHTML=`<div class="empty card"><h2 style="margin-top:0">⚡ Hết 3 phút!</h2><p>Bạn đã ôn ${n} thẻ. Mỗi ngày vài phút như vậy là đủ để nhớ lâu.</p><button class="pri" id="home">Về trang chính</button></div>`;$('#home').onclick=()=>{location.hash=''};return}
-    if(!q.length){p.innerHTML=`<div class="empty card"><h2 style="margin-top:0">Xong rồi!</h2><p>${title==='rev'?'Bạn đã ôn hết thẻ của hôm nay. Hẹn gặp lại ngày mai.':'Bạn đã xem hết thẻ của bài này. Các thẻ sẽ tự quay lại trong mục Ôn tập đúng lúc cần nhớ.'}</p><button class="pri" id="home">Về trang chính</button></div>`;$('#home').onclick=()=>{location.hash=''};return}
+    if(!q.length){p.innerHTML=`<div class="empty card"><h2 style="margin-top:0">Xong rồi!</h2><p>${title==='rev'?'Bạn đã ôn hết thẻ của hôm nay. Hẹn gặp lại ngày mai.':title==='so'?'Bạn đã ôn hết các từ trong sổ. Từ nào chưa nhớ sẽ quay lại trong mục Ôn tập.':'Bạn đã xem hết thẻ của bài này. Các thẻ sẽ tự quay lại trong mục Ôn tập đúng lúc cần nhớ.'}</p><button class="pri" id="home">Về trang chính</button></div>`;$('#home').onclick=()=>{location.hash=''};return}
     cur=q[0];
     p.innerHTML=`<p class="sub" style="text-align:center">Còn ${q.length} thẻ · chạm vào thẻ để lật</p>
      <div class="card flash" id="fc" tabindex="0" role="button" aria-label="Lật thẻ"><div class="zh">${esc(cur.h)}</div><div class="back"><div class="py" style="font-size:22px">${pyHtml(cur.p)}</div><div style="font-size:19px">${esc(cur.v)}</div><div class="sub">Hán Việt: ${esc(cur.hv||'')}</div></div></div>
-     <div class="row"><button class="spk" data-say="${esc(cur.h)}" aria-label="Nghe">${SPK}</button></div>
+     <div class="row"><button class="spk" data-say="${esc(cur.h)}" aria-label="Nghe">${SPK}</button>${star(cur.h)}</div>
      <div class="row" id="rate" style="visibility:hidden">${[["0","Quên",""],["1","Khó",""],["2","Nhớ","pri"]].map(([g,t,c])=>`<button data-g="${g}" class="rt ${c}">${t}<small>${FSRS.label(S.srs[cur.h],+g,today())}</small></button>`).join("")}</div>`;
     const fc=$('#fc'),flip=()=>{fc.classList.add('open');$('#rate').style.visibility='visible';say(cur.h)};
     fc.onclick=flip;fc.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
@@ -597,6 +598,38 @@ function quick(){
   QT=setInterval(()=>{const left=Math.max(0,QEND-Date.now()),el=$('#qt'),lb=$('#ql');if(!el||!QEND){clearInterval(QT);return}el.style.width=(left/1800)+'%';lb.textContent=Math.floor(left/60000)+':'+String(Math.floor(left/1000)%60).padStart(2,'0');if(!left)lb.textContent='Hết giờ, chấm nốt thẻ này nhé'},250);
   cards(list,pane,'rev');
 }
+/* ---------- sổ từ của tôi: lưu từ ở bất cứ đâu, ôn chung với thẻ nhớ ---------- */
+const saved=()=>S.saved||(S.saved={});
+const star=k=>{const on=!!saved()[k];return `<button class="spk star${on?' on':''}" data-save="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Bỏ khỏi sổ từ':'Lưu vào sổ từ'}" title="${on?'Bỏ khỏi sổ từ':'Lưu vào sổ từ'}">${on?'★':'☆'}</button>`};
+const wordCard=w=>`<div class="card w"><span class="zh${w.h.length>3?' lg':''}">${esc(w.h)}</span><div><span class="py">${pyHtml(w.p)}</span><span>${esc(w.v)}</span><small>Hán Việt: ${esc(w.hv||'')}</small></div><div class="wb"><button class="spk" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>${star(w.h)}</div></div>`;
+const fold=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').trim();
+const bookWords=()=>{const m=saved();return ALL.filter(w=>m[w.h]).sort((a,b)=>m[b.KEY]-m[a.KEY])};
+function toggleSave(k){const m=saved();if(m[k])delete m[k];else{m[k]=Date.now();if(!S.srs[k])S.srs[k]={b:0,d:today()}}store();renderStats();return !!m[k]}
+function bookList(){
+  const list=bookWords(),el=$('#bklist'),b=$('#goBk');if(!el)return;
+  el.innerHTML=list.length?`<div class="words">${list.map(wordCard).join('')}</div>`:'<div class="empty card"><p>Sổ từ đang trống. Bấm ☆ cạnh một từ để lưu vào đây.</p></div>';
+  if(b){b.disabled=!list.length;b.textContent='Ôn '+list.length+' từ trong sổ'}
+}
+function book(){
+  app.innerHTML=`<button class="ghost" id="back">← Trang chính</button><h1>📒 Sổ từ của tôi</h1>
+   <p class="sub">Bấm ☆ cạnh một từ trong bài học, thẻ nhớ hoặc ô tìm dưới đây để lưu vào sổ. Từ đã lưu cũng vào mục Ôn tập theo lịch thẻ nhớ.</p>
+   <input id="bq" class="bq" type="search" placeholder="Tìm từ để thêm: chữ Hán, pinyin hoặc nghĩa tiếng Việt" autocomplete="off" aria-label="Tìm từ để thêm vào sổ"><div id="bres"></div>
+   <div class="row" style="justify-content:flex-start;margin:14px 0"><button class="pri" id="goBk">Ôn 0 từ trong sổ</button></div>
+   <div id="pane"><div id="bklist"></div></div>`;
+  $('#back').onclick=()=>{location.hash=''};
+  bookList();
+  $('#goBk').onclick=()=>{const l=bookWords();if(l.length)cards(shuffle(l),$('#pane'),'so')};
+  const HAY=w=>[w.h,w.p,w.p.replace(/\s/g,''),w.v,w.hv];
+  $('#bq').oninput=()=>{const q=fold($('#bq').value),qs=q.replace(/\s/g,'');if(!q){$('#bres').innerHTML='';return}
+    const hits=ALL.filter(w=>HAY(w).some(x=>{const f=fold(x);return f.includes(q)||f.replace(/\s/g,'').includes(qs)})).slice(0,8);
+    $('#bres').innerHTML=hits.length?`<div class="words" style="margin-top:10px">${hits.map(wordCard).join('')}</div>`:'<p class="sub">Không thấy từ này trong các bài của app.</p>'};
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;e.preventDefault();e.stopPropagation();const k=b.dataset.save,on=toggleSave(k);
+  document.querySelectorAll('[data-save]').forEach(x=>{if(x.dataset.save!==k)return;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);x.textContent=on?'★':'☆';const t=on?'Bỏ khỏi sổ từ':'Lưu vào sổ từ';x.setAttribute('aria-label',t);x.title=t});
+  if(location.hash==='#so-tu'&&!b.closest('#bklist')&&$('#bklist')&&!$('#fc'))bookList();
+  if(location.hash==='#so-tu'&&b.closest('#bklist')&&!on){const c=b.closest('.card.w');if(c){c.style.opacity=.45}}
+  if(location.hash==='#so-tu'&&b.closest('#bklist')&&on){const c=b.closest('.card.w');if(c){c.style.opacity=''}}
+},true);
 
 /* ---------- tạo bài từ ảnh ---------- */
 const MYKEY='hanngu.my';
@@ -687,7 +720,7 @@ function review2(r){
 
 /* ---------- điều hướng ---------- */
 let ALL_SENT=[];
-function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h!=='on-nhanh'){QEND=0;clearInterval(QT)}if(h==='on-tap')review();else if(h==='on-nhanh')quick();else if(h==='tao-bai')maker();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
+function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h!=='on-nhanh'){QEND=0;clearInterval(QT)}if(h==='on-tap')review();else if(h==='on-nhanh')quick();else if(h==='so-tu')book();else if(h==='tao-bai')maker();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 addEventListener('hashchange',route);
 function rebuild(){const d=D;d.mine=loadMine();
