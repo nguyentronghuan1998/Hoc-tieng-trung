@@ -1,0 +1,119 @@
+# Bài đọc phân cấp cho phần tiếng Trung. Dựng thành data/readings.json bằng: node tools/build-readings.mjs
+# == mã | cấp | tiêu đề chữ Hán | tên tiếng Việt
+# Mỗi dòng câu: các từ cách nhau bằng dấu cách | bản dịch tiếng Việt
+# @ từ = nghĩa | pinyin (pinyin không bắt buộc): ghi đè nghĩa hoặc cách đọc của một từ trong bài
+
+== nha-toi | 1 | 我的家 | Nhà của tôi
+我 叫 王小明 。 | Tôi tên là Vương Tiểu Minh.
+我 是 中国人 。 | Tôi là người Trung Quốc.
+我 家 有 四 口 人 ： 爸爸 、 妈妈 、 姐姐 和 我 。 | Nhà tôi có bốn người: bố, mẹ, chị gái và tôi.
+爸爸 是 医生 ， 妈妈 是 老师 。 | Bố là bác sĩ, mẹ là giáo viên.
+姐姐 在 北京 上 大学 。 | Chị gái học đại học ở Bắc Kinh.
+我 很 爱 我 的 家 。 | Tôi rất yêu gia đình mình.
+@ 王小明 = Vương Tiểu Minh (tên người) | Wáng Xiǎomíng
+@ 口 = (lượng từ đếm người trong nhà)
+@ 中国人 = người Trung Quốc | Zhōngguórén
+@ 上 = lên; đi (học). 上大学: học đại học
+
+== ban-toi | 1 | 我的朋友 | Bạn của tôi
+我 有 一 个 好 朋友 ， 她 叫 李月 。 | Tôi có một người bạn thân, bạn ấy tên là Lý Nguyệt.
+她 是 我 的 同学 。 | Bạn ấy là bạn cùng lớp của tôi.
+她 今年 二十 岁 ， 很 漂亮 。 | Năm nay bạn ấy hai mươi tuổi, rất xinh.
+她 喜欢 看 书 ， 也 喜欢 听 音乐 。 | Bạn ấy thích đọc sách, cũng thích nghe nhạc.
+我们 常常 一起 去 学校 。 | Chúng tôi thường cùng nhau đến trường.
+@ 李月 = Lý Nguyệt (tên người) | Lǐ Yuè
+@ 一起 = cùng nhau
+@ 常常 = thường, thường xuyên
+
+== troi-dep | 1 | 今天天气很好 | Hôm nay trời đẹp
+今天 是 星期六 ， 天气 很 好 ， 不 冷 也 不 热 。 | Hôm nay là thứ bảy, trời đẹp, không lạnh cũng không nóng.
+我 和 朋友 去 公园 。 | Tôi và bạn đi công viên.
+公园 里 有 很 多 人 。 | Trong công viên có rất nhiều người.
+我们 喝 茶 ， 吃 水果 ， 说 汉语 。 | Chúng tôi uống trà, ăn hoa quả, nói tiếng Trung.
+下午 五 点 我们 回家 。 | Năm giờ chiều chúng tôi về nhà.
+@ 里 = trong, bên trong
+@ 点 = giờ (chỉ giờ đồng hồ)
+@ 星期六 = thứ bảy
+@ 公园 = công viên
+
+== nha-hang | 1 | 在饭店 | Ở nhà hàng
+中午 十二 点 ， 我 很 饿 。 | Mười hai giờ trưa, tôi rất đói.
+我 去 饭店 吃饭 。 | Tôi đến nhà hàng ăn cơm.
+服务员 问 我 ： “ 你 想 吃 什么 ？ ” | Người phục vụ hỏi tôi: "Bạn muốn ăn gì?"
+我 说 ： “ 我 想 吃 米饭 和 一 个 菜 ， 再 要 一 杯 茶 。 ” | Tôi nói: "Tôi muốn ăn cơm và một món, thêm một cốc trà nữa."
+菜 很 好吃 。 | Món ăn rất ngon.
+一共 三十五 块 钱 。 | Tổng cộng ba mươi lăm đồng.
+@ 点 = giờ (chỉ giờ đồng hồ)
+@ 菜 = món ăn, rau
+@ 要 = muốn, cần, gọi (món)
+@ 块 = đồng (đơn vị tiền, khẩu ngữ)
+@ 饿 = đói
+@ 问 = hỏi
+@ 杯 = cốc, ly (lượng từ)
+@ 再 = lại, thêm, nữa
+@ 三十五 = ba mươi lăm (35)
+
+== mot-ngay | 2 | 我的一天 | Một ngày của tôi
+我 每天 早上 七 点 起床 ， 七 点 半 吃 早饭 。 | Mỗi ngày tôi dậy lúc bảy giờ sáng, bảy rưỡi ăn sáng.
+八 点 我 去 公司 工作 。 | Tám giờ tôi đến công ty làm việc.
+中午 我 和 同事 一起 吃饭 。 | Buổi trưa tôi ăn cơm cùng đồng nghiệp.
+下午 六 点 我 回家 ， 做饭 ， 看 电视 。 | Sáu giờ chiều tôi về nhà, nấu cơm, xem ti vi.
+晚上 十一 点 我 睡觉 。 | Mười một giờ tối tôi đi ngủ.
+@ 点 = giờ (chỉ giờ đồng hồ)
+@ 半 = rưỡi, một nửa
+@ 早上 = buổi sáng | zǎoshang
+@ 晚上 = buổi tối | wǎnshang
+@ 公司 = công ty
+@ 同事 = đồng nghiệp
+@ 起床 = thức dậy
+
+== mua-do | 2 | 去商店买东西 | Đi cửa hàng mua đồ
+昨天 下午 ， 我 和 妈妈 去 商店 买 东西 。 | Chiều hôm qua, tôi và mẹ đi cửa hàng mua đồ.
+商店 很 大 ， 东西 也 很 多 。 | Cửa hàng rất to, đồ cũng rất nhiều.
+妈妈 买 了 一些 水果 和 一 件 衣服 。 | Mẹ mua một ít hoa quả và một bộ quần áo.
+我 想 买 一 本 书 ， 可是 那 本 书 太 贵 了 。 | Tôi muốn mua một quyển sách, nhưng quyển sách đó đắt quá.
+妈妈 说 ： “ 没关系 ， 我们 下次 再 来 买 。 ” | Mẹ nói: "Không sao, lần sau mình lại đến mua."
+@ 东西 = đồ, đồ vật | dōngxi
+@ 了 = (trợ từ: việc đã xảy ra) | le
+@ 件 = (lượng từ cho quần áo, sự việc)
+@ 本 = (lượng từ cho sách, vở)
+@ 太 = quá, lắm
+@ 可是 = nhưng
+@ 贵 = đắt
+@ 再 = lại, thêm, nữa
+@ 一些 = một ít, một vài
+
+== di-taxi | 2 | 坐出租车 | Đi taxi
+今天 下雨 了 ， 我 不 想 坐 公共汽车 ， 就 坐 出租车 去 医院 看 朋友 。 | Hôm nay trời mưa, tôi không muốn đi xe buýt nên đi taxi đến bệnh viện thăm bạn.
+司机 问 我 去 哪儿 。 | Tài xế hỏi tôi đi đâu.
+我 说 ： “ 去 北京 医院 ， 谢谢 ！ ” | Tôi nói: "Đến Bệnh viện Bắc Kinh, cảm ơn!"
+二十 分钟 以后 ， 我们 到 了 。 | Hai mươi phút sau, chúng tôi đến nơi.
+我 给 了 司机 四十 块 钱 。 | Tôi đưa tài xế bốn mươi đồng.
+@ 了 = (trợ từ: việc đã xảy ra, hoặc đã thay đổi) | le
+@ 就 = thì, liền, nên
+@ 坐 = ngồi, đi (xe, tàu)
+@ 看 = xem, nhìn, thăm (người)
+@ 给 = cho, đưa cho
+@ 块 = đồng (đơn vị tiền, khẩu ngữ)
+@ 下雨 = (trời) mưa
+@ 以后 = sau, sau này
+@ 到 = đến, tới
+@ 问 = hỏi
+@ 司机 = tài xế
+
+== hoc-tieng-trung | 2 | 学汉语 | Học tiếng Trung
+我 是 越南人 ， 我 在 学习 汉语 。 | Tôi là người Việt Nam, tôi đang học tiếng Trung.
+汉语 不 太 难 ， 可是 汉字 很 难 写 。 | Tiếng Trung không khó lắm, nhưng chữ Hán rất khó viết.
+我 每天 学习 十 个 汉字 ， 听 汉语 歌 。 | Mỗi ngày tôi học mười chữ Hán, nghe bài hát tiếng Trung.
+我 想 明年 去 中国 旅游 ， 和 中国人 说 汉语 。 | Tôi muốn sang năm đi du lịch Trung Quốc, nói tiếng Trung với người Trung Quốc.
+@ 越南人 = người Việt Nam | Yuènánrén
+@ 在 = đang (làm gì); ở
+@ 不太 = không… lắm
+@ 太 = quá, lắm
+@ 歌 = bài hát
+@ 中国人 = người Trung Quốc | Zhōngguórén
+@ 可是 = nhưng
+@ 难 = khó
+@ 汉字 = chữ Hán
+@ 旅游 = du lịch
+@ 明年 = năm sau, sang năm

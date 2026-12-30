@@ -11,7 +11,7 @@ var CORE = [
   './', 'index.html', 'en.html', 'manifest.webmanifest',
   'lib/fun.js', 'lib/fun.css', 'lib/visit.js', 'lib/pwa.js', 'lib/backup.js', 'lib/feedback.js', 'lib/goal.js', 'lib/parallel.js', 'lib/tones.js', 'lib/entips.js', 'lib/fsrs.js',
   'lib/hanzi-writer.min.js', 'lib/pinyin-pro.min.js',
-  'data/lessons.json', 'data/english.json', 'data/strokes.json',
+  'data/lessons.json', 'data/readings.json', 'data/english.json', 'data/strokes.json',
   'icons/icon-192.png', 'icons/apple-touch-icon.png'
 ];
 var BIG = /\/(data\/dict-vi\.txt|lib\/tesseract\/)/;

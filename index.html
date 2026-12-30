@@ -141,6 +141,7 @@ footer a{color:inherit}
 .bagw button:disabled{opacity:.25}
 .rt{display:flex;flex-direction:column;align-items:center;line-height:1.2}.rt small{font-size:12px;opacity:.75;font-weight:400}.qbar i{transition:width .25s linear}
 .wb{display:flex;flex-direction:column;gap:6px}.star{font-size:22px;line-height:1;color:var(--mute)}.star.on{color:light-dark(#a86e00,#f2b93b)}.bq{font:inherit;width:100%;min-height:48px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.rd{padding:18px 16px}.rl{font-size:26px;line-height:2.5;margin:0 0 2px}.tk{min-height:0;padding:0 1px;border:0;border-radius:6px;background:none;font:inherit;color:inherit}.tk.on,.tk:hover{background:var(--redsoft)}.rd rt{font:500 13px "Be Vietnam Pro",sans-serif;letter-spacing:0}.rd.nopy rt{visibility:hidden}.rv{display:none;margin:0 0 12px}.rd.vi .rv{display:block}.spk.sm{width:34px;height:34px;min-height:0;display:inline-grid;vertical-align:middle;margin-left:6px}.rdw{position:sticky;bottom:10px;margin-top:12px;padding:12px 14px;box-shadow:0 6px 24px rgb(0 0 0/.15)}.rdw[hidden]{display:none}.chk{display:inline-flex;align-items:center;gap:6px;min-height:44px}
 </style>
 <link rel="stylesheet" href="lib/fun.css">
 </head>
@@ -261,6 +262,8 @@ function home(){
     <div><button class="pri" id="goRev" ${due?'':'disabled'}>Ôn tập ngay</button> ${started?'<button id="goQuick">⚡ Ôn nhanh 3 phút</button> ':''}<button id="goBook">📒 Sổ từ${Object.keys(saved()).length?' ('+Object.keys(saved()).length+')':''}</button> ${started?'':'<button id="goL1">Học Bài 1</button>'}</div></section>
   </div>
   ${Goal.card(S.days,today())}
+  <h2>Bài đọc</h2><p class="sub">Đoạn văn ngắn theo cấp. Chạm vào một từ để xem pinyin, nghĩa và âm Hán Việt, nghe cả bài, bật tắt pinyin.</p>
+  <div class="grid"><button class="card les newbtn" id="goRead">📖 Mở bài đọc</button></div>
   <h2>Bài của tôi</h2><p class="sub">Chụp trang sách hoặc danh sách từ, app sẽ đọc chữ Hán và tạo bài học mới (lưu trên máy này).</p>
   <div class="grid"><button class="card les newbtn" id="goMk">＋ Tạo bài từ ảnh</button>${D.mine.map(l=>{const st=status(l);return `<button class="card les" data-go="${esc(l.id)}"><span class="no">${esc(l.date||'')}</span><span class="tt">${esc(l.title)}</span><span class="zhs zh">${esc(l.words.slice(0,4).map(w=>w.h).join(' '))}</span><span class="dots">${[['vocab','Từ vựng'],['listen','Nghe'],['write','Viết'],['speak','Nói']].map(([k,n])=>`<span class="dot ${st[k]?'ok':''}">${n}</span>`).join('')}</span></button>`}).join('')}</div>
   <h2>Lộ trình học</h2>
@@ -274,7 +277,7 @@ function home(){
   app.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{level=b.dataset.lv;home()});
   app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab='vocab';location.hash='bai-'+b.dataset.go});
   $('#goRev').onclick=()=>{location.hash='on-tap'};if($('#goQuick'))$('#goQuick').onclick=()=>{location.hash='on-nhanh'};$('#goBook').onclick=()=>{location.hash='so-tu'};
-  $('#goMk').onclick=()=>{location.hash='tao-bai'};
+  $('#goMk').onclick=()=>{location.hash='tao-bai'};$('#goRead').onclick=()=>{location.hash='bai-doc'};
   if($('#goL1'))$('#goL1').onclick=()=>{tab='vocab';location.hash='bai-'+D.levels[0].lessons[0].id};
 }
 
@@ -604,7 +607,7 @@ const star=k=>{const on=!!saved()[k];return `<button class="spk star${on?' on':'
 const wordCard=w=>`<div class="card w"><span class="zh${w.h.length>3?' lg':''}">${esc(w.h)}</span><div><span class="py">${pyHtml(w.p)}</span><span>${esc(w.v)}</span><small>Hán Việt: ${esc(w.hv||'')}</small></div><div class="wb"><button class="spk" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>${star(w.h)}</div></div>`;
 const fold=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').trim();
 const bookWords=()=>{const m=saved();return ALL.filter(w=>m[w.h]).sort((a,b)=>m[b.KEY]-m[a.KEY])};
-function toggleSave(k){const m=saved();if(m[k])delete m[k];else{m[k]=Date.now();if(!S.srs[k])S.srs[k]={b:0,d:today()}}store();renderStats();return !!m[k]}
+function toggleSave(k){const m=saved();if(m[k]){delete m[k];if(S.savedx)delete S.savedx[k]}else{m[k]=Date.now();if(!ALL.some(w=>w.h===k)&&RW[k]){(S.savedx||(S.savedx={}))[k]=RW[k];ALL.push(RW[k])}if(!S.srs[k])S.srs[k]={b:0,d:today()}}store();renderStats();return !!m[k]}
 function bookList(){
   const list=bookWords(),el=$('#bklist'),b=$('#goBk');if(!el)return;
   el.innerHTML=list.length?`<div class="words">${list.map(wordCard).join('')}</div>`:'<div class="empty card"><p>Sổ từ đang trống. Bấm ☆ cạnh một từ để lưu vào đây.</p></div>';
@@ -720,11 +723,45 @@ function review2(r){
 
 /* ---------- điều hướng ---------- */
 let ALL_SENT=[];
-function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h!=='on-nhanh'){QEND=0;clearInterval(QT)}if(h==='on-tap')review();else if(h==='on-nhanh')quick();else if(h==='so-tu')book();else if(h==='tao-bai')maker();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
+/* ---------- bài đọc phân cấp: chạm từ xem pinyin, nghĩa, Hán Việt (data/readings.json, dựng bằng tools/build-readings.mjs) ---------- */
+let RD=null;const RW={};
+const loadReadings=()=>RD||(RD=fetch('data/readings.json').then(r=>{if(!r.ok)throw new Error('rd');return r.json()}).catch(e=>{RD=null;throw e}));
+const rdText=r=>r.s.map(s=>s.w.map(x=>x.h).join('')).join('');
+const rdFail=back=>{app.innerHTML=`<button class="ghost" id="back">← ${back?'Bài đọc':'Trang chính'}</button><p class="empty">Không tải được bài đọc. Hãy kiểm tra mạng rồi thử lại.</p>`;$('#back').onclick=()=>{location.hash=back?'bai-doc':''}};
+async function readings(){
+  app.innerHTML='<button class="ghost" id="back">← Trang chính</button><h1>📖 Bài đọc</h1><p class="sub">Đoạn văn ngắn theo cấp. Chạm vào một từ để xem pinyin, nghĩa và âm Hán Việt.</p><div id="rdl"><p class="sub">Đang tải…</p></div>';
+  $('#back').onclick=()=>{location.hash=''};
+  let d;try{d=await loadReadings()}catch(e){if(location.hash==='#bai-doc')rdFail(false);return}
+  if(location.hash!=='#bai-doc')return;
+  const done=S.read||{};
+  $('#rdl').innerHTML=d.levels.map(lv=>`<h2>${esc(lv.name)}</h2><p class="sub">${esc(lv.desc)}</p><div class="grid">${d.readings.filter(r=>r.lv===lv.lv).map(r=>`<button class="card les" data-rd="${esc(r.id)}"><span class="no">${done[r.id]?'✓ Đã đọc · ':''}${r.s.length} câu</span><span class="tt zh">${esc(r.t)}</span><span class="sub" style="margin:0;font-size:14px">${esc(r.vi)}</span></button>`).join('')}</div>`).join('');
+  app.querySelectorAll('[data-rd]').forEach(b=>b.onclick=()=>{location.hash='doc-'+b.dataset.rd});
+}
+async function reading(id){
+  let d;try{d=await loadReadings()}catch(e){if(location.hash==='#doc-'+id)rdFail(true);return}
+  if(location.hash!=='#doc-'+id)return;
+  const r=d.readings.find(x=>x.id===id);if(!r){location.hash='bai-doc';return}
+  const lv=d.levels.find(x=>x.lv===r.lv),showPy=S.readPy!==false;
+  r.s.forEach(s=>s.w.forEach(w=>{if(w.v!==undefined&&!RW[w.h])RW[w.h]={h:w.h,p:w.p,v:w.v,hv:w.hv||''}}));
+  app.innerHTML=`<button class="ghost" id="back">← Bài đọc</button><h1 class="zh">${esc(r.t)}</h1><p class="sub">${esc(lv?lv.name:'')} · ${esc(r.vi)}</p>
+   <div class="row" style="justify-content:flex-start"><button class="pri" id="rdAll">▶ Nghe cả bài</button><label class="chk"><input type="checkbox" id="rdPy" ${showPy?'checked':''}> Hiện pinyin</label><label class="chk"><input type="checkbox" id="rdVi"> Hiện bản dịch</label></div>
+   <div class="card rd${showPy?'':' nopy'}" id="rdBody">${r.s.map((s,i)=>`<div class="rs"><p class="zh rl">${s.w.map((w,j)=>w.v===undefined?`<span class="pu">${esc(w.h)}</span>`:`<button class="tk" data-tk="${i}:${j}" aria-label="${esc(w.h)}, ${esc(w.v)}"><ruby>${esc(w.h)}<rt>${pyHtml(w.p)}</rt></ruby></button>`).join('')}<button class="spk sm" data-say="${esc(s.w.map(w=>w.h).join(''))}" aria-label="Nghe câu ${i+1}">${SPK}</button></p><p class="sub rv">${esc(s.v)}</p></div>`).join('')}</div>
+   <div id="rdw" class="card rdw" hidden></div>
+   <div class="row"><button id="rdDone" class="pri">${(S.read||{})[id]?'✓ Đã đọc xong':'Đánh dấu đã đọc xong'}</button></div>${voiceNote()}`;
+  $('#back').onclick=()=>{location.hash='bai-doc'};
+  $('#rdAll').onclick=()=>say(rdText(r));
+  $('#rdPy').onchange=e=>{S.readPy=e.target.checked;store();$('#rdBody').classList.toggle('nopy',!S.readPy)};
+  $('#rdVi').onchange=e=>$('#rdBody').classList.toggle('vi',e.target.checked);
+  app.querySelectorAll('[data-tk]').forEach(b=>b.onclick=()=>{const [i,j]=b.dataset.tk.split(':').map(Number),w=r.s[i].w[j];
+    app.querySelectorAll('.tk.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    const el=$('#rdw');el.hidden=false;el.innerHTML=`<div class="w" style="padding:0"><span class="zh${w.h.length>3?' lg':''}">${esc(w.h)}</span><div><span class="py">${pyHtml(w.p)}</span><span>${esc(w.v)}</span>${w.hv?`<small>Hán Việt: ${esc(w.hv)}</small>`:''}</div><div class="wb"><button class="spk" data-say="${esc(w.h)}" aria-label="Nghe ${esc(w.h)}">${SPK}</button>${star(w.h)}</div></div>`;say(w.h)});
+  $('#rdDone').onclick=()=>{const m=S.read||(S.read={});if(!m[id]){m[id]=today();studied()}$('#rdDone').textContent='✓ Đã đọc xong'};
+}
+function route(){if(!D)return;try{speechSynthesis.cancel()}catch(e){}const h=location.hash.slice(1);renderStats();if(h!=='on-nhanh'){QEND=0;clearInterval(QT)}if(h==='on-tap')review();else if(h==='on-nhanh')quick();else if(h==='so-tu')book();else if(h==='bai-doc')readings();else if(h.startsWith('doc-'))reading(h.slice(4));else if(h==='tao-bai')maker();else if(h.startsWith('bai-'))lesson(h.slice(4));else home();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 addEventListener('hashchange',route);
 function rebuild(){const d=D;d.mine=loadMine();
-  const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]),all=ls.concat(d.mine);ALL=[];const seen=new Set();for(const w of all.flatMap(l=>l.words))if(!seen.has(w.h)){seen.add(w.h);ALL.push(w)}ALL_SENT=all.flatMap(l=>l.sentences);
+  const ls=d.levels.flatMap(x=>x.lessons).concat(d.topics||[]),all=ls.concat(d.mine);ALL=[];const seen=new Set();for(const w of all.flatMap(l=>l.words).concat(Object.values(S.savedx||{})))if(!seen.has(w.h)){seen.add(w.h);ALL.push(w)}ALL_SENT=all.flatMap(l=>l.sentences);
   PYMAP={};for(const w of ls.flatMap(l=>l.words).concat(d.mine.flatMap(l=>l.words))){const cs=[...w.h].filter(isHan),sy=sylls(w.p);if(cs.length===sy.length)cs.forEach((c,i)=>{if(!PYMAP[c]||cs.length===1)PYMAP[c]=sy[i]})}}
 fetch('data/lessons.json').then(r=>r.json()).then(d=>{D=d;rebuild();checkUnlock();
   route();loadStrokes();
