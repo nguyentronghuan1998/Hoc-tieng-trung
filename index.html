@@ -329,6 +329,8 @@ function listen(l,p){
   show();
 }
 
+const lockTouch=el=>{const stop=e=>{if(e.cancelable)e.preventDefault()};['touchstart','touchmove','gesturestart','dblclick'].forEach(t=>el.addEventListener(t,stop,{passive:false}))};
+let wsResize=null;addEventListener('resize',()=>{clearTimeout(wsResize&&wsResize.t);if(wsResize)wsResize.t=setTimeout(wsResize,250)});
 /* ---------- viết: tập viết chữ + xếp câu ---------- */
 let wmode='char';
 function write(l,p){
