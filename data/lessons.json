@@ -1,6 +1,6 @@
 {
 "schema": 1,
-"updated": "2026-12-10",
+"updated": "2026-12-31",
 "levels": [
 {
 "id": "hsk1",
@@ -1211,8 +1211,314 @@
 {
 "id": "hsk2",
 "name": "HSK 2",
-"desc": "Sắp ra mắt",
-"lessons": []
+"desc": "Sơ cấp: đang soạn dần, mỗi lần vài bài",
+"lessons": [
+{
+"id": "hsk2-01",
+"title": "Thể thao và sở thích",
+"desc": "Hỏi và nói về môn thể thao, sở thích, cái mình thích nhất",
+"words": [
+{
+"h": "运动",
+"p": "yùndòng",
+"v": "thể thao, vận động",
+"hv": "vận động"
+},
+{
+"h": "足球",
+"p": "zúqiú",
+"v": "bóng đá",
+"hv": "túc cầu"
+},
+{
+"h": "踢",
+"p": "tī",
+"v": "đá (bằng chân)",
+"hv": "thích"
+},
+{
+"h": "篮球",
+"p": "lánqiú",
+"v": "bóng rổ",
+"hv": "lam cầu"
+},
+{
+"h": "游泳",
+"p": "yóuyǒng",
+"v": "bơi",
+"hv": "du vịnh"
+},
+{
+"h": "跑步",
+"p": "pǎobù",
+"v": "chạy bộ",
+"hv": "bào bộ"
+},
+{
+"h": "跳舞",
+"p": "tiàowǔ",
+"v": "nhảy, khiêu vũ",
+"hv": "khiêu vũ"
+},
+{
+"h": "最",
+"p": "zuì",
+"v": "nhất",
+"hv": "tối"
+},
+{
+"h": "觉得",
+"p": "juéde",
+"v": "cảm thấy, thấy rằng",
+"hv": "giác đắc"
+},
+{
+"h": "每天",
+"p": "měitiān",
+"v": "mỗi ngày",
+"hv": "mỗi thiên"
+}
+],
+"sentences": [
+{
+"h": "你喜欢什么运动？",
+"p": "Nǐ xǐhuan shénme yùndòng?",
+"v": "Bạn thích môn thể thao nào?"
+},
+{
+"h": "我最喜欢踢足球。",
+"p": "Wǒ zuì xǐhuan tī zúqiú.",
+"v": "Tôi thích đá bóng nhất."
+},
+{
+"h": "她每天早上去跑步。",
+"p": "Tā měitiān zǎoshang qù pǎobù.",
+"v": "Sáng nào cô ấy cũng đi chạy bộ."
+},
+{
+"h": "我觉得游泳很有意思。",
+"p": "Wǒ juéde yóuyǒng hěn yǒu yìsi.",
+"v": "Tôi thấy bơi rất thú vị."
+},
+{
+"h": "你会跳舞吗？",
+"p": "Nǐ huì tiàowǔ ma?",
+"v": "Bạn biết nhảy không?"
+}
+]
+},
+{
+"id": "hsk2-02",
+"title": "Hỏi đường",
+"desc": "Xa hay gần, đi về phía nào, đi bằng gì và mất bao lâu",
+"words": [
+{
+"h": "路",
+"p": "lù",
+"v": "đường, con đường",
+"hv": "lộ"
+},
+{
+"h": "离",
+"p": "lí",
+"v": "cách (bao xa)",
+"hv": "ly"
+},
+{
+"h": "远",
+"p": "yuǎn",
+"v": "xa",
+"hv": "viễn"
+},
+{
+"h": "近",
+"p": "jìn",
+"v": "gần",
+"hv": "cận"
+},
+{
+"h": "走",
+"p": "zǒu",
+"v": "đi bộ, đi",
+"hv": "tẩu"
+},
+{
+"h": "往",
+"p": "wǎng",
+"v": "về phía, hướng về",
+"hv": "vãng"
+},
+{
+"h": "左边",
+"p": "zuǒbian",
+"v": "bên trái",
+"hv": "tả biên"
+},
+{
+"h": "右边",
+"p": "yòubian",
+"v": "bên phải",
+"hv": "hữu biên"
+},
+{
+"h": "机场",
+"p": "jīchǎng",
+"v": "sân bay",
+"hv": "cơ trường"
+},
+{
+"h": "自行车",
+"p": "zìxíngchē",
+"v": "xe đạp",
+"hv": "tự hành xa"
+},
+{
+"h": "小时",
+"p": "xiǎoshí",
+"v": "giờ, tiếng (đồng hồ)",
+"hv": "tiểu thời"
+},
+{
+"h": "快",
+"p": "kuài",
+"v": "nhanh",
+"hv": "khoái"
+},
+{
+"h": "慢",
+"p": "màn",
+"v": "chậm",
+"hv": "mạn"
+}
+],
+"sentences": [
+{
+"h": "机场离这里远吗？",
+"p": "Jīchǎng lí zhèlǐ yuǎn ma?",
+"v": "Sân bay có xa đây không?"
+},
+{
+"h": "不太远，坐出租车半个小时。",
+"p": "Bú tài yuǎn, zuò chūzūchē bàn ge xiǎoshí.",
+"v": "Không xa lắm, đi taxi mất nửa tiếng."
+},
+{
+"h": "往前走，到路口往右边走。",
+"p": "Wǎng qián zǒu, dào lùkǒu wǎng yòubian zǒu.",
+"v": "Đi thẳng về phía trước, đến ngã tư thì rẽ phải."
+},
+{
+"h": "我家离学校很近，我每天骑自行车去。",
+"p": "Wǒ jiā lí xuéxiào hěn jìn, wǒ měitiān qí zìxíngchē qù.",
+"v": "Nhà tôi gần trường, ngày nào tôi cũng đi xe đạp."
+},
+{
+"h": "请说慢一点。",
+"p": "Qǐng shuō màn yìdiǎn.",
+"v": "Bạn nói chậm một chút nhé."
+}
+]
+},
+{
+"id": "hsk2-03",
+"title": "Ốm và nghỉ ngơi",
+"desc": "Hỏi thăm sức khỏe, nói khi bị ốm, khuyên người khác nghỉ ngơi",
+"words": [
+{
+"h": "身体",
+"p": "shēntǐ",
+"v": "cơ thể, sức khỏe",
+"hv": "thân thể"
+},
+{
+"h": "生病",
+"p": "shēngbìng",
+"v": "bị ốm",
+"hv": "sinh bệnh"
+},
+{
+"h": "药",
+"p": "yào",
+"v": "thuốc",
+"hv": "dược"
+},
+{
+"h": "眼睛",
+"p": "yǎnjing",
+"v": "mắt",
+"hv": "nhãn tình"
+},
+{
+"h": "休息",
+"p": "xiūxi",
+"v": "nghỉ ngơi",
+"hv": "hưu tức"
+},
+{
+"h": "累",
+"p": "lèi",
+"v": "mệt",
+"hv": "lụy"
+},
+{
+"h": "已经",
+"p": "yǐjīng",
+"v": "đã, rồi",
+"hv": "dĩ kinh"
+},
+{
+"h": "别",
+"p": "bié",
+"v": "đừng",
+"hv": "biệt"
+},
+{
+"h": "希望",
+"p": "xīwàng",
+"v": "hi vọng, mong",
+"hv": "hi vọng"
+},
+{
+"h": "可能",
+"p": "kěnéng",
+"v": "có lẽ, có thể",
+"hv": "khả năng"
+}
+],
+"sentences": [
+{
+"h": "你身体怎么样？",
+"p": "Nǐ shēntǐ zěnmeyàng?",
+"v": "Sức khỏe bạn thế nào?"
+},
+{
+"h": "他生病了，今天没去上班。",
+"p": "Tā shēngbìng le, jīntiān méi qù shàngbān.",
+"v": "Anh ấy bị ốm, hôm nay không đi làm."
+},
+{
+"h": "你太累了，别工作了，休息一下吧。",
+"p": "Nǐ tài lèi le, bié gōngzuò le, xiūxi yíxià ba.",
+"v": "Bạn mệt quá rồi, đừng làm nữa, nghỉ một chút đi."
+},
+{
+"h": "我已经吃药了。",
+"p": "Wǒ yǐjīng chī yào le.",
+"v": "Tôi uống thuốc rồi."
+},
+{
+"h": "医生说我可能要休息三天。",
+"p": "Yīshēng shuō wǒ kěnéng yào xiūxi sān tiān.",
+"v": "Bác sĩ nói có lẽ tôi phải nghỉ ba ngày."
+},
+{
+"h": "我的眼睛有点不舒服。",
+"p": "Wǒ de yǎnjing yǒudiǎn bù shūfu.",
+"v": "Mắt tôi hơi khó chịu."
+}
+]
+}
+]
 },
 {
 "id": "hsk3",
